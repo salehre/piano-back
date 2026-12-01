@@ -15,6 +15,9 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         // احراز هویت SPA با کوکی (Sanctum): درخواست‌هایی که از دامنه‌های SANCTUM_STATEFUL_DOMAINS میان نشست و CSRF دارن
         $middleware->statefulApi();
+
+        // دسترسی بر اساس نقش: ->middleware('status:admin,support')
+        $middleware->alias(['status' => \App\Http\Middleware\EnsureUserStatus::class]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

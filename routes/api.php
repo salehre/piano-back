@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Api\ClubController;
 use App\Http\Controllers\Api\ContactController;
 use App\Http\Controllers\Api\FavoriteController;
@@ -80,4 +81,10 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
     Route::get('library/songs', [LibraryController::class, 'index']);
     Route::put('library/songs/{songId}', [LibraryController::class, 'upsert'])->where('songId', '[A-Za-z0-9_\-]{1,100}');
     Route::delete('library/songs/{songId}', [LibraryController::class, 'destroy'])->where('songId', '[A-Za-z0-9_\-]{1,100}');
+});
+
+// پنل ادمین (/api/admin/*): فقط کاربر وارد‌شده با نقش admin یا support (ستون users.status).
+// مسیری که فقط ادمین باید ببینه (نه پشتیبان) رو داخل Route::middleware('status:admin')->group(...) بنویس.
+Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'throttle:user-data'])->group(function () {
+    Route::get('stats', [DashboardController::class, 'stats']);
 });
