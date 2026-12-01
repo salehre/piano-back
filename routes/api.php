@@ -15,6 +15,8 @@ use App\Http\Controllers\Auth\AvatarController;
 use App\Http\Controllers\Auth\PasswordResetController;
 use App\Http\Controllers\Auth\ProfileController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Admin\UserController;
+use App\Http\Controllers\Admin\UserSubscriptionController;
 
 // همه‌ی مسیرها زیر /api هستن. ترتیب فراخوانی فرانت: GET /sanctum/csrf-cookie (یک بار) و بعد بقیه با هدر X-XSRF-TOKEN
 
@@ -87,4 +89,13 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
 // مسیری که فقط ادمین باید ببینه (نه پشتیبان) رو داخل Route::middleware('status:admin')->group(...) بنویس.
 Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'throttle:user-data'])->group(function () {
     Route::get('stats', [DashboardController::class, 'stats']);
+    Route::get('users', [UserController::class, 'index']);
+    Route::get('users/{id}', [UserController::class, 'show'])->whereNumber('id');
+});
+
+Route::middleware('status:admin')->group(function () {
+    Route::patch('users/{id}', [UserController::class, 'update'])->whereNumber('id');
+    Route::delete('users/{id}', [UserController::class, 'destroy'])->whereNumber('id');
+    Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
+    Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
 });
