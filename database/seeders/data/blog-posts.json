@@ -1,0 +1,562 @@
+[
+  {
+    "slug": "how-to-start-learning-piano-online",
+    "tag": "beginners",
+    "image": "images/blog/1.webp",
+    "readMinutes": 4,
+    "publishedAt": "2026-09-28",
+    "translations": {
+      "fa": {
+        "title": "چطور آموزش پیانو را آنلاین شروع کنیم",
+        "excerpt": "برای شروع به پیانوی واقعی نیازی ندارید. این هم برنامه‌ای ساده برای هفته‌های اول.",
+        "content": [
+          {
+            "type": "p",
+            "text": "شروع پیانو می‌تواند ترسناک به نظر برسد، اما قدم‌های اول کوچک‌اند. با یک پیانوی مجازی در مرورگرتان می‌توانید پیش از خریدن هر سازی، آشنایی انگشت‌ها با کلیدها، تربیت گوش و حس ریتم را بسازید."
+          },
+          {
+            "type": "h2",
+            "text": "اول چیدمان کلیدها را یاد بگیرید"
+          },
+          {
+            "type": "p",
+            "text": "کیبورد الگوی تکراری از کلیدهای سفید و سیاه است. کلیدهای سیاه به‌صورت گروه‌های دوتایی و سه‌تایی آمده‌اند و کلید سفید درست قبل از هر گروه دوتایی همیشه «دو» (C) است. وقتی بتوانید C را پیدا کنید، بقیه‌ی نت‌ها را هم پیدا می‌کنید."
+          },
+          {
+            "type": "h2",
+            "text": "هر روز کمی تمرین کنید"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "ده تا پانزده دقیقه تمرین متمرکز از یک جلسه‌ی طولانی در هفته بهتر است.",
+              "با یک دست و آهسته شروع کنید و فقط وقتی راحت شد سرعت را بالا ببرید.",
+              "هنگام نواختن، اسم نت‌ها را با صدای بلند بگویید.",
+              "هر جلسه را با چیزی که دوست دارید تمام کنید، حتی اگر ساده باشد."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "ضبط کردن خودتان را امتحان کنید"
+          },
+          {
+            "type": "p",
+            "text": "ضبط یک جمله‌ی کوتاه و گوش دادن دوباره به آن یکی از سریع‌ترین راه‌ها برای فهمیدن ریتم ناهموار یا نت‌های اشتباه است. همین‌طور می‌توانید پیشرفت‌تان را در طول هفته‌ها دنبال کنید."
+          }
+        ]
+      },
+      "en": {
+        "title": "How to start learning piano online",
+        "excerpt": "You do not need a real piano to begin. Here is a simple plan for your first weeks.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Starting piano can feel intimidating, but the first steps are small. With a virtual piano in your browser you can build finger familiarity, ear training and rhythm before you ever buy an instrument."
+          },
+          {
+            "type": "h2",
+            "text": "Learn the layout first"
+          },
+          {
+            "type": "p",
+            "text": "The keyboard repeats the same pattern of white and black keys. Black keys come in groups of two and three, and the white key just before a group of two is always C. Once you can find C, you can find every other note."
+          },
+          {
+            "type": "h2",
+            "text": "Practice a little every day"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Ten to fifteen focused minutes beat one long session per week.",
+              "Start with one hand, slowly, and only add speed when it feels easy.",
+              "Say the note names out loud as you play them.",
+              "Finish each session with something you enjoy, even if it is simple."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Try recording yourself"
+          },
+          {
+            "type": "p",
+            "text": "Recording a short phrase and listening back is one of the fastest ways to notice uneven rhythm or wrong notes. It also lets you track your progress over the weeks."
+          }
+        ]
+      },
+      "ar": {
+        "title": "كيف تبدأ تعلّم البيانو عبر الإنترنت",
+        "excerpt": "لا تحتاج إلى بيانو حقيقي لتبدأ. إليك خطة بسيطة لأسابيعك الأولى.",
+        "content": [
+          {
+            "type": "p",
+            "text": "قد تبدو بداية تعلّم البيانو مخيفة، لكن الخطوات الأولى صغيرة. مع بيانو افتراضي في متصفحك يمكنك بناء ألفة أصابعك وتدريب أذنك وإحساسك بالإيقاع قبل أن تشتري أي آلة."
+          },
+          {
+            "type": "h2",
+            "text": "تعلّم التخطيط أولًا"
+          },
+          {
+            "type": "p",
+            "text": "تتكرر على لوحة المفاتيح نفس المجموعة من المفاتيح البيضاء والسوداء. تأتي المفاتيح السوداء في مجموعات من اثنين وثلاثة، والمفتاح الأبيض الذي يسبق مجموعة الاثنين مباشرة هو دائمًا نغمة دو (C). وعندما تتمكن من العثور على دو، يمكنك العثور على كل النغمات الأخرى."
+          },
+          {
+            "type": "h2",
+            "text": "تمرّن قليلًا كل يوم"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "عشر إلى خمس عشرة دقيقة من التركيز تتفوق على جلسة طويلة واحدة في الأسبوع.",
+              "ابدأ بيد واحدة وببطء، ولا تزد السرعة إلا عندما يصبح العزف سهلًا.",
+              "انطق أسماء النغمات بصوت عالٍ أثناء عزفها.",
+              "اختم كل جلسة بشيء تستمتع به، حتى لو كان بسيطًا."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "جرّب تسجيل نفسك"
+          },
+          {
+            "type": "p",
+            "text": "تسجيل مقطع قصير ثم الاستماع إليه من أسرع الطرق لملاحظة الإيقاع غير المنتظم أو النغمات الخاطئة. كما يتيح لك تتبّع تقدّمك على مدى الأسابيع."
+          }
+        ]
+      },
+      "tr": {
+        "title": "Çevrimiçi piyano öğrenmeye nasıl başlanır",
+        "excerpt": "Başlamak için gerçek bir piyanoya ihtiyacınız yok. İlk haftalarınız için basit bir plan.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Piyanoya başlamak gözünüzü korkutabilir, ama ilk adımlar küçüktür. Tarayıcınızdaki sanal piyanoyla, bir enstrüman satın almadan önce parmaklarınızı klavyeye alıştırabilir, kulağınızı ve ritim duygunuzu geliştirebilirsiniz."
+          },
+          {
+            "type": "h2",
+            "text": "Önce dizilimi öğrenin"
+          },
+          {
+            "type": "p",
+            "text": "Klavye, aynı beyaz ve siyah tuş desenini tekrar eder. Siyah tuşlar ikili ve üçlü gruplar halindedir; ikili grubun hemen solundaki beyaz tuş her zaman do (C) notasıdır. Do'yu bulabiliyorsanız diğer tüm notaları da bulabilirsiniz."
+          },
+          {
+            "type": "h2",
+            "text": "Her gün biraz çalışın"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Haftada bir uzun seans yerine on on beş dakikalık odaklı çalışma daha iyidir.",
+              "Tek elle, yavaş başlayın; hızı ancak kolaylaştığında artırın.",
+              "Çalarken nota adlarını yüksek sesle söyleyin.",
+              "Her seansı, basit de olsa sevdiğiniz bir parçayla bitirin."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Kendinizi kaydetmeyi deneyin"
+          },
+          {
+            "type": "p",
+            "text": "Kısa bir pasajı kaydedip geri dinlemek, düzensiz ritmi veya yanlış notaları fark etmenin en hızlı yollarından biridir. Ayrıca haftalar içindeki ilerlemenizi takip etmenizi sağlar."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "choosing-the-right-number-of-keys",
+    "tag": "guides",
+    "image": "images/blog/2.webp",
+    "readMinutes": 5,
+    "publishedAt": "2026-09-21",
+    "translations": {
+      "fa": {
+        "title": "۲۵، ۴۹، ۶۱ یا ۸۸ کلید؟ انتخاب اندازه‌ی مناسب پیانو",
+        "excerpt": "کلید بیشتر همیشه بهتر نیست. ببینید چطور اندازه‌ای متناسب با موسیقی‌تان انتخاب کنید.",
+        "content": [
+          {
+            "type": "p",
+            "text": "پیانوی کامل ۸۸ کلید دارد که هفت اکتاو به‌علاوه‌ی چند نت اضافه را از A0 تا C8 پوشش می‌دهد. کیبوردهای کوچک‌تر فقط اکتاوهای خیلی بم و خیلی زیر را کنار می‌گذارند."
+          },
+          {
+            "type": "h2",
+            "text": "هر اندازه به چه کاری می‌آید"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "۲۵ و ۳۷ کلید: ملودی‌های سریع و ایده‌های ساده؛ روی صفحه‌های کوچک راحت‌تر است.",
+              "۴۹ کلید: انتخابی همه‌فن‌حریف برای مبتدی‌ها و بیشتر ملودی‌های پاپ و فیلم.",
+              "۶۱ کلید: پنج اکتاو، برای بسیاری از آهنگ‌ها با هر دو دست کافی است.",
+              "۷۶ و ۸۸ کلید: برای بخش بزرگی از رپرتوار کلاسیک که از نت‌های بسیار بم و بسیار زیر استفاده می‌کند لازم است."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "بگذارید موسیقی تصمیم بگیرد"
+          },
+          {
+            "type": "p",
+            "text": "به بم‌ترین و زیرترین نت قطعاتی که می‌خواهید بنوازید نگاه کنید. اگر در پنج اکتاو جا شوند، چیدمان ۶۱ کلید کاملاً کافی است. اگر مطمئن نیستید، ابزار انتخاب پیانو در صفحه‌ی اصلی می‌تواند بر اساس هدف و سطح‌تان اندازه‌ای پیشنهاد دهد."
+          }
+        ]
+      },
+      "en": {
+        "title": "25, 49, 61 or 88 keys? Choosing the right piano size",
+        "excerpt": "More keys are not always better. Here is how to pick a size that fits your music.",
+        "content": [
+          {
+            "type": "p",
+            "text": "A full piano has 88 keys, spanning seven octaves plus a few extra notes, from A0 to C8. Smaller keyboards simply cut off the lowest and highest octaves."
+          },
+          {
+            "type": "h2",
+            "text": "What each size is good for"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "25 and 37 keys: quick melodies and simple ideas, easiest on small screens.",
+              "49 keys: a comfortable all-round choice for beginners and for most pop and film melodies.",
+              "61 keys: five octaves, enough for many songs with both hands.",
+              "76 and 88 keys: needed for a lot of classical repertoire that uses the extreme low and high notes."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Let the music decide"
+          },
+          {
+            "type": "p",
+            "text": "Look at the lowest and highest notes in the pieces you want to play. If they fit in five octaves, a 61-key layout is plenty. If you are not sure, the piano finder on the home page can suggest a size from your goals and level."
+          }
+        ]
+      },
+      "ar": {
+        "title": "25 أم 49 أم 61 أم 88 مفتاحًا؟ اختيار حجم البيانو المناسب",
+        "excerpt": "عدد المفاتيح الأكبر ليس دائمًا أفضل. إليك كيف تختار الحجم المناسب لموسيقاك.",
+        "content": [
+          {
+            "type": "p",
+            "text": "يضم البيانو الكامل 88 مفتاحًا تغطي سبع أوكتافات بالإضافة إلى بضع نغمات إضافية، من A0 إلى C8. أما لوحات المفاتيح الأصغر فتقتطع ببساطة أدنى الأوكتافات وأعلاها."
+          },
+          {
+            "type": "h2",
+            "text": "فيمَ يصلح كل حجم"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "25 و37 مفتاحًا: ألحان سريعة وأفكار بسيطة، وهي الأنسب للشاشات الصغيرة.",
+              "49 مفتاحًا: خيار متوازن ومريح للمبتدئين ولمعظم ألحان البوب والأفلام.",
+              "61 مفتاحًا: خمس أوكتافات، وتكفي لكثير من الأغاني بكلتا اليدين.",
+              "76 و88 مفتاحًا: ضرورية لكثير من الريبرتوار الكلاسيكي الذي يستخدم النغمات الأدنى والأعلى."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "دع الموسيقى تقرّر"
+          },
+          {
+            "type": "p",
+            "text": "انظر إلى أدنى نغمة وأعلى نغمة في المقطوعات التي تريد عزفها. إذا كانت تتسع لخمس أوكتافات فتخطيط 61 مفتاحًا كافٍ تمامًا. وإن لم تكن متأكدًا، فيمكن لأداة اختيار البيانو في الصفحة الرئيسية أن تقترح حجمًا بحسب أهدافك ومستواك."
+          }
+        ]
+      },
+      "tr": {
+        "title": "25, 49, 61 veya 88 tuş? Doğru piyano boyutunu seçmek",
+        "excerpt": "Daha fazla tuş her zaman daha iyi değildir. Müziğinize uygun boyutu nasıl seçeceğinizi anlatıyoruz.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Tam bir piyano, yedi oktav ve birkaç ek nota olmak üzere A0'dan C8'e kadar 88 tuştan oluşur. Daha küçük klavyeler en pes ve en tiz oktavları kırpar."
+          },
+          {
+            "type": "h2",
+            "text": "Her boyut ne için uygun"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "25 ve 37 tuş: hızlı melodiler ve basit fikirler; küçük ekranlarda en kolayı.",
+              "49 tuş: yeni başlayanlar ile çoğu pop ve film melodisi için rahat, çok yönlü bir seçim.",
+              "61 tuş: beş oktav; iki elle çalınan birçok şarkı için yeterli.",
+              "76 ve 88 tuş: en pes ve en tiz notaları kullanan klasik repertuarın büyük bölümü için gerekli."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Kararı müzik versin"
+          },
+          {
+            "type": "p",
+            "text": "Çalmak istediğiniz parçalardaki en pes ve en tiz notalara bakın. Beş oktava sığıyorlarsa 61 tuşlu bir düzen fazlasıyla yeterlidir. Emin değilseniz, ana sayfadaki piyano bulucu hedeflerinize ve seviyenize göre bir boyut önerebilir."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "custom-keyboard-shortcuts-for-piano",
+    "tag": "tips",
+    "image": "images/blog/3.webp",
+    "readMinutes": 3,
+    "publishedAt": "2026-09-14",
+    "translations": {
+      "fa": {
+        "title": "کیبورد کامپیوترتان را شبیه پیانو کنید",
+        "excerpt": "میان‌برهای دلخواه کمک می‌کنند سریع‌تر و راحت‌تر بنوازید. این‌طور تنظیمشان کنید.",
+        "content": [
+          {
+            "type": "p",
+            "text": "نواختن با کیبورد کامپیوتر سریع است، اما فقط وقتی که چیدمان برای دست‌هایتان طبیعی باشد. برای همین هر نت در وب پیانو را می‌توان به هر کلیدی که بخواهید اختصاص داد."
+          },
+          {
+            "type": "h2",
+            "text": "تنظیم میان‌برهای خودتان"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "تنظیمات را باز کنید و اکتاوی را که می‌خواهید تغییر دهید پیدا کنید.",
+              "روی کادر کنار یک نت کلیک کنید و بعد کلیدی را که می‌خواهید استفاده کنید بزنید.",
+              "اگر کلیدی قبلاً استفاده شده، اول میان‌بر دیگر را پاک کنید.",
+              "هر زمان خواستید از اول شروع کنید، «بازنشانی به پیش‌فرض» را بزنید."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "نکته‌های طراحی"
+          },
+          {
+            "type": "p",
+            "text": "نت‌های سفید را روی یک ردیف و نت‌های سیاه متناظر را در ردیف بالای آن بگذارید، درست مثل کیبورد واقعی. هر اکتاو را زیر کلیدهای مجاور هم قرار دهید تا انگشت‌هایتان الگوی قابل‌پیش‌بینی داشته باشند."
+          }
+        ]
+      },
+      "en": {
+        "title": "Make your computer keyboard feel like a piano",
+        "excerpt": "Custom shortcuts help you play faster and more comfortably. Here is how to set them up.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Playing with the computer keyboard is fast, but only if the layout feels natural to your hands. That is why every note in Web Piano can be mapped to any key you like."
+          },
+          {
+            "type": "h2",
+            "text": "Setting your own shortcuts"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Open Settings and find the octave you want to change.",
+              "Click the field next to a note, then press the key you want to use.",
+              "If a key is already taken, clear the other shortcut first.",
+              "Use Reset to defaults any time you want a fresh start."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Design tips"
+          },
+          {
+            "type": "p",
+            "text": "Keep white notes on one row and the matching black notes on the row above, like a real keyboard. Group each octave under neighbouring keys so your fingers move in a predictable pattern."
+          }
+        ]
+      },
+      "ar": {
+        "title": "اجعل لوحة مفاتيح حاسوبك تبدو كالبيانو",
+        "excerpt": "تساعدك الاختصارات المخصّصة على العزف بسرعة وراحة أكبر. إليك طريقة إعدادها.",
+        "content": [
+          {
+            "type": "p",
+            "text": "العزف بلوحة مفاتيح الحاسوب سريع، لكن فقط إذا كان التخطيط طبيعيًا لأصابعك. ولهذا يمكن ربط كل نغمة في ويب بيانو بأي مفتاح تريده."
+          },
+          {
+            "type": "h2",
+            "text": "إعداد اختصاراتك الخاصة"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "افتح الإعدادات وابحث عن الأوكتاف الذي تريد تغييره.",
+              "انقر على الحقل المجاور للنغمة، ثم اضغط المفتاح الذي تريد استخدامه.",
+              "إذا كان المفتاح مستخدمًا بالفعل، فأزل الاختصار الآخر أولًا.",
+              "استخدم «إعادة التعيين إلى الافتراضي» في أي وقت تريد بداية جديدة."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "نصائح للتصميم"
+          },
+          {
+            "type": "p",
+            "text": "ضع النغمات البيضاء في صف واحد والنغمات السوداء المقابلة لها في الصف الذي فوقه، كما في لوحة المفاتيح الحقيقية. وجمّع كل أوكتاف تحت مفاتيح متجاورة لتتحرك أصابعك بنمط يمكن التنبؤ به."
+          }
+        ]
+      },
+      "tr": {
+        "title": "Bilgisayar klavyenizi piyano gibi hissettirin",
+        "excerpt": "Özel kısayollar daha hızlı ve daha rahat çalmanıza yardımcı olur. Nasıl ayarlanacağını anlatıyoruz.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Bilgisayar klavyesiyle çalmak hızlıdır, ancak dizilim ellerinize doğal geliyorsa. Bu yüzden Web Piano'daki her nota istediğiniz herhangi bir tuşa atanabilir."
+          },
+          {
+            "type": "h2",
+            "text": "Kendi kısayollarınızı ayarlayın"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Ayarlar'ı açın ve değiştirmek istediğiniz oktavı bulun.",
+              "Bir notanın yanındaki alana tıklayın, ardından kullanmak istediğiniz tuşa basın.",
+              "Bir tuş zaten kullanılıyorsa önce diğer kısayolu temizleyin.",
+              "Baştan başlamak istediğinizde «Varsayılana sıfırla»yı kullanın."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Tasarım ipuçları"
+          },
+          {
+            "type": "p",
+            "text": "Beyaz notaları bir sırada, karşılık gelen siyah notaları da gerçek bir klavyedeki gibi üstteki sırada tutun. Her oktavı birbirine yakın tuşlarda toplayın; böylece parmaklarınız öngörülebilir bir düzende hareket eder."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "five-minute-ear-training-exercises",
+    "tag": "practice",
+    "image": "images/blog/1.webp",
+    "readMinutes": 4,
+    "publishedAt": "2026-09-07",
+    "translations": {
+      "fa": {
+        "title": "تمرین‌های پنج‌دقیقه‌ای تربیت گوش که همه‌جا می‌توانید انجام دهید",
+        "excerpt": "تربیت گوش بقیه‌ی کارها را آسان‌تر می‌کند. این تمرین‌های کوتاه در هر استراحتی جا می‌شوند.",
+        "content": [
+          {
+            "type": "p",
+            "text": "تربیت گوش یعنی یاد گرفتن شناختن نت‌ها، فاصله‌ها و آکوردها از روی صدا. این کار یادگیری آهنگ‌ها را سریع‌تر می‌کند و بداهه‌نوازی را طبیعی‌تر."
+          },
+          {
+            "type": "h2",
+            "text": "سه تمرین سریع"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "بخوانید، بعد بنوازید: یک نت را بخوانید، سپس روی پیانو پیدایش کنید.",
+              "بالا یا پایین: دو نت بنوازید و حدس بزنید نت دوم بالاتر است یا پایین‌تر، بعد بررسی کنید.",
+              "ملودی را تقلید کنید: آهنگی را که بلدید انتخاب کنید و نت‌به‌نت از روی گوش پیدایش کنید."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "آن را به عادت تبدیل کنید"
+          },
+          {
+            "type": "p",
+            "text": "روزی پنج دقیقه کافی است. تمرین‌ها را سبک و بازیگوشانه نگه دارید و ظرف چند هفته پیشرفت را حس می‌کنید."
+          }
+        ]
+      },
+      "en": {
+        "title": "Five-minute ear training exercises you can do anywhere",
+        "excerpt": "Training your ear makes everything else easier. These short drills fit into any break.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Ear training means learning to recognize notes, intervals and chords by sound. It speeds up learning songs and makes improvising more natural."
+          },
+          {
+            "type": "h2",
+            "text": "Three quick drills"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Hum then play: sing a note, then find it on the piano.",
+              "Up or down: play two notes and decide whether the second is higher or lower, then check.",
+              "Copy a melody: pick a tune you know and find it by ear, one note at a time."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Make it a habit"
+          },
+          {
+            "type": "p",
+            "text": "Five minutes a day is enough. Keep the drills light and playful, and you will notice progress within a few weeks."
+          }
+        ]
+      },
+      "ar": {
+        "title": "تمارين تدريب الأذن في خمس دقائق يمكنك أداؤها في أي مكان",
+        "excerpt": "تدريب الأذن يجعل كل شيء آخر أسهل. تناسب هذه التمارين القصيرة أي استراحة.",
+        "content": [
+          {
+            "type": "p",
+            "text": "يعني تدريب الأذن تعلّم التعرّف على النغمات والمسافات والأكوردات بالسمع. فهو يسرّع تعلّم الأغاني ويجعل الارتجال أكثر طبيعية."
+          },
+          {
+            "type": "h2",
+            "text": "ثلاثة تمارين سريعة"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "دندن ثم اعزف: غنِّ نغمة، ثم ابحث عنها على البيانو.",
+              "أعلى أم أدنى: اعزف نغمتين وحدّد هل الثانية أعلى أم أدنى، ثم تحقّق.",
+              "انسخ لحنًا: اختر لحنًا تعرفه وابحث عنه بالسمع، نغمة تلو أخرى."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "اجعلها عادة"
+          },
+          {
+            "type": "p",
+            "text": "خمس دقائق يوميًا تكفي. اجعل التمارين خفيفة وممتعة، وسترى تقدّمك خلال بضعة أسابيع."
+          }
+        ]
+      },
+      "tr": {
+        "title": "Her yerde yapabileceğiniz beş dakikalık kulak eğitimi alıştırmaları",
+        "excerpt": "Kulağınızı eğitmek diğer her şeyi kolaylaştırır. Bu kısa alıştırmalar her molaya sığar.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Kulak eğitimi; notaları, aralıkları ve akorları sesten tanımayı öğrenmektir. Şarkı öğrenmeyi hızlandırır ve doğaçlamayı daha doğal hale getirir."
+          },
+          {
+            "type": "h2",
+            "text": "Üç hızlı alıştırma"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Mırıldan, sonra çal: bir nota söyleyin, sonra piyanoda bulun.",
+              "Yukarı mı aşağı mı: iki nota çalın, ikincisinin daha tiz mi daha pes mi olduğuna karar verin, sonra kontrol edin.",
+              "Melodiyi kopyala: bildiğiniz bir ezgiyi seçin ve nota nota kulaktan bulun."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Alışkanlık haline getirin"
+          },
+          {
+            "type": "p",
+            "text": "Günde beş dakika yeterlidir. Alıştırmaları hafif ve eğlenceli tutun; birkaç hafta içinde ilerlemeyi fark edeceksiniz."
+          }
+        ]
+      }
+    }
+  }
+]
