@@ -4,11 +4,13 @@ use App\Http\Controllers\Admin\BlogPostController;
 use App\Http\Controllers\Admin\ClubMemberController;
 use App\Http\Controllers\Admin\ContactMessageController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\FaqItemController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\UserSubscriptionController;
 use App\Http\Controllers\Api\BlogController;
 use App\Http\Controllers\Api\ClubController;
 use App\Http\Controllers\Api\ContactController;
+use App\Http\Controllers\Api\FaqController;
 use App\Http\Controllers\Api\FavoriteController;
 use App\Http\Controllers\Api\LearningController;
 use App\Http\Controllers\Api\LibraryController;
@@ -46,6 +48,9 @@ Route::get('club/unsubscribe/{id}/{signature}', [ClubController::class, 'unsubsc
     ->where(['id' => '\d+', 'signature' => '[a-f0-9]{64}'])->middleware('throttle:30,1');
 
 Route::post('contact', [ContactController::class, 'store'])->middleware('throttle:contact');
+
+// سؤال‌های متداول عمومی (بدون ورود)
+Route::get('faq', [FaqController::class, 'index'])->middleware('throttle:600,1');
 
 // داده‌ی کاربر وارد‌شده
 Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
@@ -129,5 +134,13 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::delete('blog-posts/{id}', [BlogPostController::class, 'destroy'])->whereNumber('id');
         Route::post('blog-posts/{id}/image', [BlogPostController::class, 'uploadImage'])->whereNumber('id');
         Route::delete('blog-posts/{id}/image', [BlogPostController::class, 'removeImage'])->whereNumber('id');
+
+        // سؤال‌های متداول (تغییر ترتیب: PUT faq-items/order)
+        Route::put('faq-items/order', [FaqItemController::class, 'reorder']);
+        Route::get('faq-items', [FaqItemController::class, 'index']);
+        Route::post('faq-items', [FaqItemController::class, 'store']);
+        Route::get('faq-items/{id}', [FaqItemController::class, 'show'])->whereNumber('id');
+        Route::put('faq-items/{id}', [FaqItemController::class, 'update'])->whereNumber('id');
+        Route::delete('faq-items/{id}', [FaqItemController::class, 'destroy'])->whereNumber('id');
     });
 });

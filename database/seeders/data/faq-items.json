@@ -1,0 +1,191 @@
+[
+  {
+    "id": "install",
+    "translations": {
+      "fa": {
+        "question": "آیا باید چیزی نصب کنم یا حساب کاربری بسازم؟",
+        "answer": "خیر. وب پیانو کاملاً در مرورگر شما اجرا می‌شود، پس می‌توانید صفحه‌ی پیانوی مجازی را باز کنید و همان لحظه شروع به نواختن کنید. حساب کاربری اختیاری است و فقط برای صفحه‌ی پروفایل لازم می‌شود."
+      },
+      "en": {
+        "question": "Do I need to install anything or create an account?",
+        "answer": "No. Web Piano runs entirely in your browser, so you can open the Virtual Piano page and start playing right away. An account is optional and is only needed for your profile page."
+      },
+      "ar": {
+        "question": "هل أحتاج إلى تثبيت أي شيء أو إنشاء حساب؟",
+        "answer": "لا. يعمل ويب بيانو بالكامل في متصفحك، فيمكنك فتح صفحة البيانو الافتراضي والبدء بالعزف فورًا. الحساب اختياري ولا يلزم إلا لصفحة ملفك الشخصي."
+      },
+      "tr": {
+        "question": "Bir şey kurmam veya hesap oluşturmam gerekiyor mu?",
+        "answer": "Hayır. Web Piano tamamen tarayıcınızda çalışır; Sanal piyano sayfasını açıp hemen çalmaya başlayabilirsiniz. Hesap isteğe bağlıdır ve yalnızca profil sayfanız için gereklidir."
+      }
+    }
+  },
+  {
+    "id": "loadSounds",
+    "translations": {
+      "fa": {
+        "question": "چرا باید اول دکمه‌ی «بارگذاری پیانو» را بزنم؟",
+        "answer": "پیانو از نمونه‌صداهای ضبط‌شده‌ی یک گرند پیانو استفاده می‌کند. این صداها با زدن دکمه‌ی بارگذاری پیانو یک بار دانلود می‌شوند؛ برای همین صفحه سریع باز می‌شود و تا وقتی نخواهید بنوازید چیزی دانلود نمی‌شود. بعد از پایان بارگذاری، هر نت بلافاصله پخش می‌شود."
+      },
+      "en": {
+        "question": "Why do I have to press “Load piano” first?",
+        "answer": "The piano uses recorded grand piano samples. They are downloaded once when you press Load piano, so the page opens fast and nothing is fetched until you want to play. After they finish loading, every note plays instantly."
+      },
+      "ar": {
+        "question": "لماذا يجب أن أضغط «تحميل البيانو» أولًا؟",
+        "answer": "يستخدم البيانو عيّنات مسجّلة لبيانو كبير. تُنزَّل مرة واحدة عند الضغط على «تحميل البيانو»، فتُفتح الصفحة بسرعة ولا يُجلب شيء إلى أن ترغب في العزف. وبعد اكتمال التحميل تُعزف كل نغمة فورًا."
+      },
+      "tr": {
+        "question": "Neden önce «Piyanoyu yükle» düğmesine basmam gerekiyor?",
+        "answer": "Piyano, kaydedilmiş kuyruklu piyano örneklerini kullanır. Bunlar «Piyanoyu yükle» düğmesine bastığınızda bir kez indirilir; böylece sayfa hızlı açılır ve siz çalmak istemeden hiçbir şey indirilmez. Yükleme bittikten sonra her nota anında çalar."
+      }
+    }
+  },
+  {
+    "id": "play",
+    "translations": {
+      "fa": {
+        "question": "چطور پیانو بنوازم؟",
+        "answer": "می‌توانید با ماوس روی کلیدها کلیک کنید، برای گلیساندو روی آن‌ها بکشید، روی صفحه‌ی لمسی ضربه بزنید، از کیبورد کامپیوتر استفاده کنید یا یک کیبورد MIDI وصل کنید. هر کلید کیبورد به یک نت پیانو اختصاص دارد."
+      },
+      "en": {
+        "question": "How can I play the piano?",
+        "answer": "You can click the keys with your mouse, drag across them for a glissando, tap them on a touch screen, use your computer keyboard, or connect a MIDI keyboard. Each computer key is mapped to a piano note."
+      },
+      "ar": {
+        "question": "كيف يمكنني العزف على البيانو؟",
+        "answer": "يمكنك النقر على المفاتيح بالفأرة، أو السحب عليها لعمل غليساندو، أو لمسها على شاشة اللمس، أو استخدام لوحة مفاتيح الحاسوب، أو توصيل كيبورد MIDI. كل مفتاح في الحاسوب مرتبط بنغمة على البيانو."
+      },
+      "tr": {
+        "question": "Piyanoyu nasıl çalabilirim?",
+        "answer": "Tuşlara fareyle tıklayabilir, glissando için üzerlerinde sürükleyebilir, dokunmatik ekranda dokunabilir, bilgisayar klavyenizi kullanabilir veya bir MIDI klavye bağlayabilirsiniz. Her bilgisayar tuşu bir piyano notasına atanmıştır."
+      }
+    }
+  },
+  {
+    "id": "shortcuts",
+    "translations": {
+      "fa": {
+        "question": "آیا می‌توانم تعیین کنم کدام کلید کیبورد کدام نت را بنوازد؟",
+        "answer": "بله. به تنظیمات بروید، روی کادر کنار هر نت کلیک کنید و کلید دلخواه را بزنید. کلیدها بر اساس موقعیت فیزیکی شناسایی می‌شوند، بنابراین میان‌برها با هر زبان کیبوردی کار می‌کنند و اگر کلیدی قبلاً برای نت دیگری استفاده شده باشد، برنامه هشدار می‌دهد. انتخاب‌های شما در همین مرورگر ذخیره می‌شود و می‌توانید همه‌چیز را به حالت پیش‌فرض برگردانید."
+      },
+      "en": {
+        "question": "Can I change which computer key plays which note?",
+        "answer": "Yes. Open Settings, click the field next to any note, and press the key you want. Keys are matched by position, so shortcuts work with any keyboard language, and the app warns you if a key is already used. Your choices are saved in this browser, and you can reset everything to the defaults."
+      },
+      "ar": {
+        "question": "هل يمكنني تغيير المفتاح الذي يعزف كل نغمة على الحاسوب؟",
+        "answer": "نعم. افتح الإعدادات، وانقر على الحقل المجاور لأي نغمة، ثم اضغط المفتاح الذي تريده. تُطابَق المفاتيح بحسب موضعها، لذا تعمل الاختصارات مع أي لغة للوحة المفاتيح، وينبّهك التطبيق إذا كان المفتاح مستخدمًا بالفعل. تُحفظ اختياراتك في هذا المتصفح، ويمكنك إعادة كل شيء إلى الافتراضي."
+      },
+      "tr": {
+        "question": "Hangi bilgisayar tuşunun hangi notayı çaldığını değiştirebilir miyim?",
+        "answer": "Evet. Ayarlar'ı açın, bir notanın yanındaki alana tıklayın ve istediğiniz tuşa basın. Tuşlar konumlarına göre eşleştirilir, bu yüzden kısayollar her klavye diliyle çalışır ve bir tuş zaten kullanılıyorsa uygulama sizi uyarır. Seçimleriniz bu tarayıcıda saklanır ve her şeyi varsayılana sıfırlayabilirsiniz."
+      }
+    }
+  },
+  {
+    "id": "size",
+    "translations": {
+      "fa": {
+        "question": "چه اندازه‌ای از پیانو را انتخاب کنم؟",
+        "answer": "وب پیانو اندازه‌های ۲۵، ۳۷، ۴۹، ۶۱، ۷۶ و ۸۸ کلید را ارائه می‌دهد و اندازه‌ی پیش‌فرض ۴۹ کلید است. اگر تازه شروع کرده‌اید، ۴۹ یا ۶۱ کلید انتخاب راحتی است. اگر پیشنهادی بر اساس هدف و سطح‌تان می‌خواهید، از ابزار انتخاب پیانو در همین صفحه استفاده کنید."
+      },
+      "en": {
+        "question": "Which piano size should I choose?",
+        "answer": "Web Piano offers 25, 37, 49, 61, 76 and 88 keys, and 49 keys is the default. If you are just starting out, 49 or 61 keys is a comfortable choice. Use the piano finder on this page if you want a recommendation based on your goals and level."
+      },
+      "ar": {
+        "question": "أي حجم للبيانو أختار؟",
+        "answer": "يوفر ويب بيانو أحجام 25 و37 و49 و61 و76 و88 مفتاحًا، والحجم الافتراضي هو 49 مفتاحًا. إذا كنت في بداية الطريق، فـ49 أو 61 مفتاحًا خيار مريح. استخدم أداة اختيار البيانو في هذه الصفحة إن أردت توصية بحسب أهدافك ومستواك."
+      },
+      "tr": {
+        "question": "Hangi piyano boyutunu seçmeliyim?",
+        "answer": "Web Piano 25, 37, 49, 61, 76 ve 88 tuş seçenekleri sunar; varsayılan 49 tuştur. Yeni başlıyorsanız 49 veya 61 tuş rahat bir seçimdir. Hedeflerinize ve seviyenize göre öneri almak için bu sayfadaki piyano bulucuyu kullanın."
+      }
+    }
+  },
+  {
+    "id": "record",
+    "translations": {
+      "fa": {
+        "question": "آیا می‌توانم نواخته‌هایم را ضبط کنم؟",
+        "answer": "بله. در صفحه‌ی پیانوی مجازی دکمه‌ی ضبط را بزنید، قطعه‌تان را بنوازید و سپس توقف را بزنید. می‌توانید ضبط را دوباره گوش دهید، به‌صورت فایل صوتی دانلود کنید یا پاک کنید و از اول شروع کنید."
+      },
+      "en": {
+        "question": "Can I record what I play?",
+        "answer": "Yes. On the Virtual Piano page, press record, play your piece, then stop. You can listen to the recording again, download it as an audio file, or clear it and start over."
+      },
+      "ar": {
+        "question": "هل يمكنني تسجيل ما أعزفه؟",
+        "answer": "نعم. في صفحة البيانو الافتراضي، اضغط تسجيل، واعزف مقطوعتك، ثم أوقف التسجيل. يمكنك الاستماع إلى التسجيل مجددًا، أو تنزيله كملف صوتي، أو مسحه والبدء من جديد."
+      },
+      "tr": {
+        "question": "Çaldıklarımı kaydedebilir miyim?",
+        "answer": "Evet. Sanal piyano sayfasında kaydet'e basın, parçanızı çalın, sonra durdurun. Kaydı tekrar dinleyebilir, ses dosyası olarak indirebilir veya silip baştan başlayabilirsiniz."
+      }
+    }
+  },
+  {
+    "id": "midi",
+    "translations": {
+      "fa": {
+        "question": "آیا می‌توانم با کیبورد MIDI بنوازم؟",
+        "answer": "بله. به تنظیمات بروید، روی اتصال MIDI بزنید و در مرورگر اجازه‌ی دسترسی بدهید. نت‌ها با شدت واقعی فشردن کلید پخش می‌شوند و می‌توانید انتخاب کنید به کدام دستگاه گوش بدهد. Web MIDI در Chrome و Edge و روی HTTPS یا localhost کار می‌کند."
+      },
+      "en": {
+        "question": "Can I play with a MIDI keyboard?",
+        "answer": "Yes. Open Settings, press Connect MIDI and allow access in your browser. Notes are played with their real velocity, and you can choose which device to listen to. Web MIDI works in Chrome and Edge, on HTTPS or localhost."
+      },
+      "ar": {
+        "question": "هل يمكنني العزف بكيبورد MIDI؟",
+        "answer": "نعم. افتح الإعدادات، واضغط «توصيل MIDI» واسمح بالوصول في متصفحك. تُعزف النغمات بسرعة الضغط الحقيقية، ويمكنك اختيار الجهاز الذي تريد الاستماع إليه. يعمل Web MIDI في Chrome وEdge، على HTTPS أو localhost."
+      },
+      "tr": {
+        "question": "MIDI klavyeyle çalabilir miyim?",
+        "answer": "Evet. Ayarlar'ı açın, «MIDI'yi bağla»ya basın ve tarayıcınızda erişime izin verin. Notalar gerçek vuruş şiddetiyle (velocity) çalınır ve hangi cihazı dinleyeceğinizi seçebilirsiniz. Web MIDI, Chrome ve Edge'de, HTTPS veya localhost üzerinde çalışır."
+      }
+    }
+  },
+  {
+    "id": "noSound",
+    "translations": {
+      "fa": {
+        "question": "چرا با زدن کلید صدایی شنیده نمی‌شود؟",
+        "answer": "اول مطمئن شوید دکمه‌ی بارگذاری پیانو را زده‌اید و صداها کامل بارگذاری شده‌اند. بعد بررسی کنید دستگاه‌تان بی‌صدا نباشد و میزان صدای برنامه بیشتر از صفر و بی‌صدا نشده باشد. اگر بارگذاری با خطا مواجه شد، دکمه‌ی تلاش دوباره را بزنید."
+      },
+      "en": {
+        "question": "Why is there no sound when I press a key?",
+        "answer": "First make sure you pressed Load piano and the sounds have finished loading. Then check that your device is not muted and that the in-app volume is above zero and not muted. If loading failed, press Retry loading."
+      },
+      "ar": {
+        "question": "لماذا لا يوجد صوت عند الضغط على مفتاح؟",
+        "answer": "تأكد أولًا من أنك ضغطت «تحميل البيانو» وأن الأصوات انتهت من التحميل. ثم تحقق من أن جهازك غير مكتوم، وأن مستوى الصوت داخل التطبيق أعلى من الصفر وغير مكتوم. إذا فشل التحميل، فاضغط «إعادة المحاولة»."
+      },
+      "tr": {
+        "question": "Bir tuşa bastığımda neden ses çıkmıyor?",
+        "answer": "Önce «Piyanoyu yükle»ye bastığınızdan ve seslerin yüklenmesinin bittiğinden emin olun. Ardından cihazınızın sessizde olmadığını, uygulama içi ses seviyesinin sıfırın üstünde ve kapalı olmadığını kontrol edin. Yükleme başarısız olduysa «Yüklemeyi tekrar dene»ye basın."
+      }
+    }
+  },
+  {
+    "id": "mobile",
+    "translations": {
+      "fa": {
+        "question": "آیا روی گوشی یا تبلت هم کار می‌کند؟",
+        "answer": "بله. لمس پشتیبانی می‌شود، پس می‌توانید روی کلیدها ضربه بزنید و انگشتتان را رویشان بکشید. روی گوشی، چرخاندن آن به حالت افقی یا انتخاب اندازه‌ی کوچک‌تر پیانو، زدن کلیدها را آسان‌تر می‌کند."
+      },
+      "en": {
+        "question": "Does it work on my phone or tablet?",
+        "answer": "Yes. Touch is supported, so you can tap and slide across the keys. On a phone, rotating to landscape or choosing a smaller piano size makes the keys easier to hit."
+      },
+      "ar": {
+        "question": "هل يعمل على هاتفي أو جهازي اللوحي؟",
+        "answer": "نعم. اللمس مدعوم، فيمكنك النقر والانزلاق عبر المفاتيح. على الهاتف، يسهّل تدوير الشاشة إلى الوضع الأفقي أو اختيار حجم بيانو أصغر الضغط على المفاتيح."
+      },
+      "tr": {
+        "question": "Telefonumda veya tabletimde çalışır mı?",
+        "answer": "Evet. Dokunmatik desteklenir; tuşlara dokunabilir ve üzerlerinde kaydırabilirsiniz. Telefonda yatay moda geçmek veya daha küçük bir piyano boyutu seçmek tuşlara basmayı kolaylaştırır."
+      }
+    }
+  }
+]
