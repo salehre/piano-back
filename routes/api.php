@@ -1,6 +1,12 @@
 <?php
 
+use App\Http\Controllers\Admin\BlogPostController;
+use App\Http\Controllers\Admin\ClubMemberController;
+use App\Http\Controllers\Admin\ContactMessageController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\UserController;
+use App\Http\Controllers\Admin\UserSubscriptionController;
+use App\Http\Controllers\Api\BlogController;
 use App\Http\Controllers\Api\ClubController;
 use App\Http\Controllers\Api\ContactController;
 use App\Http\Controllers\Api\FavoriteController;
@@ -15,12 +21,6 @@ use App\Http\Controllers\Auth\AvatarController;
 use App\Http\Controllers\Auth\PasswordResetController;
 use App\Http\Controllers\Auth\ProfileController;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\Admin\UserController;
-use App\Http\Controllers\Admin\UserSubscriptionController;
-use App\Http\Controllers\Admin\ClubMemberController;
-use App\Http\Controllers\Admin\ContactMessageController;
-use App\Http\Controllers\Admin\BlogPostController;
-use App\Http\Controllers\Api\BlogController;
 
 // همه‌ی مسیرها زیر /api هستن. ترتیب فراخوانی فرانت: GET /sanctum/csrf-cookie (یک بار) و بعد بقیه با هدر X-XSRF-TOKEN
 
@@ -89,6 +89,7 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
     Route::delete('library/songs/{songId}', [LibraryController::class, 'destroy'])->where('songId', '[A-Za-z0-9_\-]{1,100}');
 });
 
+// بلاگ عمومی (بدون ورود). ترتیب مهمه: مسیرهای ثابت قبل از {slug}
 Route::prefix('blog')->middleware('throttle:600,1')->group(function () {
     Route::get('/', [BlogController::class, 'index']);
     Route::get('sitemap', [BlogController::class, 'sitemap']);
@@ -97,7 +98,8 @@ Route::prefix('blog')->middleware('throttle:600,1')->group(function () {
 });
 
 // پنل ادمین (/api/admin/*): فقط کاربر وارد‌شده با نقش admin یا support (ستون users.status).
-// مسیری که فقط ادمین باید ببینه (نه پشتیبان) رو داخل Route::middleware('status:admin')->group(...) بنویس.
+// مسیری که فقط ادمین باید ببینه (نه پشتیبان) داخل بلوک Route::middleware('status:admin') پایین هست.
+// دقت: بلوک status:admin باید داخل همین گروه باشه، وگرنه پیشوند admin و auth:sanctum رو از دست می‌ده.
 Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'throttle:user-data'])->group(function () {
     Route::get('stats', [DashboardController::class, 'stats']);
     Route::get('users', [UserController::class, 'index']);
@@ -107,21 +109,25 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
     Route::get('contact-messages/{id}', [ContactMessageController::class, 'show'])->whereNumber('id');
     Route::patch('contact-messages/{id}', [ContactMessageController::class, 'update'])->whereNumber('id');
     Route::get('club-members', [ClubMemberController::class, 'index']);
-});
 
-Route::middleware('status:admin')->group(function () {
-    Route::patch('users/{id}', [UserController::class, 'update'])->whereNumber('id');
-    Route::delete('users/{id}', [UserController::class, 'destroy'])->whereNumber('id');
-    Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
-    Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
-    Route::delete('contact-messages/{id}', [ContactMessageController::class, 'destroy'])->whereNumber('id');
-    Route::get('club-members/export', [ClubMemberController::class, 'export']);
-    Route::delete('club-members/{id}', [ClubMemberController::class, 'destroy'])->whereNumber('id');
-    Route::get('blog-posts', [BlogPostController::class, 'index']);
-    Route::post('blog-posts', [BlogPostController::class, 'store']);
-    Route::get('blog-posts/{id}', [BlogPostController::class, 'show'])->whereNumber('id');
-    Route::put('blog-posts/{id}', [BlogPostController::class, 'update'])->whereNumber('id');
-    Route::delete('blog-posts/{id}', [BlogPostController::class, 'destroy'])->whereNumber('id');
-    Route::post('blog-posts/{id}/image', [BlogPostController::class, 'uploadImage'])->whereNumber('id');
-    Route::delete('blog-posts/{id}/image', [BlogPostController::class, 'removeImage'])->whereNumber('id');
+    // فقط ادمین (پشتیبان فقط می‌بینه)
+    Route::middleware('status:admin')->group(function () {
+        Route::patch('users/{id}', [UserController::class, 'update'])->whereNumber('id');
+        Route::delete('users/{id}', [UserController::class, 'destroy'])->whereNumber('id');
+        Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
+        Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
+
+        Route::delete('contact-messages/{id}', [ContactMessageController::class, 'destroy'])->whereNumber('id');
+
+        Route::get('club-members/export', [ClubMemberController::class, 'export']);
+        Route::delete('club-members/{id}', [ClubMemberController::class, 'destroy'])->whereNumber('id');
+
+        Route::get('blog-posts', [BlogPostController::class, 'index']);
+        Route::post('blog-posts', [BlogPostController::class, 'store']);
+        Route::get('blog-posts/{id}', [BlogPostController::class, 'show'])->whereNumber('id');
+        Route::put('blog-posts/{id}', [BlogPostController::class, 'update'])->whereNumber('id');
+        Route::delete('blog-posts/{id}', [BlogPostController::class, 'destroy'])->whereNumber('id');
+        Route::post('blog-posts/{id}/image', [BlogPostController::class, 'uploadImage'])->whereNumber('id');
+        Route::delete('blog-posts/{id}/image', [BlogPostController::class, 'removeImage'])->whereNumber('id');
+    });
 });
