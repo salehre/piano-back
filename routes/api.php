@@ -17,6 +17,10 @@ use App\Http\Controllers\Auth\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\UserSubscriptionController;
+use App\Http\Controllers\Admin\ClubMemberController;
+use App\Http\Controllers\Admin\ContactMessageController;
+use App\Http\Controllers\Admin\BlogPostController;
+use App\Http\Controllers\Api\BlogController;
 
 // همه‌ی مسیرها زیر /api هستن. ترتیب فراخوانی فرانت: GET /sanctum/csrf-cookie (یک بار) و بعد بقیه با هدر X-XSRF-TOKEN
 
@@ -85,12 +89,24 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
     Route::delete('library/songs/{songId}', [LibraryController::class, 'destroy'])->where('songId', '[A-Za-z0-9_\-]{1,100}');
 });
 
+Route::prefix('blog')->middleware('throttle:600,1')->group(function () {
+    Route::get('/', [BlogController::class, 'index']);
+    Route::get('sitemap', [BlogController::class, 'sitemap']);
+    Route::get('images/{file}', [BlogController::class, 'image']);
+    Route::get('{slug}', [BlogController::class, 'show']);
+});
+
 // پنل ادمین (/api/admin/*): فقط کاربر وارد‌شده با نقش admin یا support (ستون users.status).
 // مسیری که فقط ادمین باید ببینه (نه پشتیبان) رو داخل Route::middleware('status:admin')->group(...) بنویس.
 Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'throttle:user-data'])->group(function () {
     Route::get('stats', [DashboardController::class, 'stats']);
     Route::get('users', [UserController::class, 'index']);
     Route::get('users/{id}', [UserController::class, 'show'])->whereNumber('id');
+    Route::get('contact-messages', [ContactMessageController::class, 'index']);
+    Route::post('contact-messages/mark-all-read', [ContactMessageController::class, 'markAllRead']);
+    Route::get('contact-messages/{id}', [ContactMessageController::class, 'show'])->whereNumber('id');
+    Route::patch('contact-messages/{id}', [ContactMessageController::class, 'update'])->whereNumber('id');
+    Route::get('club-members', [ClubMemberController::class, 'index']);
 });
 
 Route::middleware('status:admin')->group(function () {
@@ -98,4 +114,14 @@ Route::middleware('status:admin')->group(function () {
     Route::delete('users/{id}', [UserController::class, 'destroy'])->whereNumber('id');
     Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
     Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
+    Route::delete('contact-messages/{id}', [ContactMessageController::class, 'destroy'])->whereNumber('id');
+    Route::get('club-members/export', [ClubMemberController::class, 'export']);
+    Route::delete('club-members/{id}', [ClubMemberController::class, 'destroy'])->whereNumber('id');
+    Route::get('blog-posts', [BlogPostController::class, 'index']);
+    Route::post('blog-posts', [BlogPostController::class, 'store']);
+    Route::get('blog-posts/{id}', [BlogPostController::class, 'show'])->whereNumber('id');
+    Route::put('blog-posts/{id}', [BlogPostController::class, 'update'])->whereNumber('id');
+    Route::delete('blog-posts/{id}', [BlogPostController::class, 'destroy'])->whereNumber('id');
+    Route::post('blog-posts/{id}/image', [BlogPostController::class, 'uploadImage'])->whereNumber('id');
+    Route::delete('blog-posts/{id}/image', [BlogPostController::class, 'removeImage'])->whereNumber('id');
 });

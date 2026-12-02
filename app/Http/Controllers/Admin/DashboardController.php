@@ -27,6 +27,7 @@ class DashboardController extends Controller
                 ],
                 'premiumActive' => Subscription::where('expires_at', '>', $now)->count(),
                 'contactMessages' => ContactMessage::count(),
+                'contactUnread' => ContactMessage::whereNull('read_at')->count(),
                 'club' => [
                     'total' => ClubMember::count(),
                     'confirmed' => ClubMember::whereNotNull('confirmed_at')->count(),
