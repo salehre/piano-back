@@ -67,4 +67,42 @@ class PlanRulesTest extends TestCase
         $this->assertSame(7, PlanRules::TRIAL_DAYS);
         $this->assertEquals($this->at('2026-11-28 12:00:00'), PlanRules::trialExpiry($this->at('2026-11-21 12:00:00')));
     }
+
+    public function test_trial_expiry_and_recording_limit_follow_settings(): void
+    {
+        $this->assertEquals($this->at('2026-12-05 12:00:00'), PlanRules::trialExpiry($this->at('2026-11-21 12:00:00'), 14));
+
+        $settings = ['trialDays' => 14, 'recordingsFree' => 3, 'recordingsPremium' => 12];
+        $this->assertSame(3, PlanRules::recordingLimit(false, $settings));
+        $this->assertSame(12, PlanRules::recordingLimit(true, $settings));
+        // بدون تنظیمات همون پیش‌فرض‌ها
+        $this->assertSame(PlanRules::RECORDINGS_FREE, PlanRules::recordingLimit(false));
+        $this->assertSame(PlanRules::RECORDINGS_PREMIUM, PlanRules::recordingLimit(true));
+    }
+
+    public function test_normalize_settings_falls_back_to_defaults_per_field(): void
+    {
+        $this->assertSame(PlanRules::defaultSettings(), PlanRules::normalizeSettings(null));
+        $this->assertSame(PlanRules::defaultSettings(), PlanRules::normalizeSettings('junk'));
+        $this->assertSame(
+            ['trialDays' => 14, 'recordingsFree' => PlanRules::RECORDINGS_FREE, 'recordingsPremium' => 20],
+            PlanRules::normalizeSettings(['trialDays' => 14, 'recordingsFree' => 999, 'recordingsPremium' => 20]),
+        );
+        $this->assertSame(PlanRules::TRIAL_DAYS, PlanRules::normalizeSettings(['trialDays' => '14'])['trialDays']);
+    }
+
+    public function test_validate_settings(): void
+    {
+        $ok = ['trialDays' => 14, 'recordingsFree' => 5, 'recordingsPremium' => 30];
+        $this->assertSame([$ok, null], PlanRules::validateSettings($ok));
+        $this->assertSame([$ok, null], PlanRules::validateSettings($ok + ['extra' => 1]));
+
+        $this->assertSame('admin.errors.settings.trialDays', PlanRules::validateSettings(['trialDays' => 0] + $ok)[1]['key']);
+        $this->assertSame('admin.errors.settings.trialDays', PlanRules::validateSettings(['trialDays' => 91] + $ok)[1]['key']);
+        $this->assertSame('admin.errors.settings.trialDays', PlanRules::validateSettings(['trialDays' => '7'] + $ok)[1]['key']);
+        $this->assertSame('admin.errors.settings.recordings', PlanRules::validateSettings(['recordingsFree' => 0] + $ok)[1]['key']);
+        $this->assertSame('admin.errors.settings.recordings', PlanRules::validateSettings(['recordingsPremium' => 31] + $ok)[1]['key']);
+        $this->assertSame('admin.errors.settings.recordings', PlanRules::validateSettings(['trialDays' => 7])[1]['key']);
+        $this->assertSame('admin.errors.settings.recordingsOrder', PlanRules::validateSettings(['recordingsFree' => 10, 'recordingsPremium' => 9] + $ok)[1]['key']);
+    }
 }

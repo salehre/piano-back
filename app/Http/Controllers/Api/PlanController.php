@@ -7,6 +7,7 @@ use App\Models\Subscription;
 use App\Support\ApiError;
 use App\Support\AuthRules;
 use App\Support\PlanRules;
+use App\Support\PlanSettings;
 use DateTimeImmutable;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\JsonResponse;
@@ -24,6 +25,20 @@ class PlanController extends Controller
     }
 
     /**
+     * تنظیمات عمومی پلن (بدون ورود): روزهای دوره‌ی آزمایشی و سقف ضبط‌ها؛ ادمین از پنل عوضشون می‌کنه.
+     * فرانت برای نمایش (صفحه‌ی قیمت‌ها) و قفل ظاهری ضبط‌ها ازش استفاده می‌کنه؛ مرجع واقعی همیشه سروره.
+     */
+    public function config(): JsonResponse
+    {
+        $settings = PlanSettings::get();
+
+        return response()->json([
+            'trialDays' => $settings['trialDays'],
+            'recordings' => ['free' => $settings['recordingsFree'], 'premium' => $settings['recordingsPremium']],
+        ]);
+    }
+
+    /**
      * شروع دوره‌ی آزمایشی؛ برای هر حساب فقط یک بار. سرور زمان پایان رو خودش حساب می‌کنه.
      * خطاها: 409 با plan.trialUsed (قبلاً استفاده شده) یا plan.alreadyPremium (الان پریمیوم هست).
      */
@@ -31,9 +46,10 @@ class PlanController extends Controller
     {
         $userId = $request->user()->id;
         $now = $this->now();
+        $trialDays = PlanSettings::get()['trialDays'];
 
         try {
-            [$decision, $sub] = DB::transaction(function () use ($userId, $now) {
+            [$decision, $sub] = DB::transaction(function () use ($userId, $now, $trialDays) {
                 $sub = Subscription::where('user_id', $userId)->lockForUpdate()->first();
 
                 $decision = PlanRules::trialDecision($sub?->toState(), $now);
@@ -43,7 +59,7 @@ class PlanController extends Controller
 
                 $attributes = [
                     'source' => 'trial',
-                    'expires_at' => PlanRules::trialExpiry($now),
+                    'expires_at' => PlanRules::trialExpiry($now, $trialDays),
                     'trial_used_at' => $now,
                 ];
                 if ($sub === null) {

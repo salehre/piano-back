@@ -1,10 +1,13 @@
 <?php
 
 use App\Http\Controllers\Admin\BlogPostController;
+use App\Http\Controllers\Admin\ClubCampaignController;
 use App\Http\Controllers\Admin\ClubMemberController;
 use App\Http\Controllers\Admin\ContactMessageController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FaqItemController;
+use App\Http\Controllers\Admin\PlanSettingsController;
+use App\Http\Controllers\Admin\SubscriptionController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\UserSubscriptionController;
 use App\Http\Controllers\Api\BlogController;
@@ -51,6 +54,9 @@ Route::post('contact', [ContactController::class, 'store'])->middleware('throttl
 
 // سؤال‌های متداول عمومی (بدون ورود)
 Route::get('faq', [FaqController::class, 'index'])->middleware('throttle:600,1');
+
+// تنظیمات عمومی پلن (روزهای دوره‌ی آزمایشی و سقف ضبط‌ها)؛ ادمین از پنل عوضشون می‌کنه
+Route::get('plan/config', [PlanController::class, 'config'])->middleware('throttle:600,1');
 
 // داده‌ی کاربر وارد‌شده
 Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
@@ -114,6 +120,7 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
     Route::get('contact-messages/{id}', [ContactMessageController::class, 'show'])->whereNumber('id');
     Route::patch('contact-messages/{id}', [ContactMessageController::class, 'update'])->whereNumber('id');
     Route::get('club-members', [ClubMemberController::class, 'index']);
+    Route::get('subscriptions', [SubscriptionController::class, 'index']);
 
     // فقط ادمین (پشتیبان فقط می‌بینه)
     Route::middleware('status:admin')->group(function () {
@@ -122,10 +129,19 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
         Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
 
+        Route::get('settings/plan', [PlanSettingsController::class, 'show']);
+        Route::put('settings/plan', [PlanSettingsController::class, 'update']);
+
         Route::delete('contact-messages/{id}', [ContactMessageController::class, 'destroy'])->whereNumber('id');
 
         Route::get('club-members/export', [ClubMemberController::class, 'export']);
         Route::delete('club-members/{id}', [ClubMemberController::class, 'destroy'])->whereNumber('id');
+
+        // ایمیل به اعضای تأییدشده‌ی باشگاه (مسیر ثابت test قبل از {id})
+        Route::get('club-campaigns', [ClubCampaignController::class, 'index']);
+        Route::post('club-campaigns', [ClubCampaignController::class, 'store'])->middleware('throttle:10,1');
+        Route::post('club-campaigns/test', [ClubCampaignController::class, 'test'])->middleware('throttle:10,1');
+        Route::get('club-campaigns/{id}', [ClubCampaignController::class, 'show'])->whereNumber('id');
 
         Route::get('blog-posts', [BlogPostController::class, 'index']);
         Route::post('blog-posts', [BlogPostController::class, 'store']);

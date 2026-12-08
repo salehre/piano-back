@@ -9,6 +9,7 @@ use App\Models\User;
 use App\Support\ApiError;
 use App\Support\AuthRules;
 use App\Support\PlanRules;
+use App\Support\PlanSettings;
 use App\Support\RecordingRules;
 use DateTimeImmutable;
 use Illuminate\Database\UniqueConstraintViolationException;
@@ -208,6 +209,6 @@ class RecordingController extends Controller
         $state = Subscription::where('user_id', $userId)->first()?->toState();
         $now = DateTimeImmutable::createFromInterface(now());
 
-        return PlanRules::recordingLimit(PlanRules::isPremium($state, $now));
+        return PlanRules::recordingLimit(PlanRules::isPremium($state, $now), PlanSettings::get());
     }
 }
