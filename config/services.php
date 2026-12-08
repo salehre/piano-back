@@ -37,6 +37,9 @@ return [
         ],
     ],
 
+    // آدرس سایت (فرانت)؛ بعد از پرداخت کاربر به اینجا برمی‌گرده
+    'frontend_url' => env('FRONTEND_URL', 'http://localhost:8087'),
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

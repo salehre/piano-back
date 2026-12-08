@@ -6,6 +6,8 @@ use App\Http\Controllers\Controller;
 use App\Models\Subscription;
 use App\Support\ApiError;
 use App\Support\AuthRules;
+use App\Support\GatewayRules;
+use App\Support\GatewaySettings;
 use App\Support\PlanRules;
 use App\Support\PlanSettings;
 use DateTimeImmutable;
@@ -31,11 +33,15 @@ class PlanController extends Controller
     public function config(): JsonResponse
     {
         $settings = PlanSettings::get();
+        $payment = GatewaySettings::payment();
 
         return response()->json([
             'trialDays' => $settings['trialDays'],
             'recordings' => ['free' => $settings['recordingsFree'], 'premium' => $settings['recordingsPremium']],
-        ]);
+            // قیمت‌ها (تومان) و اینکه خرید آنلاین فعاله یا نه؛ از «درگاه‌ها ← درگاه بانکی» پنل میاد
+            'prices' => ['monthly' => $payment['priceMonthly'], 'yearly' => $payment['priceYearly']],
+            'paymentEnabled' => GatewayRules::paymentUsable($payment),
+        ])->header('Cache-Control', 'no-store'); // قیمت‌ها رو ادمین عوض می‌کنه؛ نباید از کش مرورگر بیاد
     }
 
     /**

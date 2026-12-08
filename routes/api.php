@@ -6,7 +6,10 @@ use App\Http\Controllers\Admin\ClubMemberController;
 use App\Http\Controllers\Admin\ContactMessageController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FaqItemController;
+use App\Http\Controllers\Admin\PaymentController as AdminPaymentController;
+use App\Http\Controllers\Admin\PaymentGatewayController;
 use App\Http\Controllers\Admin\PlanSettingsController;
+use App\Http\Controllers\Admin\SmsGatewayController;
 use App\Http\Controllers\Admin\SubscriptionController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\UserSubscriptionController;
@@ -17,6 +20,7 @@ use App\Http\Controllers\Api\FaqController;
 use App\Http\Controllers\Api\FavoriteController;
 use App\Http\Controllers\Api\LearningController;
 use App\Http\Controllers\Api\LibraryController;
+use App\Http\Controllers\Api\PaymentController;
 use App\Http\Controllers\Api\PlanController;
 use App\Http\Controllers\Api\PracticeController;
 use App\Http\Controllers\Api\ProgressController;
@@ -58,6 +62,9 @@ Route::get('faq', [FaqController::class, 'index'])->middleware('throttle:600,1')
 // تنظیمات عمومی پلن (روزهای دوره‌ی آزمایشی و سقف ضبط‌ها)؛ ادمین از پنل عوضشون می‌کنه
 Route::get('plan/config', [PlanController::class, 'config'])->middleware('throttle:600,1');
 
+// برگشت کاربر از درگاه بانک (زرین‌پال با GET، آی‌دی‌پی با POST)؛ بدون ورود، اعتبار با تأیید نهایی بانک
+Route::match(['get', 'post'], 'payments/callback/{provider}', [PaymentController::class, 'callback'])->middleware('throttle:60,1');
+
 // داده‌ی کاربر وارد‌شده
 Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
     // امتیاز آهنگ‌ها
@@ -81,6 +88,7 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
     // پلن (رایگان / پریمیوم) و دوره‌ی آزمایشی
     Route::get('plan', [PlanController::class, 'show']);
     Route::post('plan/trial', [PlanController::class, 'startTrial']);
+    Route::post('plan/checkout', [PaymentController::class, 'checkout'])->middleware('throttle:10,1');
 
     // مسیر یادگیری و تمرین گوش
     Route::get('learning', [LearningController::class, 'index']);
@@ -131,6 +139,17 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
 
         Route::get('settings/plan', [PlanSettingsController::class, 'show']);
         Route::put('settings/plan', [PlanSettingsController::class, 'update']);
+
+        // درگاه‌ها: بانکی (زرین‌پال/آی‌دی‌پی) و پیامکی (sms.ir)
+        Route::get('gateways/payment', [PaymentGatewayController::class, 'show']);
+        Route::put('gateways/payment', [PaymentGatewayController::class, 'update']);
+        Route::get('payments', [AdminPaymentController::class, 'index']);
+        Route::post('payments/{id}/confirm', [AdminPaymentController::class, 'confirm'])->whereNumber('id')->middleware('throttle:30,1');
+        Route::post('payments/{id}/reject', [AdminPaymentController::class, 'reject'])->whereNumber('id')->middleware('throttle:30,1');
+        Route::get('gateways/sms', [SmsGatewayController::class, 'show']);
+        Route::put('gateways/sms', [SmsGatewayController::class, 'update']);
+        Route::post('gateways/sms/credit', [SmsGatewayController::class, 'credit'])->middleware('throttle:10,1');
+        Route::post('gateways/sms/test', [SmsGatewayController::class, 'test'])->middleware('throttle:5,1');
 
         Route::delete('contact-messages/{id}', [ContactMessageController::class, 'destroy'])->whereNumber('id');
 
