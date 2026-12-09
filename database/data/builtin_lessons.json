@@ -1,0 +1,2743 @@
+[
+  {
+    "slug": "keys",
+    "titles": {
+      "fa": "آشنایی با کلیدها",
+      "en": "Meet the keys",
+      "ar": "تعرّف على المفاتيح",
+      "tr": "Tuşlarla tanış"
+    },
+    "descs": {
+      "fa": "کلیدهای سفید، نام نت‌ها و اکتاو",
+      "en": "White keys, note names and the octave",
+      "ar": "المفاتيح البيضاء وأسماء النغمات والأوكتاف",
+      "tr": "Beyaz tuşlar, nota adları ve oktav"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کیبورد یک الگوی ثابت از کلیدها رو بارها تکرار می‌کنه. کلیدهای سفید با حرف‌های A تا G نام‌گذاری می‌شن و کلیدهای سیاه دسته‌های دوتایی و سه‌تایی دارن.",
+          "en": "The keyboard repeats the same pattern of keys again and again. White keys are named with the letters A to G, and black keys sit in groups of two and three.",
+          "ar": "يتكرر على لوحة المفاتيح نفس نمط المفاتيح مرارًا. تُسمّى المفاتيح البيضاء بالأحرف من A إلى G، وتأتي المفاتيح السوداء في مجموعات من اثنين وثلاثة.",
+          "tr": "Klavye aynı tuş desenini tekrar tekrar sürdürür. Beyaz tuşlar A'dan G'ye harflerle adlandırılır; siyah tuşlar ikili ve üçlü gruplar halindedir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "نت C (دو) رو پیدا کن: کلید سفیدی که درست سمت چپ دسته‌ی دو کلید سیاهه. C روشن رو بزن.",
+          "en": "Find C: it is the white key just left of the group of two black keys. Press the lit C.",
+          "ar": "اعثر على C: إنه المفتاح الأبيض المجاور مباشرة (إلى اليسار) لمجموعة المفتاحين الأسودين. اضغط C المضيء.",
+          "tr": "Do'yu (C) bul: iki siyah tuşluk grubun hemen solundaki beyaz tuştur. Yanan C'ye bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "D4",
+          "E4",
+          "F4",
+          "G4",
+          "A4",
+          "B4",
+          "C5"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "حالا کلیدهای سفید رو از C به سمت راست بزن: C D E F G A B و دوباره C. هر کلید به راست‌تر، صدای زیرتری داره.",
+          "en": "Now play the white keys upward from C: C D E F G A B and C again. Each key to the right sounds higher.",
+          "ar": "الآن اعزف المفاتيح البيضاء صعودًا من C: C D E F G A B ثم C مرة أخرى. كل مفتاح إلى اليمين صوته أعلى.",
+          "tr": "Şimdi C'den sağa doğru beyaz tuşları çal: C D E F G A B ve yine C. Sağa gittikçe ses incelir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "فاصله‌ی یک C تا C بعدی یک اکتاو است. هر چیزی که روی پیانو می‌زنی از همین الگوی تکراری ساخته شده.",
+          "en": "From one C to the next C is an octave. Everything you play on a piano is built from this repeating pattern.",
+          "ar": "المسافة من C إلى C التالية تسمى أوكتافًا. كل ما تعزفه على البيانو مبني على هذا النمط المتكرر.",
+          "tr": "Bir C'den sonraki C'ye bir oktav denir. Piyanoda çaldığın her şey bu tekrar eden desenden kurulur."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "توی الفبای موسیقی، بعد از نت G چه نتی میاد؟",
+          "en": "Which note comes right after G in the musical alphabet?",
+          "ar": "في الأبجدية الموسيقية، ما النغمة التي تأتي بعد G؟",
+          "tr": "Müzik alfabesinde G'den hemen sonra hangi nota gelir?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "A",
+              "en": "A",
+              "ar": "A",
+              "tr": "A"
+            },
+            {
+              "fa": "F",
+              "en": "F",
+              "ar": "F",
+              "tr": "F"
+            },
+            {
+              "fa": "B",
+              "en": "B",
+              "ar": "B",
+              "tr": "B"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "فاصله‌ی یک C تا C بعدی چی نام داره؟",
+          "en": "The distance from one C to the next C is called…",
+          "ar": "تسمى المسافة من C إلى C التالية…",
+          "tr": "Bir C'den sonraki C'ye olan uzaklığa ne denir?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "اُکتاو",
+              "en": "an octave",
+              "ar": "أوكتاف",
+              "tr": "Oktav"
+            },
+            {
+              "fa": "پنجم",
+              "en": "a fifth",
+              "ar": "خامسة",
+              "tr": "Beşli"
+            },
+            {
+              "fa": "گام",
+              "en": "a scale",
+              "ar": "سلمًا",
+              "tr": "Gam"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "sharps",
+    "titles": {
+      "fa": "کلیدهای سیاه",
+      "en": "Black keys",
+      "ar": "المفاتيح السوداء",
+      "tr": "Siyah tuşlar"
+    },
+    "descs": {
+      "fa": "دیِز و بِمل",
+      "en": "Sharps and flats",
+      "ar": "الدييز والبيمول",
+      "tr": "Diyez ve bemol"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "هر کلید سیاه، دیِز (♯) کلید سفید سمت چپش یا بِمل (♭) کلید سفید سمت راستشه. دیِز یعنی کمی زیرتر و بِمل یعنی کمی بم‌تر.",
+          "en": "A black key is a sharp (♯) of the white key on its left, or a flat (♭) of the white key on its right. Sharp means a little higher, flat means a little lower.",
+          "ar": "المفتاح الأسود هو دييز (♯) للمفتاح الأبيض الذي على يساره، أو بيمول (♭) للمفتاح الأبيض الذي على يمينه. الدييز يعني أعلى قليلًا، والبيمول يعني أدنى قليلًا.",
+          "tr": "Siyah tuş, solundaki beyaz tuşun diyezi (♯) ya da sağındaki beyaz tuşun bemolüdür (♭). Diyez biraz daha ince, bemol biraz daha kalın demektir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C#4",
+          "D#4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "C♯ و بعد D♯ رو بزن؛ دو کلید سیاه اول.",
+          "en": "Play C♯ and then D♯, the first two black keys.",
+          "ar": "اعزف C♯ ثم D♯، أول مفتاحين أسودين.",
+          "tr": "C♯ ve ardından D♯ çal; ilk iki siyah tuş."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "F#4",
+          "G#4",
+          "A#4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "حالا F♯ و G♯ و A♯ رو بزن؛ دسته‌ی سه‌تایی.",
+          "en": "Now play F♯, G♯ and A♯, the group of three black keys.",
+          "ar": "الآن اعزف F♯ وG♯ وA♯، مجموعة المفاتيح السوداء الثلاثة.",
+          "tr": "Şimdi F♯, G♯ ve A♯ çal; üçlü siyah tuş grubu."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "C♯ و D♭ یک کلیدن با دو اسم. هر دو رو توی نت‌ها می‌بینی.",
+          "en": "C♯ and D♭ are the same key with two names. You will meet both in sheet music.",
+          "ar": "C♯ وD♭ هما المفتاح نفسه باسمين. ستصادف الاثنين في النوتة الموسيقية.",
+          "tr": "C♯ ve D♭ aynı tuşun iki adıdır. Notalarda ikisini de göreceksin."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "اگه C رو یک نیم‌پرده بالا ببریم می‌شه…",
+          "en": "Raising C by one semitone gives…",
+          "ar": "رفع C نصف بعد يعطي…",
+          "tr": "C'yi yarım ses yükseltmek şunu verir…"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "C♯",
+              "en": "C♯",
+              "ar": "C♯",
+              "tr": "C♯"
+            },
+            {
+              "fa": "C♭",
+              "en": "C♭",
+              "ar": "C♭",
+              "tr": "C♭"
+            },
+            {
+              "fa": "D",
+              "en": "D",
+              "ar": "D",
+              "tr": "D"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "بین E و F چند نیم‌پرده فاصله‌ست؟",
+          "en": "How many semitones are there between E and F?",
+          "ar": "كم نصف بعد بين E وF؟",
+          "tr": "E ile F arasında kaç yarım ses vardır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "1",
+              "en": "1",
+              "ar": "1",
+              "tr": "1"
+            },
+            {
+              "fa": "2",
+              "en": "2",
+              "ar": "2",
+              "tr": "2"
+            },
+            {
+              "fa": "0",
+              "en": "0",
+              "ar": "0",
+              "tr": "0"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "major-scale",
+    "titles": {
+      "fa": "گام ماژور",
+      "en": "The major scale",
+      "ar": "السلم الكبير",
+      "tr": "Majör gam"
+    },
+    "descs": {
+      "fa": "پرده، نیم‌پرده و صدای شاد",
+      "en": "Whole steps, half steps and the happy sound",
+      "ar": "الأبعاد الكاملة ونصف الأبعاد والصوت المبهج",
+      "tr": "Tam ses, yarım ses ve neşeli tını"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "گام مثل یک نردبان از نت‌هاست. گام ماژور این الگوی فاصله‌ها رو داره: پرده، پرده، نیم‌پرده، پرده، پرده، پرده، نیم‌پرده. نیم‌پرده نزدیک‌ترین کلیده و پرده یک کلید رو رد می‌کنه.",
+          "en": "A scale is a ladder of notes. The major scale follows this pattern of steps: whole, whole, half, whole, whole, whole, half. A half step is the nearest key, a whole step skips one.",
+          "ar": "السلم سلّم من النغمات. يتبع السلم الكبير هذا النمط من الأبعاد: كامل، كامل، نصف، كامل، كامل، كامل، نصف. نصف البعد هو أقرب مفتاح، والبعد الكامل يتخطى مفتاحًا واحدًا.",
+          "tr": "Gam, notalardan oluşan bir merdivendir. Majör gam şu aralık desenini izler: tam, tam, yarım, tam, tam, tam, yarım. Yarım ses en yakın tuştur, tam ses bir tuşu atlar."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "D4",
+          "E4",
+          "F4",
+          "G4",
+          "A4",
+          "B4",
+          "C5"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "گام دو ماژور (C) رو بزن: C D E F G A B C. فقط کلیدهای سفید داره.",
+          "en": "Play the C major scale: C D E F G A B C. It uses only white keys.",
+          "ar": "اعزف سلم دو الكبير: C D E F G A B C. وهو يستخدم المفاتيح البيضاء فقط.",
+          "tr": "Do majör gamını çal: C D E F G A B C. Sadece beyaz tuşlar kullanılır."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "همین الگو از هر نت دیگه‌ای شروع بشه یک گام ماژوره. از G شروع کنی یک کلید سیاه لازم داری: F♯.",
+          "en": "The same pattern starting from any note gives a major scale. Starting on G, you need one black key: F♯.",
+          "ar": "النمط نفسه يعطي سلمًا كبيرًا عند البدء من أي نغمة. فعند البدء من G تحتاج إلى مفتاح أسود واحد: F♯.",
+          "tr": "Aynı desen herhangi bir notadan başlarsa majör gam verir. G'den başlarsan bir siyah tuş gerekir: F♯."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "G3",
+          "A3",
+          "B3",
+          "C4",
+          "D4",
+          "E4",
+          "F#4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "گام سل ماژور (G) رو بزن: G A B C D E F♯ G.",
+          "en": "Play the G major scale: G A B C D E F♯ G.",
+          "ar": "اعزف سلم صول الكبير: G A B C D E F♯ G.",
+          "tr": "Sol majör gamını çal: G A B C D E F♯ G."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم الگوی نیم‌پرده، هر گام ماژور رو می‌سازه؟",
+          "en": "Which semitone pattern builds every major scale?",
+          "ar": "أي نمط من أنصاف الأبعاد يبني كل سلم كبير؟",
+          "tr": "Hangi yarım ses deseni her majör gamı oluşturur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "2‑2‑1‑2‑2‑2‑1",
+              "en": "2‑2‑1‑2‑2‑2‑1",
+              "ar": "2‑2‑1‑2‑2‑2‑1",
+              "tr": "2‑2‑1‑2‑2‑2‑1"
+            },
+            {
+              "fa": "2‑1‑2‑2‑1‑2‑2",
+              "en": "2‑1‑2‑2‑1‑2‑2",
+              "ar": "2‑1‑2‑2‑1‑2‑2",
+              "tr": "2‑1‑2‑2‑1‑2‑2"
+            },
+            {
+              "fa": "1‑1‑2‑2‑2‑2‑1",
+              "en": "1‑1‑2‑2‑2‑2‑1",
+              "ar": "1‑1‑2‑2‑2‑2‑1",
+              "tr": "1‑1‑2‑2‑2‑2‑1"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم گام ماژور دقیقاً یک دیِز داره؟",
+          "en": "Which major scale has exactly one sharp?",
+          "ar": "أي سلم كبير فيه دييز واحد فقط؟",
+          "tr": "Hangi majör gamda tam olarak bir diyez vardır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "G",
+              "en": "G",
+              "ar": "G",
+              "tr": "G"
+            },
+            {
+              "fa": "C",
+              "en": "C",
+              "ar": "C",
+              "tr": "C"
+            },
+            {
+              "fa": "D",
+              "en": "D",
+              "ar": "D",
+              "tr": "D"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "staff-treble",
+    "titles": {
+      "fa": "خواندن کلید سل",
+      "en": "Reading the treble clef",
+      "ar": "قراءة مفتاح صول",
+      "tr": "Sol anahtarını okumak"
+    },
+    "descs": {
+      "fa": "نت‌های روی خط‌ها و فاصله‌ها",
+      "en": "Notes on the lines and spaces",
+      "ar": "النغمات على الخطوط وبينها",
+      "tr": "Çizgilerdeki ve aralardaki notalar"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": {
+          "clef": "treble",
+          "notes": [
+            "E4",
+            "G4",
+            "B4",
+            "D5",
+            "F5"
+          ]
+        },
+        "text": {
+          "fa": "نت‌ها روی حاملِ پنج‌خطی نوشته می‌شن. کلید سل برای نت‌های زیرتره و معمولاً با دست راست زده می‌شه. از خط پایین به بالا، خط‌ها E و G و B و D و F هستن.",
+          "en": "Sheet music is written on a staff of five lines. The treble clef is used for higher notes, usually played with the right hand. Reading from the bottom line up, the lines are E, G, B, D, F.",
+          "ar": "تُكتب النغمات على مدرج موسيقي من خمسة خطوط. يُستخدم مفتاح صول للنغمات الأعلى، وتعزفه عادةً اليد اليمنى. من الخط السفلي إلى الأعلى، الخطوط هي E وG وB وD وF.",
+          "tr": "Notalar beş çizgili bir porteye yazılır. Sol anahtarı daha tiz notalar için kullanılır ve genelde sağ elle çalınır. Alt çizgiden yukarı doğru çizgiler E, G, B, D, F'dir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "C4"
+        ],
+        "staff": {
+          "clef": "treble"
+        },
+        "text": {
+          "fa": "دوی وسط (C وسط) روی یک خط کوچیکِ اضافه (خط کمکی) درست زیر حامل می‌شینه. دوی وسط رو بزن.",
+          "en": "Middle C sits on a short extra line (a ledger line) just below the staff. Press middle C.",
+          "ar": "نغمة دو الوسطى تقع على خط إضافي قصير أسفل المدرج مباشرة. اضغط مفتاح دو الوسطى.",
+          "tr": "Orta Do, portenin hemen altındaki kısa bir ek çizgi üzerinde durur. Orta Do'ya bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "E4"
+        ],
+        "staff": {
+          "clef": "treble"
+        },
+        "text": {
+          "fa": "خط اول (پایینی) نت E هست. کلید نتی که روی حامل می‌بینی رو بزن.",
+          "en": "The bottom line is E. Press the key for the note on the staff.",
+          "ar": "الخط الأول (الأسفل) هو E. اضغط مفتاح النغمة التي تراها على المدرج.",
+          "tr": "En alttaki çizgi E'dir. Portede gördüğün notanın tuşuna bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "G4"
+        ],
+        "staff": {
+          "clef": "treble"
+        },
+        "text": {
+          "fa": "خط دوم نت G هست. کلید این نت رو بزن.",
+          "en": "The second line is G. Press the key for this note.",
+          "ar": "الخط الثاني هو G. اضغط مفتاح هذه النغمة.",
+          "tr": "İkinci çizgi G'dir. Bu notanın tuşuna bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "B4"
+        ],
+        "staff": {
+          "clef": "treble"
+        },
+        "text": {
+          "fa": "خط وسط نت B هست. کلید این نت رو بزن.",
+          "en": "The middle line is B. Press the key for this note.",
+          "ar": "الخط الأوسط هو B. اضغط مفتاح هذه النغمة.",
+          "tr": "Orta çizgi B'dir. Bu notanın tuşuna bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": {
+          "clef": "treble",
+          "notes": [
+            "F4",
+            "A4",
+            "C5",
+            "E5"
+          ]
+        },
+        "text": {
+          "fa": "فاصله‌های بین خط‌ها، از پایین به بالا، F و A و C و E رو می‌سازن.",
+          "en": "The spaces between the lines spell F, A, C, E from the bottom up.",
+          "ar": "المسافات بين الخطوط، من الأسفل إلى الأعلى، تكوّن F وA وC وE.",
+          "tr": "Çizgiler arasındaki boşluklar aşağıdan yukarı F, A, C, E notalarını verir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "F4",
+          "A4",
+          "C5"
+        ],
+        "staff": {
+          "clef": "treble"
+        },
+        "text": {
+          "fa": "حالا سه نت داخل فاصله‌ها رو از چپ به راست بخون و بزن.",
+          "en": "Now read the three notes in the spaces, left to right, and play them.",
+          "ar": "اقرأ الآن النغمات الثلاث الواقعة بين الخطوط من اليسار إلى اليمين، واعزفها.",
+          "tr": "Şimdi boşluklardaki üç notayı soldan sağa oku ve çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "E4",
+          "G4",
+          "F4",
+          "A4",
+          "G4"
+        ],
+        "staff": {
+          "clef": "treble"
+        },
+        "text": {
+          "fa": "این ملودی کوتاه رو از چپ به راست بخون. نت‌های روی خط و توی فاصله قاطی هستن.",
+          "en": "Read this short melody from left to right. Notes on lines and in spaces are mixed together.",
+          "ar": "اقرأ هذه الجملة اللحنية القصيرة من اليسار إلى اليمين. النغمات على الخطوط وبينها متداخلة.",
+          "tr": "Bu kısa melodiyi soldan sağa oku. Çizgi ve boşluktaki notalar karışık."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم نت روی خط اولِ (پایین‌ترین خط) حامل سل می‌شینه؟",
+          "en": "Which note sits on the bottom line of the treble staff?",
+          "ar": "أي نغمة تقع على الخط الأول (الأسفل) في مدرج مفتاح صول؟",
+          "tr": "Sol anahtarı portesinde en alttaki çizgide hangi nota durur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "E",
+              "en": "E",
+              "ar": "E",
+              "tr": "E"
+            },
+            {
+              "fa": "G",
+              "en": "G",
+              "ar": "G",
+              "tr": "G"
+            },
+            {
+              "fa": "F",
+              "en": "F",
+              "ar": "F",
+              "tr": "F"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": {
+          "clef": "treble",
+          "notes": [
+            "G4"
+          ]
+        },
+        "text": {
+          "fa": "این کدوم نته؟",
+          "en": "Which note is this?",
+          "ar": "ما هذه النغمة؟",
+          "tr": "Bu hangi nota?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "G",
+              "en": "G",
+              "ar": "G",
+              "tr": "G"
+            },
+            {
+              "fa": "E",
+              "en": "E",
+              "ar": "E",
+              "tr": "E"
+            },
+            {
+              "fa": "B",
+              "en": "B",
+              "ar": "B",
+              "tr": "B"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "staff-bass",
+    "titles": {
+      "fa": "خواندن کلید فا",
+      "en": "Reading the bass clef",
+      "ar": "قراءة مفتاح فا",
+      "tr": "Fa anahtarını okumak"
+    },
+    "descs": {
+      "fa": "نت‌های بم برای دست چپ",
+      "en": "Lower notes for the left hand",
+      "ar": "نغمات أخفض لليد اليسرى",
+      "tr": "Sol el için pes notalar"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": {
+          "clef": "bass",
+          "notes": [
+            "G2",
+            "B2",
+            "D3",
+            "F3",
+            "A3"
+          ]
+        },
+        "text": {
+          "fa": "کلید فا برای نت‌های بم‌تره و معمولاً با دست چپ زده می‌شه. از خط پایین به بالا، خط‌ها G و B و D و F و A هستن.",
+          "en": "The bass clef is used for lower notes, usually played with the left hand. Reading from the bottom line up, the lines are G, B, D, F, A.",
+          "ar": "يُستخدم مفتاح فا للنغمات الأخفض، وتعزفه عادةً اليد اليسرى. من الخط السفلي إلى الأعلى، الخطوط هي G وB وD وF وA.",
+          "tr": "Fa anahtarı daha pes notalar için kullanılır ve genelde sol elle çalınır. Alt çizgiden yukarı doğru çizgiler G, B, D, F, A'dır."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "F3"
+        ],
+        "staff": {
+          "clef": "bass"
+        },
+        "text": {
+          "fa": "خط چهارم نت F هست؛ دو نقطه‌ی کلید فا دورش هستن. کلید نتی که روی حامل می‌بینی رو بزن.",
+          "en": "The fourth line is F; the two dots of the clef sit around it. Press the key for the note on the staff.",
+          "ar": "الخط الرابع هو F؛ تحيط به نقطتا مفتاح فا. اضغط مفتاح النغمة التي تراها على المدرج.",
+          "tr": "Dördüncü çizgi F'dir; fa anahtarının iki noktası onun çevresindedir. Portede gördüğün notanın tuşuna bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "D3"
+        ],
+        "staff": {
+          "clef": "bass"
+        },
+        "text": {
+          "fa": "خط وسط نت D هست. کلید این نت رو بزن.",
+          "en": "The middle line is D. Press the key for this note.",
+          "ar": "الخط الأوسط هو D. اضغط مفتاح هذه النغمة.",
+          "tr": "Orta çizgi D'dir. Bu notanın tuşuna bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "A3"
+        ],
+        "staff": {
+          "clef": "bass"
+        },
+        "text": {
+          "fa": "خط بالایی نت A هست. کلید این نت رو بزن.",
+          "en": "The top line is A. Press the key for this note.",
+          "ar": "الخط العلوي هو A. اضغط مفتاح هذه النغمة.",
+          "tr": "En üstteki çizgi A'dır. Bu notanın tuşuna bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": {
+          "clef": "bass",
+          "notes": [
+            "A2",
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        "text": {
+          "fa": "فاصله‌های بین خط‌های کلید فا، از پایین به بالا، A و C و E و G رو می‌سازن.",
+          "en": "The spaces between the bass lines spell A, C, E, G from the bottom up.",
+          "ar": "المسافات بين خطوط مفتاح فا، من الأسفل إلى الأعلى، تكوّن A وC وE وG.",
+          "tr": "Fa anahtarındaki çizgiler arasındaki boşluklar aşağıdan yukarı A, C, E, G notalarını verir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ],
+        "staff": {
+          "clef": "bass"
+        },
+        "text": {
+          "fa": "سه نت داخل فاصله‌ها رو از چپ به راست بخون و بزن.",
+          "en": "Read the three notes in the spaces, left to right, and play them.",
+          "ar": "اقرأ النغمات الثلاث الواقعة بين الخطوط من اليسار إلى اليمين، واعزفها.",
+          "tr": "Boşluklardaki üç notayı soldan sağa oku ve çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "C4"
+        ],
+        "staff": {
+          "clef": "bass"
+        },
+        "text": {
+          "fa": "دوی وسط روی یک خط کمکی بالای حامل فا می‌شینه؛ همون کلیدیه که زیر حامل سل هم هست. بزنش.",
+          "en": "Middle C sits on a ledger line above the bass staff. It is the same key as the middle C below the treble staff. Press it.",
+          "ar": "نغمة دو الوسطى تقع على خط إضافي فوق مدرج مفتاح فا؛ وهي المفتاح نفسه الذي تراه أسفل مدرج مفتاح صول. اضغطه.",
+          "tr": "Orta Do, fa portesinin üstündeki bir ek çizgide durur; sol anahtarının altındaki tuşla aynı tuştur. Ona bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "read",
+        "notes": [
+          "G3",
+          "F3",
+          "E3",
+          "D3",
+          "C3"
+        ],
+        "staff": {
+          "clef": "bass"
+        },
+        "text": {
+          "fa": "این خط نزولی رو از چپ به راست بخون.",
+          "en": "Read this descending line from left to right.",
+          "ar": "اقرأ هذا الخط الهابط من اليسار إلى اليمين.",
+          "tr": "Bu inen çizgiyi soldan sağa oku."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کلید فا معمولاً با کدوم دست زده می‌شه؟",
+          "en": "The bass clef is usually played with…",
+          "ar": "يُعزف مفتاح فا عادةً باليد…",
+          "tr": "Fa anahtarı genelde hangi elle çalınır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "دست چپ",
+              "en": "the left hand",
+              "ar": "اليسرى",
+              "tr": "Sol elle"
+            },
+            {
+              "fa": "دست راست",
+              "en": "the right hand",
+              "ar": "اليمنى",
+              "tr": "Sağ elle"
+            },
+            {
+              "fa": "هر دو دست به‌یک‌اندازه",
+              "en": "both hands equally",
+              "ar": "اليدين بالتساوي",
+              "tr": "İki elle eşit şekilde"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": {
+          "clef": "bass",
+          "notes": [
+            "A3"
+          ]
+        },
+        "text": {
+          "fa": "این کدوم نته؟",
+          "en": "Which note is this?",
+          "ar": "ما هذه النغمة؟",
+          "tr": "Bu hangi nota?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "A",
+              "en": "A",
+              "ar": "A",
+              "tr": "A"
+            },
+            {
+              "fa": "C",
+              "en": "C",
+              "ar": "C",
+              "tr": "C"
+            },
+            {
+              "fa": "F",
+              "en": "F",
+              "ar": "F",
+              "tr": "F"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "rhythm",
+    "titles": {
+      "fa": "ارزش نت‌ها و ریتم",
+      "en": "Note values and rhythm",
+      "ar": "قيم النغمات والإيقاع",
+      "tr": "Nota değerleri ve ritim"
+    },
+    "descs": {
+      "fa": "نت گرد، سفید، سیاه و چنگ",
+      "en": "Whole, half, quarter and eighth notes",
+      "ar": "الدائرة والبيضاء والسوداء والكروش",
+      "tr": "Birlik, ikilik, dörtlük ve sekizlik notalar"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": {
+          "clef": "treble",
+          "notes": [
+            "G4",
+            "G4",
+            "G4",
+            "G4"
+          ],
+          "beats": [
+            4,
+            2,
+            1,
+            0.5
+          ]
+        },
+        "text": {
+          "fa": "هر نت طولی داره که با ضرب سنجیده می‌شه. از چپ به راست: نت گرد ۴ ضرب، نت سفید ۲ ضرب، نت سیاه ۱ ضرب و نت چنگ نیم‌ضرب طول می‌کشه.",
+          "en": "Every note has a length measured in beats. From left to right: a whole note lasts 4 beats, a half note 2 beats, a quarter note 1 beat and an eighth note half a beat.",
+          "ar": "لكل نغمة طول يُقاس بالضربات. من اليسار إلى اليمين: الدائرة تدوم 4 ضربات، والبيضاء ضربتين، والسوداء ضربة واحدة، والكروش نصف ضربة.",
+          "tr": "Her notanın vuruşla ölçülen bir uzunluğu vardır. Soldan sağa: birlik nota 4 vuruş, ikilik nota 2 vuruş, dörtlük nota 1 vuruş, sekizlik nota yarım vuruş sürer."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "C4",
+          "C4",
+          "C4"
+        ],
+        "staff": {
+          "clef": "treble",
+          "notes": [
+            "C4",
+            "C4",
+            "C4",
+            "C4"
+          ],
+          "beats": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "text": {
+          "fa": "چهار نت سیاه یک میزانِ ۴/۴ رو پر می‌کنن. یکنواخت ۱‑۲‑۳‑۴ بشمار و روی هر شمارش C بزن.",
+          "en": "Four quarter notes fill one bar of 4/4 time. Count 1‑2‑3‑4 steadily and press C on each count.",
+          "ar": "أربع سوداوات تملأ ميزانًا واحدًا من 4/4. عُدّ 1‑2‑3‑4 بانتظام واضغط C عند كل عدّة.",
+          "tr": "Dört dörtlük nota 4/4'lük bir ölçüyü doldurur. 1‑2‑3‑4 diye düzenli say ve her sayışta C'ye bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "علامت میزان، مثل ۴/۴، می‌گه هر میزان چند ضرب داره (عدد بالا) و کدوم نت یک ضرب حساب می‌شه (عدد پایین). سکوت یعنی یک ضربِ بی‌صدا، هم‌اندازه‌ی نتی که شکلش همونه.",
+          "en": "A time signature such as 4/4 tells you how many beats are in each bar (top number) and which note gets one beat (bottom number). A rest is a silent beat, as long as the note with the same shape.",
+          "ar": "علامة الميزان مثل 4/4 تخبرك بعدد الضربات في كل ميزان (الرقم العلوي) وأي نغمة تساوي ضربة (الرقم السفلي). السكتة ضربة صامتة، وتدوم بقدر النغمة التي تحمل الشكل نفسه.",
+          "tr": "4/4 gibi bir ölçü işareti, her ölçüde kaç vuruş olduğunu (üstteki sayı) ve hangi notanın bir vuruş sayıldığını (alttaki sayı) söyler. Es, sessiz bir vuruştur ve aynı şekle sahip notayla aynı uzunluktadır."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "D4",
+          "E4"
+        ],
+        "staff": {
+          "clef": "treble",
+          "notes": [
+            "C4",
+            "D4",
+            "E4"
+          ],
+          "beats": [
+            1,
+            1,
+            2
+          ]
+        },
+        "text": {
+          "fa": "دو نت سیاه و بعد یک نت سفید بزن: ۱، ۲، ۳‑۴ بشمار و کلید آخر رو دو ضرب نگه دار.",
+          "en": "Play two quarter notes and then a half note: count 1, 2, 3‑4 and hold the last key for two beats.",
+          "ar": "اعزف سوداوين ثم بيضاء: عُدّ 1، 2، 3‑4 وأبقِ المفتاح الأخير ضربتين.",
+          "tr": "İki dörtlük ve ardından bir ikilik nota çal: 1, 2, 3‑4 diye say ve son tuşu iki vuruş basılı tut."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "D4",
+          "E4",
+          "F4"
+        ],
+        "staff": {
+          "clef": "treble",
+          "notes": [
+            "C4",
+            "D4",
+            "E4",
+            "F4"
+          ],
+          "beats": [
+            0.5,
+            0.5,
+            1,
+            2
+          ]
+        },
+        "text": {
+          "fa": "دو نت چنگ با هم یک ضرب می‌شن؛ ۱‑و بشمار. دو نت چنگ، یک نت سیاه و بعد یک نت سفید بزن.",
+          "en": "Two eighth notes share one beat, so count 1‑and. Play two eighths, a quarter, then a half note.",
+          "ar": "كروشان يتشاركان ضربة واحدة؛ عُدّ 1‑و. اعزف كروشين ثم سوداء ثم بيضاء.",
+          "tr": "İki sekizlik nota bir vuruşu paylaşır; 1‑ve diye say. İki sekizlik, bir dörtlük, sonra bir ikilik nota çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "نت سفید چند ضرب طول می‌کشه؟",
+          "en": "How many beats does a half note last?",
+          "ar": "كم ضربة تدوم النغمة البيضاء؟",
+          "tr": "İkilik nota kaç vuruş sürer?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "2",
+              "en": "2",
+              "ar": "2",
+              "tr": "2"
+            },
+            {
+              "fa": "1",
+              "en": "1",
+              "ar": "1",
+              "tr": "1"
+            },
+            {
+              "fa": "4",
+              "en": "4",
+              "ar": "4",
+              "tr": "4"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "چند نت سیاه توی یک نت گرد جا می‌شه؟",
+          "en": "How many quarter notes fit in one whole note?",
+          "ar": "كم سوداء تتسع في دائرة واحدة؟",
+          "tr": "Bir birlik notaya kaç dörtlük nota sığar?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "4",
+              "en": "4",
+              "ar": "4",
+              "tr": "4"
+            },
+            {
+              "fa": "2",
+              "en": "2",
+              "ar": "2",
+              "tr": "2"
+            },
+            {
+              "fa": "8",
+              "en": "8",
+              "ar": "8",
+              "tr": "8"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "hands",
+    "titles": {
+      "fa": "دست چپ و راست",
+      "en": "Left and right hand",
+      "ar": "اليد اليسرى واليمنى",
+      "tr": "Sol el ve sağ el"
+    },
+    "descs": {
+      "fa": "شماره‌ی انگشت‌ها و نواختن با دو دست",
+      "en": "Finger numbers and playing hands together",
+      "ar": "أرقام الأصابع والعزف باليدين معًا",
+      "tr": "Parmak numaraları ve iki elle çalmak"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "پیانیست‌ها انگشت‌ها رو از ۱ تا ۵ شماره می‌زنن: از شست (۱) تا انگشت کوچیک (۵). دست راست معمولاً ملودی رو می‌زنه و دست چپ بم و آکورد رو.",
+          "en": "Pianists number their fingers 1 to 5, from the thumb (1) to the little finger (5). The right hand usually plays the melody and the left hand plays the bass and chords.",
+          "ar": "يرقّم العازفون الأصابع من 1 إلى 5، من الإبهام (1) إلى الخنصر (5). تعزف اليد اليمنى عادةً اللحن، وتعزف اليد اليسرى الباص والأكوردات.",
+          "tr": "Piyanistler parmakları 1'den 5'e numaralandırır: baş parmaktan (1) serçe parmağa (5). Sağ el genelde melodiyi, sol el bas ve akorları çalar."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "D4",
+          "E4",
+          "F4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "دست راست: شستت (۱) رو روی C4 بذار و با هر انگشت یک کلید بزن تا G4 که با انگشت ۵ زده می‌شه.",
+          "en": "Right hand: put your thumb (1) on C4, then play one key per finger up to G4 with finger 5.",
+          "ar": "اليد اليمنى: ضع إبهامك (1) على C4 واعزف مفتاحًا لكل إصبع حتى G4 بالإصبع 5.",
+          "tr": "Sağ el: baş parmağını (1) C4'e koy ve 5. parmakla G4'e kadar her parmağa bir tuş çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "G3",
+          "F3",
+          "E3",
+          "D3",
+          "C3"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "دست چپ: شستت (۱) رو روی G3 بذار و با انگشت‌های ۲ و ۳ و ۴ پایین بیا تا انگشت کوچیک (۵) روی C3.",
+          "en": "Left hand: put your thumb (1) on G3 and walk down with fingers 2, 3 and 4 to the little finger (5) on C3.",
+          "ar": "اليد اليسرى: ضع إبهامك (1) على G3 وانزل بالأصابع 2 و3 و4 وصولًا إلى الخنصر (5) على C3.",
+          "tr": "Sol el: baş parmağını (1) G3'e koy ve 2, 3, 4. parmaklarla inerek serçe parmağın (5) C3'e gelsin."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "حالا هر دو دست با هم. ساده شروع کنیم: با هر دست یک کلید، همزمان.",
+          "en": "Now both hands together. Start simple: one key with each hand at the same time.",
+          "ar": "الآن اليدان معًا. لنبدأ ببساطة: مفتاح واحد بكل يد في اللحظة نفسها.",
+          "tr": "Şimdi iki el birlikte. Basit başlayalım: her elle aynı anda bir tuş."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C3",
+          "C4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "C3 رو با دست چپ و C4 رو با دست راست، با هم بزن.",
+          "en": "Press C3 with your left hand and C4 with your right hand together.",
+          "ar": "اضغط C3 باليد اليسرى وC4 باليد اليمنى معًا.",
+          "tr": "Sol elle C3'e, sağ elle C4'e aynı anda bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C3",
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "دست چپ نت بمِ C3 رو می‌زنه و همزمان دست راست C4 و E4 و G4 رو: یک آکورد کامل دو ماژور.",
+          "en": "The left hand plays the bass note C3 while the right hand plays C4, E4 and G4: a full C major chord.",
+          "ar": "تعزف اليد اليسرى نغمة الباص C3 بينما تعزف اليمنى C4 وE4 وG4: أكورد دو الكبير كاملًا.",
+          "tr": "Sol el bas notası C3'ü çalarken sağ el C4, E4 ve G4'ü çalar: tam bir Do majör akoru."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "شماره‌ی انگشت شست چنده؟",
+          "en": "Which finger number is the thumb?",
+          "ar": "ما رقم الإبهام؟",
+          "tr": "Baş parmağın numarası kaçtır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "1",
+              "en": "1",
+              "ar": "1",
+              "tr": "1"
+            },
+            {
+              "fa": "5",
+              "en": "5",
+              "ar": "5",
+              "tr": "5"
+            },
+            {
+              "fa": "3",
+              "en": "3",
+              "ar": "3",
+              "tr": "3"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "انگشت شماره‌ی ۵ کدومه؟",
+          "en": "Finger number 5 is…",
+          "ar": "الإصبع رقم 5 هو…",
+          "tr": "5 numaralı parmak hangisidir?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "انگشت کوچیک",
+              "en": "the little finger",
+              "ar": "الخنصر",
+              "tr": "Serçe parmak"
+            },
+            {
+              "fa": "انگشت اشاره",
+              "en": "the index finger",
+              "ar": "السبابة",
+              "tr": "İşaret parmağı"
+            },
+            {
+              "fa": "شست",
+              "en": "the thumb",
+              "ar": "الإبهام",
+              "tr": "Baş parmak"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "intervals",
+    "titles": {
+      "fa": "فاصله‌ها",
+      "en": "Intervals",
+      "ar": "المسافات الموسيقية",
+      "tr": "Aralıklar"
+    },
+    "descs": {
+      "fa": "فاصله‌ی بین دو نت",
+      "en": "The distance between two notes",
+      "ar": "البعد بين نغمتين",
+      "tr": "İki nota arasındaki uzaklık"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "فاصله (اینتروال) یعنی اندازه‌ی دوری دو نت. هر فاصله یک رنگ صدا داره: سوم شیرینه و پنجم باز و پایداره.",
+          "en": "An interval is the distance between two notes. You will hear it as a colour: thirds sound sweet, fifths sound open and stable.",
+          "ar": "المسافة الموسيقية هي البعد بين نغمتين. ستسمعها كلونٍ صوتي: الثالثات حلوة، والخامسات مفتوحة ومستقرة.",
+          "tr": "Aralık, iki nota arasındaki uzaklıktır. Her aralığın bir rengi vardır: üçlü tatlı, beşli açık ve dengeli duyulur."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "E4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "C بعد E رو بزن. این یک فاصله‌ی سوم بزرگه.",
+          "en": "Play C then E. That is a major third.",
+          "ar": "اعزف C ثم E. هذه ثالثة كبيرة.",
+          "tr": "C ve ardından E çal. Bu bir büyük üçlüdür."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "C بعد G رو بزن. این یک فاصله‌ی پنجم درسته.",
+          "en": "Play C then G. That is a perfect fifth.",
+          "ar": "اعزف C ثم G. هذه خامسة تامة.",
+          "tr": "C ve ardından G çal. Bu bir tam beşlidir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "C4",
+          "C5"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "C بعد C بالاتر رو بزن. این یک اکتاوه: همون نت، زیرتر.",
+          "en": "Play C then the next C. That is an octave: the same note, higher.",
+          "ar": "اعزف C ثم C التالية. هذه أوكتاف: النغمة نفسها، لكن أعلى.",
+          "tr": "C ve ardından bir sonraki C'yi çal. Bu bir oktavdır: aynı nota, daha ince."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "فاصله‌ها اجزای ساختن آکوردن. در درس بعدی نت‌ها رو هم‌زمان می‌زنی.",
+          "en": "Intervals are the building blocks of chords. Next you will play notes together.",
+          "ar": "المسافات الموسيقية هي لبنات الأكوردات. بعد ذلك ستعزف نغمات معًا.",
+          "tr": "Aralıklar akorların yapı taşlarıdır. Sırada notaları birlikte çalmak var."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "از C تا E کدوم فاصله‌ست؟",
+          "en": "C up to E is which interval?",
+          "ar": "من C إلى E أي مسافة؟",
+          "tr": "C'den E'ye hangi aralıktır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "سوم",
+              "en": "a third",
+              "ar": "ثالثة",
+              "tr": "Üçlü"
+            },
+            {
+              "fa": "پنجم",
+              "en": "a fifth",
+              "ar": "خامسة",
+              "tr": "Beşli"
+            },
+            {
+              "fa": "اُکتاو",
+              "en": "an octave",
+              "ar": "أوكتاف",
+              "tr": "Oktav"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "فاصله‌ی پنجمِ درست چند نیم‌پرده‌ست؟",
+          "en": "How many semitones are in a perfect fifth?",
+          "ar": "كم نصف بعد في الخامسة التامة؟",
+          "tr": "Tam beşlide kaç yarım ses vardır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "7",
+              "en": "7",
+              "ar": "7",
+              "tr": "7"
+            },
+            {
+              "fa": "5",
+              "en": "5",
+              "ar": "5",
+              "tr": "5"
+            },
+            {
+              "fa": "4",
+              "en": "4",
+              "ar": "4",
+              "tr": "4"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "major-chords",
+    "titles": {
+      "fa": "آکوردهای ماژور",
+      "en": "Major chords",
+      "ar": "الأكوردات الكبيرة",
+      "tr": "Majör akorlar"
+    },
+    "descs": {
+      "fa": "سه نت با هم؛ روشن و شاد",
+      "en": "Three notes together, bright and happy",
+      "ar": "ثلاث نغمات معًا، مشرقة ومبهجة",
+      "tr": "Birlikte üç nota; parlak ve neşeli"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "آکورد یعنی سه یا چند نت که با هم زده می‌شن. آکورد ماژور روی نت ریشه یک سوم بزرگ و بعد یک سوم کوچک می‌چینه و صدای روشنی داره.",
+          "en": "A chord is three or more notes played together. A major chord stacks a major third and a minor third on its root note, and sounds bright.",
+          "ar": "الأكورد هو ثلاث نغمات أو أكثر تُعزف معًا. يجمع الأكورد الكبير ثالثة كبيرة وثالثة صغيرة فوق نغمته الجذرية، وصوته مشرق.",
+          "tr": "Akor, birlikte çalınan üç ya da daha fazla notadır. Majör akor, kök notanın üzerine büyük üçlü ve küçük üçlü ekler ve parlak duyulur."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد دو ماژور رو بزن: C و E و G هم‌زمان.",
+          "en": "Play the C major chord: C, E and G at the same time.",
+          "ar": "اعزف أكورد دو الكبير: C وE وG في الوقت نفسه.",
+          "tr": "Do majör akorunu çal: C, E ve G birlikte."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "F3",
+          "A3",
+          "C4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد فا ماژور رو بزن: F و A و C.",
+          "en": "Play the F major chord: F, A and C.",
+          "ar": "اعزف أكورد فا الكبير: F وA وC.",
+          "tr": "Fa majör akorunu çal: F, A ve C."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد سل ماژور رو بزن: G و B و D.",
+          "en": "Play the G major chord: G, B and D.",
+          "ar": "اعزف أكورد صول الكبير: G وB وD.",
+          "tr": "Sol majör akorunu çal: G, B ve D."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم نت‌ها آکورد دو ماژور (C) رو می‌سازن؟",
+          "en": "Which notes make a C major chord?",
+          "ar": "ما نغمات أكورد دو الكبير (C)؟",
+          "tr": "Do majör (C) akorunu hangi notalar oluşturur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "C E G",
+              "en": "C E G",
+              "ar": "C E G",
+              "tr": "C E G"
+            },
+            {
+              "fa": "C D G",
+              "en": "C D G",
+              "ar": "C D G",
+              "tr": "C D G"
+            },
+            {
+              "fa": "C F A",
+              "en": "C F A",
+              "ar": "C F A",
+              "tr": "C F A"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم نت‌ها آکورد سل ماژور (G) رو می‌سازن؟",
+          "en": "Which notes make a G major chord?",
+          "ar": "ما نغمات أكورد صول الكبير (G)؟",
+          "tr": "Sol majör (G) akorunu hangi notalar oluşturur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "G B D",
+              "en": "G B D",
+              "ar": "G B D",
+              "tr": "G B D"
+            },
+            {
+              "fa": "G B♭ D",
+              "en": "G B♭ D",
+              "ar": "G B♭ D",
+              "tr": "G B♭ D"
+            },
+            {
+              "fa": "G C D",
+              "en": "G C D",
+              "ar": "G C D",
+              "tr": "G C D"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "minor-chords",
+    "titles": {
+      "fa": "آکوردهای مینور",
+      "en": "Minor chords",
+      "ar": "الأكوردات الصغيرة",
+      "tr": "Minör akorlar"
+    },
+    "descs": {
+      "fa": "همون ایده با رنگی تیره‌تر",
+      "en": "The same idea with a darker colour",
+      "ar": "الفكرة نفسها بلون أكثر قتامة",
+      "tr": "Aynı fikir, daha koyu bir renk"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "آکورد مینور نت وسط رو یک نیم‌پرده پایین می‌بره و صدایی نرم‌تر و غمگین‌تر می‌ده.",
+          "en": "A minor chord lowers the middle note by one half step, which gives a softer, sadder colour.",
+          "ar": "الأكورد الصغير يخفض النغمة الوسطى نصف بعد، فيعطي لونًا أنعم وأكثر حزنًا.",
+          "tr": "Minör akor ortadaki notayı yarım ses alçaltır; bu da daha yumuşak ve hüzünlü bir renk verir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "A3",
+          "C4",
+          "E4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد لا مینور رو بزن: A و C و E.",
+          "en": "Play the A minor chord: A, C and E.",
+          "ar": "اعزف أكورد لا الصغير: A وC وE.",
+          "tr": "La minör akorunu çal: A, C ve E."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "D4",
+          "F4",
+          "A4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد ر مینور رو بزن: D و F و A.",
+          "en": "Play the D minor chord: D, F and A.",
+          "ar": "اعزف أكورد ري الصغير: D وF وA.",
+          "tr": "Re minör akorunu çal: D, F ve A."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "E4",
+          "G4",
+          "B4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد می مینور رو بزن: E و G و B.",
+          "en": "Play the E minor chord: E, G and B.",
+          "ar": "اعزف أكورد مي الصغير: E وG وB.",
+          "tr": "Mi minör akorunu çal: E, G ve B."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "دو ماژور (C E G) رو با دو مینور (C E♭ G) مقایسه کن. فقط نت وسط یک نیم‌پرده جابه‌جا شده.",
+          "en": "Compare C major (C E G) with C minor (C E♭ G). Only the middle note moved by one half step.",
+          "ar": "قارن بين دو الكبير (C E G) ودو الصغير (C E♭ G). تحرّكت النغمة الوسطى فقط بنصف بعد.",
+          "tr": "Do majör (C E G) ile do minörü (C E♭ G) karşılaştır. Sadece ortadaki nota yarım ses kaydı."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "آکورد مینور چه فرقی با ماژور داره؟",
+          "en": "How does a minor chord differ from a major chord?",
+          "ar": "بماذا يختلف الأكورد الصغير عن الكبير؟",
+          "tr": "Minör akor majör akordan nasıl ayrılır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "نت وسطش یک نیم‌پرده پایین‌تره",
+              "en": "Its middle note is a semitone lower",
+              "ar": "نغمته الوسطى أخفض بنصف بعد",
+              "tr": "Ortadaki notası yarım ses daha alçaktır"
+            },
+            {
+              "fa": "نت بالاش یک نیم‌پرده بالاتره",
+              "en": "Its top note is a semitone higher",
+              "ar": "نغمته العليا أعلى بنصف بعد",
+              "tr": "Üstteki notası yarım ses daha yüksektir"
+            },
+            {
+              "fa": "یک نت اُکتاو اضافه داره",
+              "en": "It has an extra octave note",
+              "ar": "فيه نغمة أوكتاف إضافية",
+              "tr": "Fazladan bir oktav notası vardır"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم نت‌ها آکورد لا مینور رو می‌سازن؟",
+          "en": "Which notes make an A minor chord?",
+          "ar": "ما نغمات أكورد لا الصغير؟",
+          "tr": "La minör akorunu hangi notalar oluşturur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "A C E",
+              "en": "A C E",
+              "ar": "A C E",
+              "tr": "A C E"
+            },
+            {
+              "fa": "A C♯ E",
+              "en": "A C♯ E",
+              "ar": "A C♯ E",
+              "tr": "A C♯ E"
+            },
+            {
+              "fa": "A D E",
+              "en": "A D E",
+              "ar": "A D E",
+              "tr": "A D E"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "inversions",
+    "titles": {
+      "fa": "واژگونی آکورد",
+      "en": "Chord inversions",
+      "ar": "قلب الأكورد",
+      "tr": "Akor çevrimleri"
+    },
+    "descs": {
+      "fa": "همون آکورد، با ترتیب دیگه",
+      "en": "Same chord, different order",
+      "ar": "الأكورد نفسه بترتيب مختلف",
+      "tr": "Aynı akor, farklı sıra"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "یک آکورد رو می‌شه با ترتیب دیگه‌ای از نت‌هاش زد. به این کار واژگونی (اینورژن) می‌گن. آکورد همون آکورده؛ فقط پایین‌ترین نت عوض می‌شه.",
+          "en": "A chord can be played with its notes in a different order. This is called an inversion. The chord stays the same; only the lowest note changes.",
+          "ar": "يمكن عزف الأكورد بترتيب مختلف لنغماته، ويسمى ذلك قلبًا. يبقى الأكورد نفسه، ويتغير أخفض صوت فقط.",
+          "tr": "Bir akor, notaları farklı sırada da çalınabilir. Buna çevrim denir. Akor aynı kalır; yalnızca en pes nota değişir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "حالت اصلی: نت ریشه، یعنی C، پایین‌ترینه. C و E و G رو بزن.",
+          "en": "Root position: the root note C is at the bottom. Play C, E, G.",
+          "ar": "الوضع الأساسي: النغمة الأساسية C في الأسفل. اعزف C وE وG.",
+          "tr": "Temel konum: kök nota C en altta. C, E, G çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "E4",
+          "G4",
+          "C5"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "واژگونی اول: نت پایین رو ببر بالا؛ حالا E پایین‌ترینه. E و G و C رو بزن.",
+          "en": "First inversion: move the bottom note to the top, so E is now the lowest. Play E, G, C.",
+          "ar": "القلب الأول: انقل النغمة السفلى إلى الأعلى، فيصبح E الأخفض. اعزف E وG وC.",
+          "tr": "Birinci çevrim: alttaki notayı üste taşı; artık en pes nota E. E, G, C çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "G3",
+          "C4",
+          "E4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "واژگونی دوم: E رو هم ببر بالا؛ حالا G پایین‌ترینه. G و C و E رو بزن.",
+          "en": "Second inversion: move E to the top too, so G is now the lowest. Play G, C, E.",
+          "ar": "القلب الثاني: انقل E إلى الأعلى أيضًا، فيصبح G الأخفض. اعزف G وC وE.",
+          "tr": "İkinci çevrim: E'yi de üste taşı; artık en pes nota G. G, C, E çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "واژگونی کمک می‌کنه موقع عوض‌شدن آکوردها دستت یک‌جا بمونه و روی کیبورد نپره. همون سه نت، سه شکل متفاوت.",
+          "en": "Inversions let your hand stay in one place when chords change, instead of jumping around the keyboard. Same three letters, three different shapes.",
+          "ar": "يتيح لك القلب إبقاء يدك في مكانها عند تغيّر الأكوردات بدل القفز على لوحة المفاتيح. الأحرف الثلاثة نفسها بثلاثة أشكال مختلفة.",
+          "tr": "Çevrimler, akorlar değişirken elinin klavyede zıplamak yerine aynı yerde kalmasını sağlar. Aynı üç harf, üç farklı şekil."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C4",
+          "F4",
+          "A4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "امتحان کن: از C و E و G فقط دو انگشتت رو یک پله ببر بالا تا به C و F و A برسی: فا ماژور در واژگونی دوم.",
+          "en": "Try it: from C, E, G move only two fingers up a step each to reach C, F, A: F major in second inversion.",
+          "ar": "جرّب: من C وE وG حرّك إصبعين فقط درجة واحدة للأعلى لتصل إلى C وF وA: فا الكبير في القلب الثاني.",
+          "tr": "Dene: C, E, G'den yalnızca iki parmağını bir basamak yukarı taşıyarak C, F, A'ya ulaş: ikinci çevrimde Fa majör."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "E و G و C، آکورد دو ماژور در کدوم حالته؟",
+          "en": "E, G, C is C major in which position?",
+          "ar": "E وG وC هو أكورد دو الكبير في أي وضع؟",
+          "tr": "E, G, C hangi konumda bir Do majör akorudur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "واژگونی اول",
+              "en": "First inversion",
+              "ar": "القلب الأول",
+              "tr": "Birinci çevrim"
+            },
+            {
+              "fa": "حالت اصلی",
+              "en": "Root position",
+              "ar": "الوضع الأساسي",
+              "tr": "Temel konum"
+            },
+            {
+              "fa": "واژگونی دوم",
+              "en": "Second inversion",
+              "ar": "القلب الثاني",
+              "tr": "İkinci çevrim"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "پایین‌ترین نت آکورد دو ماژور در واژگونی دوم کدومه؟",
+          "en": "Which note is at the bottom of C major in second inversion?",
+          "ar": "ما أخفض نغمة في أكورد دو الكبير بالقلب الثاني؟",
+          "tr": "İkinci çevrimdeki Do majör akorunun en pes notası hangisi?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "G",
+              "en": "G",
+              "ar": "G",
+              "tr": "G"
+            },
+            {
+              "fa": "C",
+              "en": "C",
+              "ar": "C",
+              "tr": "C"
+            },
+            {
+              "fa": "E",
+              "en": "E",
+              "ar": "E",
+              "tr": "E"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "seventh-chords",
+    "titles": {
+      "fa": "آکوردهای هفتم",
+      "en": "Seventh chords",
+      "ar": "أكوردات السابعة",
+      "tr": "Yedili akorlar"
+    },
+    "descs": {
+      "fa": "یک نت چهارم برای صدایی پُرتر",
+      "en": "A fourth note for a richer sound",
+      "ar": "نغمة رابعة لصوت أغنى",
+      "tr": "Daha zengin ses için dördüncü nota"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "آکورد هفتم یک نت چهارم روی آکورد معمولی اضافه می‌کنه: نتی که یک هفتم بالاتر از ریشه‌ست. صداش پُرتر و کمی بازتره.",
+          "en": "A seventh chord adds a fourth note on top of a normal chord: the note a seventh above the root. It sounds richer and a little more open.",
+          "ar": "يضيف أكورد السابعة نغمة رابعة فوق الأكورد العادي: النغمة التي تعلو الأساس بسابعة. صوته أغنى وأكثر انفتاحًا قليلًا.",
+          "tr": "Yedili akor, normal bir akorun üstüne dördüncü bir nota ekler: kökün bir yedili üstündeki nota. Daha zengin ve biraz daha açık duyulur."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C4",
+          "E4",
+          "G4",
+          "B4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "دو ماژور هفتمِ بزرگ (Cmaj7) یعنی C و E و G به‌اضافه‌ی B. رویایی و آرام. بزنش.",
+          "en": "C major 7 (Cmaj7) is C, E, G plus B. Dreamy and calm. Play it.",
+          "ar": "دو الكبير السابعة الكبيرة (Cmaj7) هو C وE وG مع B. حالم وهادئ. اعزفه.",
+          "tr": "Do majör yedili (Cmaj7), C, E, G ve B'dir. Hayalci ve sakin. Çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "اگه نت بالایی رو یک نیم‌پرده پایین بیاری، آکورد هفتمِ دومینانت می‌شه. ناآرومه و انگار می‌خواد بره سراغ آکوردی دیگه.",
+          "en": "Lower that top note by one semitone and you get a dominant seventh chord. It sounds restless, as if it wants to move on to another chord.",
+          "ar": "اخفض النغمة العليا نصف بعد وستحصل على أكورد السابعة السائدة. صوته قلق وكأنه يريد الانتقال إلى أكورد آخر.",
+          "tr": "Üstteki notayı yarım ses alçaltırsan dominant yedili akor elde edersin. Huzursuz duyulur; sanki başka bir akora gitmek ister."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C4",
+          "E4",
+          "G4",
+          "A#4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "C7 یعنی C و E و G به‌اضافه‌ی B♭ (کلید سیاه سمت چپ B). بزنش.",
+          "en": "C7 is C, E, G plus B♭ (the black key just left of B). Play it.",
+          "ar": "C7 هو C وE وG مع B♭ (المفتاح الأسود على يسار B). اعزفه.",
+          "tr": "C7, C, E, G ve B♭'dir (B'nin solundaki siyah tuş). Çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "A3",
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "Am7 یک آکورد مینوره، A و C و E، به‌اضافه‌ی G. نرم و روان. بزنش.",
+          "en": "Am7 is a minor chord, A, C, E, plus G. Soft and smooth. Play it.",
+          "ar": "Am7 أكورد صغير، A وC وE، مع G. ناعم وسلس. اعزفه.",
+          "tr": "Am7 minör bir akordur: A, C, E ve G. Yumuşak ve akıcı. Çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "G3",
+          "B3",
+          "D4",
+          "F4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "G7 یعنی G و B و D به‌اضافه‌ی F. آکورد کلاسیکیه که می‌خواد برگرده به C. بزنش.",
+          "en": "G7 is G, B, D plus F. It is the classic chord that wants to lead back to C. Play it.",
+          "ar": "G7 هو G وB وD مع F. الأكورد الكلاسيكي الذي يريد العودة إلى C. اعزفه.",
+          "tr": "G7, G, B, D ve F'dir. C'ye dönmek isteyen klasik akordur. Çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "حالا آکورد ساده‌ی دو ماژور رو بزن و آروم‌شدن تنش رو بشنو. این کشش G7 به C هست.",
+          "en": "Now play plain C major and hear the tension relax. That is the pull from G7 to C.",
+          "ar": "اعزف الآن أكورد دو الكبير العادي واسمع التوتر وهو يهدأ. هذا هو شدّ G7 نحو C.",
+          "tr": "Şimdi sade Do majör akorunu çal ve gerilimin gevşediğini duy. Bu, G7'nin C'ye çekimidir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم نت‌ها آکورد Cmaj7 رو می‌سازن؟",
+          "en": "Which notes make Cmaj7?",
+          "ar": "ما نغمات أكورد Cmaj7؟",
+          "tr": "Cmaj7 akorunu hangi notalar oluşturur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "C E G B",
+              "en": "C E G B",
+              "ar": "C E G B",
+              "tr": "C E G B"
+            },
+            {
+              "fa": "C E G B♭",
+              "en": "C E G B♭",
+              "ar": "C E G B♭",
+              "tr": "C E G B♭"
+            },
+            {
+              "fa": "C E♭ G B♭",
+              "en": "C E♭ G B♭",
+              "ar": "C E♭ G B♭",
+              "tr": "C E♭ G B♭"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم نت‌ها آکورد G7 رو می‌سازن؟",
+          "en": "Which notes make G7?",
+          "ar": "ما نغمات أكورد G7؟",
+          "tr": "G7 akorunu hangi notalar oluşturur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "G B D F",
+              "en": "G B D F",
+              "ar": "G B D F",
+              "tr": "G B D F"
+            },
+            {
+              "fa": "G B D F♯",
+              "en": "G B D F♯",
+              "ar": "G B D F♯",
+              "tr": "G B D F♯"
+            },
+            {
+              "fa": "G B♭ D F",
+              "en": "G B♭ D F",
+              "ar": "G B♭ D F",
+              "tr": "G B♭ D F"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "minor-scale",
+    "titles": {
+      "fa": "گام مینور",
+      "en": "The minor scale",
+      "ar": "السلم الصغير",
+      "tr": "Minör gam"
+    },
+    "descs": {
+      "fa": "گام مینور طبیعی",
+      "en": "The natural minor scale",
+      "ar": "السلم الصغير الطبيعي",
+      "tr": "Doğal minör gam"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "گام مینور طبیعی الگوی دیگه‌ای داره: پرده، نیم‌پرده، پرده، پرده، نیم‌پرده، پرده، پرده. صداش جدی‌تر از ماژوره.",
+          "en": "The natural minor scale follows a different step pattern: whole, half, whole, whole, half, whole, whole. It sounds more serious than the major scale.",
+          "ar": "يتبع السلم الصغير الطبيعي نمطًا مختلفًا من الأبعاد: كامل، نصف، كامل، كامل، نصف، كامل، كامل. وصوته أكثر جدّية من السلم الكبير.",
+          "tr": "Doğal minör gam farklı bir desen izler: tam, yarım, tam, tam, yarım, tam, tam. Majörden daha ciddi duyulur."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "A3",
+          "B3",
+          "C4",
+          "D4",
+          "E4",
+          "F4",
+          "G4",
+          "A4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "گام لا مینور (A) رو بزن: A B C D E F G A. فقط کلیدهای سفید داره.",
+          "en": "Play the A minor scale: A B C D E F G A. It uses only white keys.",
+          "ar": "اعزف سلم لا الصغير: A B C D E F G A. وهو يستخدم المفاتيح البيضاء فقط.",
+          "tr": "La minör gamını çal: A B C D E F G A. Sadece beyaz tuşlar kullanılır."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "لا مینور و دو ماژور نت‌های یکسانی دارن؛ برای همین لا مینور «مینور نسبی» دو ماژوره.",
+          "en": "A minor and C major share the same notes. That is why A minor is called the relative minor of C major.",
+          "ar": "لا الصغير ودو الكبير يتشاركان النغمات نفسها. ولهذا يُسمّى لا الصغير السلم الصغير النسيب لدو الكبير.",
+          "tr": "La minör ile do majör aynı notaları paylaşır. Bu yüzden la minör, do majörün ilgili minörüdür."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "گام مینور طبیعی که از A شروع می‌شه…",
+          "en": "An A natural minor scale uses…",
+          "ar": "السلم الصغير الطبيعي الذي يبدأ من A يستخدم…",
+          "tr": "A'dan başlayan doğal minör gam şunu kullanır…"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "فقط کلیدهای سفید داره",
+              "en": "only white keys",
+              "ar": "المفاتيح البيضاء فقط",
+              "tr": "Yalnızca beyaz tuşları"
+            },
+            {
+              "fa": "فقط کلیدهای سیاه داره",
+              "en": "only black keys",
+              "ar": "المفاتيح السوداء فقط",
+              "tr": "Yalnızca siyah tuşları"
+            },
+            {
+              "fa": "همه‌ی کلیدها رو پشت‌سرهم می‌زنه",
+              "en": "every key in order",
+              "ar": "كل المفاتيح بالترتيب",
+              "tr": "Tüm tuşları sırayla"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم الگوی نیم‌پرده، گام مینور طبیعی رو می‌سازه؟",
+          "en": "Which semitone pattern builds a natural minor scale?",
+          "ar": "أي نمط من أنصاف الأبعاد يبني السلم الصغير الطبيعي؟",
+          "tr": "Hangi yarım ses deseni doğal minör gamı oluşturur?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "2‑1‑2‑2‑1‑2‑2",
+              "en": "2‑1‑2‑2‑1‑2‑2",
+              "ar": "2‑1‑2‑2‑1‑2‑2",
+              "tr": "2‑1‑2‑2‑1‑2‑2"
+            },
+            {
+              "fa": "2‑2‑1‑2‑2‑2‑1",
+              "en": "2‑2‑1‑2‑2‑2‑1",
+              "ar": "2‑2‑1‑2‑2‑2‑1",
+              "tr": "2‑2‑1‑2‑2‑2‑1"
+            },
+            {
+              "fa": "1‑2‑2‑1‑2‑2‑2",
+              "en": "1‑2‑2‑1‑2‑2‑2",
+              "ar": "1‑2‑2‑1‑2‑2‑2",
+              "tr": "1‑2‑2‑1‑2‑2‑2"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "more-scales",
+    "titles": {
+      "fa": "گام‌های بیشتر",
+      "en": "More scales",
+      "ar": "المزيد من السلالم",
+      "tr": "Daha fazla gam"
+    },
+    "descs": {
+      "fa": "فا ماژور، ر ماژور، مینور هارمونیک، پنتاتونیک",
+      "en": "F major, D major, harmonic minor, pentatonic",
+      "ar": "فا الكبير وري الكبير والصغير الهارموني والخماسي",
+      "tr": "Fa majör, Re majör, armonik minör, pentatonik"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "همه‌ی گام‌های ماژور همین الگوی فاصله (۲‑۲‑۱‑۲‑۲‑۲‑۱ نیم‌پرده) رو دارن. فقط نت شروع عوض می‌شه؛ برای همین بعضی گام‌ها کلید سیاه لازم دارن.",
+          "en": "Every major scale uses the same step pattern (2‑2‑1‑2‑2‑2‑1 semitones). Only the starting note changes, which is why some scales need black keys.",
+          "ar": "تتبع كل السلالم الكبيرة نمط الخطوات نفسه (2‑2‑1‑2‑2‑2‑1 أنصاف أبعاد). تتغير نغمة البداية فقط، ولهذا تحتاج بعض السلالم إلى مفاتيح سوداء.",
+          "tr": "Tüm majör gamlar aynı adım desenini izler (2‑2‑1‑2‑2‑2‑1 yarım ses). Yalnızca başlangıç notası değişir; bu yüzden bazı gamlar siyah tuş gerektirir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "F3",
+          "G3",
+          "A3",
+          "A#3",
+          "C4",
+          "D4",
+          "E4",
+          "F4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "فا ماژور یک بِمل داره: B♭، همون کلید سیاه سمت چپ B. F و G و A و B♭ و C و D و E و F رو بزن.",
+          "en": "F major has one flat: B♭, the black key just left of B. Play F, G, A, B♭, C, D, E, F.",
+          "ar": "فا الكبير فيه بيمول واحد: B♭، المفتاح الأسود على يسار B. اعزف F وG وA وB♭ وC وD وE وF.",
+          "tr": "Fa majörde bir bemol vardır: B♭, B'nin solundaki siyah tuş. F, G, A, B♭, C, D, E, F çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "D3",
+          "E3",
+          "F#3",
+          "G3",
+          "A3",
+          "B3",
+          "C#4",
+          "D4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "ر ماژور دو دیِز داره: F♯ و C♯. D و E و F♯ و G و A و B و C♯ و D رو بزن.",
+          "en": "D major has two sharps: F♯ and C♯. Play D, E, F♯, G, A, B, C♯, D.",
+          "ar": "ري الكبير فيه دييزان: F♯ وC♯. اعزف D وE وF♯ وG وA وB وC♯ وD.",
+          "tr": "Re majörde iki diyez vardır: F♯ ve C♯. D, E, F♯, G, A, B, C♯, D çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "گام‌های مینور چند حالت دارن. مینور طبیعی که قبلاً زدی (لا مینور) کلید سیاه نداره. مینور هارمونیک نت هفتم رو یک نیم‌پرده بالا می‌بره و صدایی دراماتیک و شرقی‌مانند می‌ده.",
+          "en": "Minor scales come in flavours. The natural minor you played before (A minor) has no black keys. The harmonic minor raises the 7th note by a semitone, which gives it a dramatic, Eastern sound.",
+          "ar": "للسلالم الصغيرة أنواع. السلم الصغير الطبيعي الذي عزفته سابقًا (لا الصغير) بلا مفاتيح سوداء. أما الهارموني فيرفع النغمة السابعة نصف بعد، فيعطي صوتًا دراميًا شرقي الطابع.",
+          "tr": "Minör gamların çeşitleri vardır. Daha önce çaldığın doğal minörde (La minör) siyah tuş yoktur. Armonik minör yedinci notayı yarım ses yükseltir; dramatik, doğulu bir ses verir."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "A3",
+          "B3",
+          "C4",
+          "D4",
+          "E4",
+          "F4",
+          "G#4",
+          "A4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "گام لا مینور هارمونیک رو بزن: A و B و C و D و E و F و G♯ و A.",
+          "en": "Play A harmonic minor: A, B, C, D, E, F, G♯, A.",
+          "ar": "اعزف سلم لا الصغير الهارموني: A وB وC وD وE وF وG♯ وA.",
+          "tr": "La armonik minör gamını çal: A, B, C, D, E, F, G♯, A."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "گام پنتاتونیک فقط پنج نت متفاوت داره، برای همین به‌سختی نت غلط می‌زنی. توی موسیقی پاپ و راک و فولک همه‌جا هست.",
+          "en": "A pentatonic scale has only five different notes, so it is hard to hit a wrong one. You hear it everywhere in pop, rock and folk.",
+          "ar": "السلم الخماسي فيه خمس نغمات مختلفة فقط، فمن الصعب أن تخطئ. ستسمعه في كل مكان في البوب والروك والفولك.",
+          "tr": "Pentatonik gamda yalnızca beş farklı nota vardır; bu yüzden yanlış nota çalmak zordur. Pop, rock ve folkta her yerde duyarsın."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "seq",
+        "notes": [
+          "A3",
+          "C4",
+          "D4",
+          "E4",
+          "G4",
+          "A4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "گام لا مینور پنتاتونیک رو بزن: A و C و D و E و G و A.",
+          "en": "Play the A minor pentatonic scale: A, C, D, E, G, A.",
+          "ar": "اعزف سلم لا الصغير الخماسي: A وC وD وE وG وA.",
+          "tr": "La minör pentatonik gamını çal: A, C, D, E, G, A."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "فا ماژور چند بِمل داره؟",
+          "en": "How many flats does F major have?",
+          "ar": "كم بيمولًا في فا الكبير؟",
+          "tr": "Fa majörde kaç bemol vardır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "1",
+              "en": "1",
+              "ar": "1",
+              "tr": "1"
+            },
+            {
+              "fa": "2",
+              "en": "2",
+              "ar": "2",
+              "tr": "2"
+            },
+            {
+              "fa": "0",
+              "en": "0",
+              "ar": "0",
+              "tr": "0"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "گام پنتاتونیک چند نت متفاوت داره؟",
+          "en": "How many different notes does a pentatonic scale have?",
+          "ar": "كم نغمة مختلفة في السلم الخماسي؟",
+          "tr": "Pentatonik gamda kaç farklı nota vardır?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "5",
+              "en": "5",
+              "ar": "5",
+              "tr": "5"
+            },
+            {
+              "fa": "7",
+              "en": "7",
+              "ar": "7",
+              "tr": "7"
+            },
+            {
+              "fa": "8",
+              "en": "8",
+              "ar": "8",
+              "tr": "8"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "pedal",
+    "titles": {
+      "fa": "پدال سوستن",
+      "en": "The sustain pedal",
+      "ar": "دواسة السوستين",
+      "tr": "Sustain pedalı"
+    },
+    "descs": {
+      "fa": "نت‌ها رو بلند و به‌هم‌پیوسته کن",
+      "en": "Make notes ring and blend together",
+      "ar": "اجعل النغمات تدوم وتمتزج",
+      "tr": "Notaları uzat ve birbirine karıştır"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "پدال راست پیانو، پدال سوستن (نگهدارنده) هست. تا وقتی پایینه، نت‌ها بعد از برداشتن انگشتت هم ادامه پیدا می‌کنن. این‌جا کلید Space رو نگه دار، از پدال MIDI استفاده کن یا دکمه‌ی پدال پایین رو بزن.",
+          "en": "The right pedal on a piano is the sustain pedal. While it is down, notes keep ringing after you lift your fingers. Here, hold the Space bar, use a MIDI pedal, or use the pedal button below.",
+          "ar": "الدواسة اليمنى في البيانو هي دواسة السوستين. ما دامت مضغوطة تستمر النغمات بالرنين بعد رفع أصابعك. هنا اضغط مفتاح المسافة باستمرار، أو استخدم دواسة MIDI، أو زر الدواسة أدناه.",
+          "tr": "Piyanonun sağ pedalı sustain pedalıdır. Basılıyken, parmaklarını kaldırsan da notalar çalmaya devam eder. Burada Boşluk tuşunu basılı tut, MIDI pedalı kullan ya da aşağıdaki pedal düğmesine bas."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "pedal",
+        "notes": [
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "پدال رو نگه دار و C و E و G رو پشت‌سرهم بزن و گوش بده که چطور توی هم قاطی می‌شن و آکورد می‌سازن.",
+          "en": "Hold the pedal, then play C, E and G one after another and listen to them blend into a chord.",
+          "ar": "اضغط الدواسة باستمرار ثم اعزف C وE وG واحدة تلو الأخرى واستمع كيف تمتزج في أكورد.",
+          "tr": "Pedalı basılı tut, sonra C, E ve G'yi art arda çal ve bir akora karışmalarını dinle."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "پدال رو وقتی هارمونی عوض می‌شه عوض کن: بلندش کن و درست بعد از شنیده‌شدن آکورد جدید دوباره پایین بذار. وگرنه آکورد قدیمی و جدید توی هم گم می‌شن.",
+          "en": "Change the pedal when the harmony changes: lift it and press it down again just after the new chord sounds. Otherwise the old and new chords blur together.",
+          "ar": "غيّر الدواسة عند تغيّر الهارموني: ارفعها ثم اضغطها مجددًا بعد سماع الأكورد الجديد مباشرة، وإلا اختلط القديم بالجديد.",
+          "tr": "Armoni değişince pedalı da değiştir: kaldır ve yeni akor duyulduktan hemen sonra tekrar bas. Aksi hâlde eski ve yeni akor birbirine karışır."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "pedal",
+        "notes": [
+          "A3",
+          "C4",
+          "E4",
+          "C4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "پدال رو پایین نگه دار و این آرپژ رو بزن: A و C و E و C.",
+          "en": "Keep the pedal down and play this arpeggio: A, C, E, C.",
+          "ar": "أبقِ الدواسة مضغوطة واعزف هذا الأربيج: A وC وE وC.",
+          "tr": "Pedalı basılı tut ve bu arpeji çal: A, C, E, C."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "زیاده‌روی نکن. توی قطعه‌های تند و شفاف پدال رو بالا نگه دار و آخر هر جمله کامل رهاش کن.",
+          "en": "Do not overuse it. In fast, clear passages keep the pedal up, and release it fully at the end of a phrase.",
+          "ar": "لا تفرط في استخدامها. في المقاطع السريعة الواضحة أبقِ الدواسة مرفوعة، وحرّرها تمامًا في نهاية الجملة.",
+          "tr": "Abartma. Hızlı ve net bölümlerde pedalı kaldırılmış tut, cümle sonunda tamamen bırak."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "پدال سوستن چه کاری می‌کنه؟",
+          "en": "What does the sustain pedal do?",
+          "ar": "ماذا تفعل دواسة السوستين؟",
+          "tr": "Sustain pedalı ne yapar?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "نت‌ها رو بعد از برداشتن انگشت هم ادامه می‌ده",
+              "en": "It keeps notes ringing after you lift your fingers",
+              "ar": "تُبقي النغمات تدوم بعد رفع الأصابع",
+              "tr": "Parmakları kaldırsan da notaların çalmaya devam etmesini sağlar"
+            },
+            {
+              "fa": "صدای همه‌ی نت‌ها رو کم می‌کنه",
+              "en": "It makes every note quieter",
+              "ar": "تجعل كل النغمات أهدأ",
+              "tr": "Tüm notaları daha kısık yapar"
+            },
+            {
+              "fa": "زیر و بمیِ نت‌ها رو عوض می‌کنه",
+              "en": "It changes the pitch of the notes",
+              "ar": "تغيّر حدة النغمات",
+              "tr": "Notaların perdesini değiştirir"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کِی باید پدال رو بلند کنی و دوباره بزنی؟",
+          "en": "When should you lift the pedal and press it again?",
+          "ar": "متى ترفع الدواسة وتضغطها مجددًا؟",
+          "tr": "Pedalı ne zaman kaldırıp yeniden basmalısın?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "وقتی آکورد عوض می‌شه",
+              "en": "When the chord changes",
+              "ar": "عند تغيّر الأكورد",
+              "tr": "Akor değiştiğinde"
+            },
+            {
+              "fa": "بعد از هر نت",
+              "en": "After every single note",
+              "ar": "بعد كل نغمة",
+              "tr": "Her notadan sonra"
+            },
+            {
+              "fa": "هیچ‌وقت؛ کل قطعه پایین بمونه",
+              "en": "Never, keep it down for the whole piece",
+              "ar": "أبدًا، تبقى مضغوطة طوال المقطوعة",
+              "tr": "Hiçbir zaman, parça boyunca basılı kalsın"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "progression",
+    "titles": {
+      "fa": "پیشرفت آکوردی",
+      "en": "Chord progression",
+      "ar": "التتابع الهارموني",
+      "tr": "Akor ilerleyişi"
+    },
+    "descs": {
+      "fa": "C – G – Am – F؛ صدای هزاران آهنگ",
+      "en": "C – G – Am – F, the sound of thousands of songs",
+      "ar": "C – G – Am – F، صوت آلاف الأغاني",
+      "tr": "C – G – Am – F, binlerce şarkının sesi"
+    },
+    "steps": [
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "پیشرفت آکوردی یعنی یک ردیف از آکوردها. دو، سل، لا مینور و فا (I–V–vi–IV) توی آهنگ‌های بی‌شماری هست. چهار آکورد رو پشت‌سرهم بزن.",
+          "en": "A progression is a chord sequence. C, G, A minor and F (I–V–vi–IV) is used in countless songs. Play the four chords one after another.",
+          "ar": "التتابع الهارموني هو سلسلة من الأكوردات. تُستخدم C وG وA الصغير وF (I–V–vi–IV) في أغانٍ لا تُحصى. اعزف الأكوردات الأربعة واحدًا تلو الآخر.",
+          "tr": "İlerleyiş, bir akor dizisidir. Do, sol, la minör ve fa (I–V–vi–IV) sayısız şarkıda kullanılır. Dört akoru arka arkaya çal."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد اول: دو ماژور (C E G).",
+          "en": "First chord: C major (C E G).",
+          "ar": "الأكورد الأول: دو الكبير (C E G).",
+          "tr": "İlk akor: do majör (C E G)."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد دوم: سل ماژور (G B D).",
+          "en": "Second chord: G major (G B D).",
+          "ar": "الأكورد الثاني: صول الكبير (G B D).",
+          "tr": "İkinci akor: sol majör (G B D)."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "A3",
+          "C4",
+          "E4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد سوم: لا مینور (A C E).",
+          "en": "Third chord: A minor (A C E).",
+          "ar": "الأكورد الثالث: لا الصغير (A C E).",
+          "tr": "Üçüncü akor: la minör (A C E)."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "chord",
+        "notes": [
+          "F3",
+          "A3",
+          "C4"
+        ],
+        "staff": null,
+        "text": {
+          "fa": "آکورد چهارم: فا ماژور (F A C).",
+          "en": "Fourth chord: F major (F A C).",
+          "ar": "الأكورد الرابع: فا الكبير (F A C).",
+          "tr": "Dördüncü akor: fa majör (F A C)."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "info",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "یکی از محبوب‌ترین پیشرفت‌های موسیقی رو زدی. حالا با یک آهنگ امتحانش کن.",
+          "en": "You just played one of the most popular progressions in music. Now try it with a song.",
+          "ar": "لقد عزفت للتو أحد أشهر التتابعات في الموسيقى. جرّبه الآن مع أغنية.",
+          "tr": "Müziğin en popüler ilerleyişlerinden birini çaldın. Şimdi bir şarkıyla dene."
+        },
+        "quiz": null
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "توی C – G – Am – F، بعد از C کدوم آکورد میاد؟",
+          "en": "In C – G – Am – F, which chord comes right after C?",
+          "ar": "في C – G – Am – F، أي أكورد يأتي بعد C؟",
+          "tr": "C – G – Am – F dizisinde C'den sonra hangi akor gelir?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "G",
+              "en": "G",
+              "ar": "G",
+              "tr": "G"
+            },
+            {
+              "fa": "F",
+              "en": "F",
+              "ar": "F",
+              "tr": "F"
+            },
+            {
+              "fa": "Am",
+              "en": "Am",
+              "ar": "Am",
+              "tr": "Am"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "quiz",
+        "notes": [],
+        "staff": null,
+        "text": {
+          "fa": "کدوم یکی از این آکوردها مینوره؟",
+          "en": "Which of these chords is minor?",
+          "ar": "أي هذه الأكوردات صغير؟",
+          "tr": "Bu akorlardan hangisi minördür?"
+        },
+        "quiz": {
+          "options": [
+            {
+              "fa": "Am",
+              "en": "Am",
+              "ar": "Am",
+              "tr": "Am"
+            },
+            {
+              "fa": "G",
+              "en": "G",
+              "ar": "G",
+              "tr": "G"
+            },
+            {
+              "fa": "F",
+              "en": "F",
+              "ar": "F",
+              "tr": "F"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

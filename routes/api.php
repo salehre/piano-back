@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Admin\BlogPostController;
+use App\Http\Controllers\Admin\CatalogLessonController;
 use App\Http\Controllers\Admin\CatalogSongController;
 use App\Http\Controllers\Admin\ClubCampaignController;
 use App\Http\Controllers\Admin\ClubMemberController;
@@ -60,6 +61,7 @@ Route::post('contact', [ContactController::class, 'store'])->middleware('throttl
 // سؤال‌های متداول عمومی (بدون ورود)
 Route::get('faq', [FaqController::class, 'index'])->middleware('throttle:600,1');
 Route::get('catalog/songs', [\App\Http\Controllers\Api\CatalogController::class, 'songs'])->middleware('throttle:600,1');
+Route::get('catalog/lessons', [\App\Http\Controllers\Api\CatalogController::class, 'lessons'])->middleware('throttle:600,1');
 
 // تنظیمات عمومی پلن (روزهای دوره‌ی آزمایشی و سقف ضبط‌ها)؛ ادمین از پنل عوضشون می‌کنه
 Route::get('plan/config', [PlanController::class, 'config'])->middleware('throttle:600,1');
@@ -187,5 +189,13 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::get('songs/{id}', [CatalogSongController::class, 'show'])->whereNumber('id');
         Route::put('songs/{id}', [CatalogSongController::class, 'update'])->whereNumber('id');
         Route::delete('songs/{id}', [CatalogSongController::class, 'destroy'])->whereNumber('id');
+
+        // درس‌های مسیر یادگیری
+        Route::put('lessons/order', [CatalogLessonController::class, 'reorder']);
+        Route::get('lessons', [CatalogLessonController::class, 'index']);
+        Route::post('lessons', [CatalogLessonController::class, 'store']);
+        Route::get('lessons/{id}', [CatalogLessonController::class, 'show'])->whereNumber('id');
+        Route::put('lessons/{id}', [CatalogLessonController::class, 'update'])->whereNumber('id');
+        Route::delete('lessons/{id}', [CatalogLessonController::class, 'destroy'])->whereNumber('id');
     });
 });
