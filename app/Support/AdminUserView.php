@@ -8,7 +8,7 @@ use App\Models\User;
 use DateTimeImmutable;
 
 /**
- * شکل کاربر در پاسخ‌های پنل ادمین. عمداً چیزی از رمز، کد ملی و آدرس توش نیست.
+ * شکل کاربر در پاسخ‌های پنل ادمین. رمز هیچ‌وقت توش نیست؛ کد ملی و آدرس فقط برای ادمین پر می‌شن (پشتیبان خالی می‌بینه).
  */
 final class AdminUserView
 {
@@ -29,6 +29,8 @@ final class AdminUserView
     /** ردیف فهرست کاربران */
     public static function row(User $user, ?Subscription $sub, DateTimeImmutable $now): array
     {
+        $hasAvatar = $user->avatar_path !== null && $user->avatar_path !== '';
+
         return [
             'id' => (int) $user->id,
             'phone' => (string) $user->phone,
@@ -38,25 +40,31 @@ final class AdminUserView
             'phoneVerified' => $user->phone_verified_at !== null,
             'createdAt' => $user->created_at?->toIso8601ZuluString(),
             'subscription' => self::subscription($sub, $now),
+            // عکس پروفایل (خود فایل از /users/{id}/avatar گرفته می‌شه)؛ نسخه برای کش مرورگر
+            'hasAvatar' => $hasAvatar,
+            'avatarVersion' => $hasAvatar ? pathinfo((string) $user->avatar_path, PATHINFO_FILENAME) : null,
         ];
     }
 
     /** صفحه‌ی جزئیات کاربر */
-    public static function detail(User $user, ?Subscription $sub, DateTimeImmutable $now, int $recordings): array
+    public static function detail(User $user, ?Subscription $sub, DateTimeImmutable $now, int $recordings, bool $sensitive = true): array
     {
         return self::row($user, $sub, $now) + [
             'country' => (string) $user->country,
             'yearsPlaying' => $user->years_playing,
             'recordings' => $recordings,
+            // همه‌ی چیزهایی که کاربر توی پروفایل سایت می‌ذاره
+            'nationalId' => $sensitive ? (string) $user->national_id : '',
+            'address' => $sensitive ? (string) $user->address : '',
         ];
     }
 
     /** جزئیات کاربر با خوندن اشتراک و تعداد ضبط‌ها از دیتابیس */
-    public static function detailFor(User $user): array
+    public static function detailFor(User $user, bool $sensitive = true): array
     {
         $now = DateTimeImmutable::createFromInterface(now());
         $sub = Subscription::where('user_id', $user->id)->first();
 
-        return self::detail($user, $sub, $now, Recording::where('user_id', $user->id)->count());
+        return self::detail($user, $sub, $now, Recording::where('user_id', $user->id)->count(), $sensitive);
     }
 }

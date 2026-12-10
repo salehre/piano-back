@@ -127,6 +127,7 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
     Route::get('stats', [DashboardController::class, 'stats']);
     Route::get('users', [UserController::class, 'index']);
     Route::get('users/{id}', [UserController::class, 'show'])->whereNumber('id');
+    Route::get('users/{id}/avatar', [UserController::class, 'avatar'])->whereNumber('id');
     Route::get('contact-messages', [ContactMessageController::class, 'index']);
     Route::post('contact-messages/mark-all-read', [ContactMessageController::class, 'markAllRead']);
     Route::get('contact-messages/{id}', [ContactMessageController::class, 'show'])->whereNumber('id');
@@ -138,6 +139,7 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
     Route::middleware('status:admin')->group(function () {
         Route::patch('users/{id}', [UserController::class, 'update'])->whereNumber('id');
         Route::delete('users/{id}', [UserController::class, 'destroy'])->whereNumber('id');
+        Route::delete('users/{id}/avatar', [UserController::class, 'removeAvatar'])->whereNumber('id');
         Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
         Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
 

@@ -17,6 +17,7 @@ use Illuminate\Http\Response;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 class UserController extends Controller
 {
@@ -35,7 +36,7 @@ class UserController extends Controller
     {
         $now = DateTimeImmutable::createFromInterface(now());
 
-        $query = User::query()->select(['id', 'phone', 'phone_verified_at', 'display_name', 'email', 'status', 'created_at']);
+        $query = User::query()->select(['id', 'phone', 'phone_verified_at', 'display_name', 'email', 'status', 'avatar_path', 'created_at']);
 
         $q = AuthRules::jsTrim(AuthRules::asString($request->query('q')));
         $q = mb_substr($q, 0, self::SEARCH_MAX);
@@ -82,11 +83,46 @@ class UserController extends Controller
         ]);
     }
 
-    public function show(int $id): JsonResponse
+    public function show(Request $request, int $id): JsonResponse
     {
         $user = User::find($id);
         if ($user === null) {
             return ApiError::response(AuthRules::ref('admin.errors.userNotFound'), 404);
+        }
+
+        // کد ملی و آدرس فقط برای ادمین (پشتیبان خالی می‌بینه)
+        return response()->json(['user' => AdminUserView::detailFor($user, $request->user()->isAdmin())]);
+    }
+
+    /** عکس پروفایل کاربر برای پنل (ادمین و پشتیبان). فایل روی دیسک private می‌مونه و فقط از این مسیر خونده می‌شه */
+    public function avatar(int $id): StreamedResponse
+    {
+        $path = User::whereKey($id)->value('avatar_path');
+        $disk = Storage::disk('local');
+        if ($path === null || $path === '' || ! $disk->exists($path)) {
+            abort(404);
+        }
+
+        return $disk->response($path, null, [
+            'Content-Type' => 'image/jpeg',
+            'Cache-Control' => 'private, max-age=31536000, immutable',
+            'X-Content-Type-Options' => 'nosniff',
+        ]);
+    }
+
+    /** حذف عکس پروفایل کاربر (مثلاً عکس نامناسب)؛ فقط ادمین */
+    public function removeAvatar(int $id): JsonResponse
+    {
+        $user = User::find($id);
+        if ($user === null) {
+            return ApiError::response(AuthRules::ref('admin.errors.userNotFound'), 404);
+        }
+
+        $path = $user->avatar_path;
+        $user->avatar_path = null;
+        $user->save();
+        if ($path !== null && $path !== '') {
+            Storage::disk('local')->delete($path);
         }
 
         return response()->json(['user' => AdminUserView::detailFor($user)]);
