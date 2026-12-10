@@ -143,6 +143,12 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
         Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
 
+        // آمار بازدید سایت از Umami
+        Route::get('analytics', [\App\Http\Controllers\Admin\AnalyticsController::class, 'overview'])->middleware('throttle:60,1');
+        Route::get('analytics/settings', [\App\Http\Controllers\Admin\AnalyticsController::class, 'settings']);
+        Route::put('analytics/settings', [\App\Http\Controllers\Admin\AnalyticsController::class, 'update']);
+        Route::post('analytics/test', [\App\Http\Controllers\Admin\AnalyticsController::class, 'test'])->middleware('throttle:10,1');
+
         Route::get('settings/plan', [PlanSettingsController::class, 'show']);
         Route::put('settings/plan', [PlanSettingsController::class, 'update']);
 
