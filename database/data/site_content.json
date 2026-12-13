@@ -1,0 +1,854 @@
+{
+  "site": {
+    "email": "WebPianoSupport@gmail.com",
+    "phone": "+98 993 007 8591",
+    "mapLat": 36.4525,
+    "mapLng": 52.349,
+    "socials": {
+      "telegram": "https://t.me/cringebutfun",
+      "instagram": "",
+      "github": "https://github.com/salehre",
+      "reddit": "https://www.reddit.com/user/salehrezaei/",
+      "x": "",
+      "youtube": "",
+      "linkedin": ""
+    }
+  },
+  "pages": {
+    "terms": {
+      "updatedAt": "2026-11-14",
+      "locales": {
+        "fa": {
+          "title": "قوانین و مقررات",
+          "intro": "لطفاً پیش از استفاده از وب پیانو این قوانین را با دقت بخوانید. در آن‌ها توضیح داده‌ایم از ما چه انتظاری می‌توانید داشته باشید و ما از شما چه انتظاری داریم.",
+          "sections": [
+            {
+              "title": "پذیرش قوانین",
+              "text": "با باز کردن یا استفاده از وب پیانو، این قوانین را می‌پذیرید. اگر با بخشی از آن‌ها موافق نیستید، لطفاً از سرویس استفاده نکنید.",
+              "items": []
+            },
+            {
+              "title": "درباره‌ی سرویس",
+              "text": "وب پیانو یک پیانوی مجازی مبتنی بر مرورگر است که درس، تمرین گوش، ابزار تمرین، ضبط صدا و کتابخانه‌ی آهنگ دارد. بعضی قابلیت‌ها رایگان‌اند و بعضی به پلن پریمیوم نیاز دارند. ممکن است در طول زمان قابلیت‌هایی را اضافه، تغییر یا حذف کنیم.",
+              "items": []
+            },
+            {
+              "title": "حساب کاربری",
+              "text": "برای نواختن به حساب کاربری نیاز ندارید. حساب فقط برای قابلیت‌هایی مثل پروفایل لازم است.",
+              "items": [
+                "اطلاعات درست وارد کنید و آن را به‌روز نگه دارید.",
+                "رمز عبور خود را محرمانه نگه دارید. مسئولیت فعالیت‌هایی که با حساب شما انجام می‌شود با خودتان است.",
+                "اگر گمان می‌کنید کسی دیگر به حساب شما دسترسی پیدا کرده، به ما خبر بدهید."
+              ]
+            },
+            {
+              "title": "استفاده‌ی مجاز",
+              "text": "لطفاً مسئولانه از وب پیانو استفاده کنید. موافقت می‌کنید که:",
+              "items": [
+                "سرویس را مختل نکنید، به آن حمله نکنید، بار اضافی به آن وارد نکنید و محدودیت‌های پلن را دور نزنید؛",
+                "از ابزارهای خودکار برای استخراج یا کپی کردن سرویس استفاده نکنید؛",
+                "از سرویس برای نقض قانون یا حقوق دیگران استفاده نکنید؛",
+                "محتوایی را که حق استفاده از آن را ندارید وارد یا بارگذاری نکنید."
+              ]
+            },
+            {
+              "title": "محتوای شما",
+              "text": "ضبط‌ها، آهنگ‌های واردشده و تنظیمات شما متعلق به خودتان است. این موارد در مرورگر شما ذخیره می‌شود و ما مالکیتی بر آن‌ها ادعا نمی‌کنیم. اطمینان از اینکه حق استفاده از محتوای واردشده را دارید بر عهده‌ی شماست.",
+              "items": []
+            },
+            {
+              "title": "پلن‌ها و پرداخت",
+              "text": "وب پیانو یک پلن رایگان و یک پلن پریمیوم دارد.",
+              "items": [
+                "پریمیوم به‌صورت ماهانه یا سالانه و با قیمت‌های نمایش‌داده‌شده در صفحه‌ی قیمت‌ها ارائه می‌شود. ممکن است دوره‌ی آزمایشی رایگان هم وجود داشته باشد که مدت و شرایط آن در همان صفحه آمده است.",
+                "قیمت‌ها ممکن است تغییر کنند، اما تغییر هیچ‌وقت روی دوره‌ای که پرداخت کرده‌اید اثر نمی‌گذارد.",
+                "پرداخت آنلاین هنوز فعال نیست. پیش از راه‌اندازی آن، شرایط صورت‌حساب، لغو اشتراک و بازگشت وجه در همین صفحه منتشر می‌شود."
+              ]
+            },
+            {
+              "title": "مالکیت معنوی",
+              "text": "نام، طراحی، کد، درس‌ها و نمونه‌صداهای وب پیانو متعلق به ما یا دارندگان مجوز آن‌هاست. کپی، بازنشر یا فروش آن‌ها بدون اجازه‌ی کتبی مجاز نیست.",
+              "items": []
+            },
+            {
+              "title": "دسترس‌پذیری و داده‌های شما",
+              "text": "سرویس به همان صورتی که هست ارائه می‌شود. تلاش می‌کنیم همیشه در دسترس باشد اما نمی‌توانیم قول دهیم بدون وقفه و بدون خطا کار کند. چون داده‌های شما در مرورگر ذخیره می‌شود، پاک کردن اطلاعات مرورگر یا عوض کردن دستگاه می‌تواند آن‌ها را از بین ببرد؛ پس ضبط‌هایی را که می‌خواهید نگه دارید دانلود کنید.",
+              "items": []
+            },
+            {
+              "title": "محدودیت مسئولیت",
+              "text": "تا جایی که قانون اجازه می‌دهد، وب پیانو مسئول خسارت‌های غیرمستقیم یا اتفاقی و از دست رفتن داده‌های ذخیره‌شده روی دستگاه شما نیست.",
+              "items": []
+            },
+            {
+              "title": "تغییر در این قوانین",
+              "text": "ممکن است این قوانین را هر از چندگاهی به‌روز کنیم. تاریخ بالای صفحه آخرین نسخه را نشان می‌دهد و ادامه‌ی استفاده از سرویس به معنی پذیرش قوانین جدید است.",
+              "items": []
+            }
+          ]
+        },
+        "en": {
+          "title": "Terms and Conditions",
+          "intro": "Please read these terms carefully before using Web Piano. They explain what you can expect from us and what we expect from you.",
+          "sections": [
+            {
+              "title": "Accepting these terms",
+              "text": "By opening or using Web Piano you agree to these terms. If you do not agree with any part of them, please stop using the service.",
+              "items": []
+            },
+            {
+              "title": "The service",
+              "text": "Web Piano is a browser-based virtual piano with lessons, ear training, practice tools, recordings and a song library. Some features are free and others require a Premium plan. We may add, change or remove features over time.",
+              "items": []
+            },
+            {
+              "title": "Accounts",
+              "text": "You can play without an account. An account is only needed for features such as your profile.",
+              "items": [
+                "Give accurate information and keep it up to date.",
+                "Keep your password private. You are responsible for activity that happens under your account.",
+                "Tell us if you suspect someone else has accessed your account."
+              ]
+            },
+            {
+              "title": "Acceptable use",
+              "text": "Please use Web Piano responsibly. You agree not to:",
+              "items": [
+                "disrupt, attack or overload the service, or try to bypass plan limits;",
+                "use automated tools to scrape or copy the service;",
+                "use the service to break the law or violate the rights of others;",
+                "import or upload content you do not have the right to use."
+              ]
+            },
+            {
+              "title": "Your content",
+              "text": "Your recordings, imported songs and settings belong to you. They are stored in your browser, and we do not claim ownership of them. You are responsible for having the right to use any content you import.",
+              "items": []
+            },
+            {
+              "title": "Plans and payments",
+              "text": "Web Piano offers a Free plan and a Premium plan.",
+              "items": [
+                "Premium is offered monthly or yearly at the prices shown on the pricing page. A free trial may be offered; its length and conditions are shown on that page.",
+                "Prices may change. A change never affects a period you have already paid for.",
+                "Online payments are not active yet. Before they start, the billing, cancellation and refund terms will be published on this page."
+              ]
+            },
+            {
+              "title": "Intellectual property",
+              "text": "The Web Piano name, design, code, lessons and sound samples belong to us or our licensors. You may not copy, redistribute or sell them without written permission.",
+              "items": []
+            },
+            {
+              "title": "Availability and your data",
+              "text": "The service is provided as it is. We work to keep it running but cannot promise it will always be available or error-free. Because your data is stored in your browser, clearing browser data or switching devices can remove it, so download recordings you want to keep.",
+              "items": []
+            },
+            {
+              "title": "Limitation of liability",
+              "text": "To the extent permitted by law, Web Piano is not liable for indirect or incidental damages, or for the loss of data stored on your device.",
+              "items": []
+            },
+            {
+              "title": "Changes to these terms",
+              "text": "We may update these terms from time to time. The date at the top of the page shows the latest version, and continuing to use the service means you accept the updated terms.",
+              "items": []
+            }
+          ]
+        },
+        "ar": {
+          "title": "الشروط والأحكام",
+          "intro": "يُرجى قراءة هذه الشروط بعناية قبل استخدام ويب بيانو. فهي توضّح ما يمكنك توقعه منا وما نتوقعه منك.",
+          "sections": [
+            {
+              "title": "قبول الشروط",
+              "text": "بفتح ويب بيانو أو استخدامه فإنك توافق على هذه الشروط. وإذا لم توافق على أي جزء منها فيُرجى التوقف عن استخدام الخدمة.",
+              "items": []
+            },
+            {
+              "title": "الخدمة",
+              "text": "ويب بيانو بيانو افتراضي يعمل في المتصفح ويتضمن دروسًا وتدريبًا للأذن وأدوات للتمرين وتسجيلات ومكتبة أغانٍ. بعض الميزات مجانية وبعضها يتطلب خطة بريميوم. وقد نضيف ميزات أو نغيّرها أو نزيلها مع الوقت.",
+              "items": []
+            },
+            {
+              "title": "الحسابات",
+              "text": "يمكنك العزف دون حساب. الحساب ضروري فقط لميزات مثل الملف الشخصي.",
+              "items": [
+                "قدّم معلومات صحيحة وأبقِها محدّثة.",
+                "حافظ على سرية كلمة المرور. أنت مسؤول عن النشاط الذي يتم عبر حسابك.",
+                "أخبرنا إذا اشتبهت في أن شخصًا آخر دخل إلى حسابك."
+              ]
+            },
+            {
+              "title": "الاستخدام المقبول",
+              "text": "يُرجى استخدام ويب بيانو بمسؤولية. وأنت توافق على ألا:",
+              "items": [
+                "تعطّل الخدمة أو تهاجمها أو تحمّلها فوق طاقتها، أو تحاول تجاوز حدود الخطة؛",
+                "تستخدم أدوات آلية لسحب الخدمة أو نسخها؛",
+                "تستخدم الخدمة لمخالفة القانون أو انتهاك حقوق الآخرين؛",
+                "تستورد أو ترفع محتوى لا تملك حق استخدامه."
+              ]
+            },
+            {
+              "title": "محتواك",
+              "text": "تسجيلاتك والأغاني التي تستوردها وإعداداتك ملك لك. وهي محفوظة في متصفحك ولا ندّعي ملكيتها. وتقع عليك مسؤولية التأكد من أن لديك الحق في استخدام أي محتوى تستورده.",
+              "items": []
+            },
+            {
+              "title": "الخطط والمدفوعات",
+              "text": "يقدّم ويب بيانو خطة مجانية وخطة بريميوم.",
+              "items": [
+                "تُقدَّم خطة بريميوم شهريًا أو سنويًا بالأسعار المعروضة في صفحة الأسعار. وقد تتوفر فترة تجريبية مجانية، وتظهر مدتها وشروطها في تلك الصفحة.",
+                "قد تتغير الأسعار، لكن التغيير لا يؤثر أبدًا في فترة دفعت ثمنها بالفعل.",
+                "المدفوعات عبر الإنترنت غير مفعّلة بعد. وقبل تفعيلها سننشر في هذه الصفحة شروط الفوترة والإلغاء واسترداد الأموال."
+              ]
+            },
+            {
+              "title": "الملكية الفكرية",
+              "text": "اسم ويب بيانو وتصميمه وشيفرته ودروسه وعيّنات الصوت فيه ملك لنا أو لمرخّصينا. ولا يجوز نسخها أو إعادة توزيعها أو بيعها دون إذن كتابي.",
+              "items": []
+            },
+            {
+              "title": "التوفر وبياناتك",
+              "text": "تُقدَّم الخدمة كما هي. نعمل على إبقائها متاحة لكن لا يمكننا الوعد بأنها ستعمل دائمًا دون انقطاع أو أخطاء. وبما أن بياناتك محفوظة في متصفحك، فقد يؤدي مسح بيانات المتصفح أو تغيير الجهاز إلى فقدانها، لذا نزّل التسجيلات التي تريد الاحتفاظ بها.",
+              "items": []
+            },
+            {
+              "title": "حدود المسؤولية",
+              "text": "إلى الحد الذي يسمح به القانون، لا يتحمل ويب بيانو مسؤولية الأضرار غير المباشرة أو العرضية، ولا فقدان البيانات المحفوظة على جهازك.",
+              "items": []
+            },
+            {
+              "title": "تغيير هذه الشروط",
+              "text": "قد نحدّث هذه الشروط من وقت لآخر. يوضّح التاريخ أعلى الصفحة أحدث نسخة، ويعني استمرارك في استخدام الخدمة قبولك للشروط المحدّثة.",
+              "items": []
+            }
+          ]
+        },
+        "tr": {
+          "title": "Kullanım koşulları",
+          "intro": "Web Piano'yu kullanmadan önce lütfen bu koşulları dikkatle okuyun. Bizden neler bekleyebileceğinizi ve sizden neler beklediğimizi açıklarlar.",
+          "sections": [
+            {
+              "title": "Koşulların kabulü",
+              "text": "Web Piano'yu açarak veya kullanarak bu koşulları kabul etmiş olursunuz. Herhangi bir bölümüne katılmıyorsanız lütfen hizmeti kullanmayı bırakın.",
+              "items": []
+            },
+            {
+              "title": "Hizmet",
+              "text": "Web Piano; dersler, kulak eğitimi, pratik araçları, kayıtlar ve bir şarkı kitaplığı sunan, tarayıcı tabanlı sanal bir piyanodur. Bazı özellikler ücretsizdir, bazıları Premium plan gerektirir. Zaman içinde özellik ekleyebilir, değiştirebilir veya kaldırabiliriz.",
+              "items": []
+            },
+            {
+              "title": "Hesaplar",
+              "text": "Hesap olmadan da çalabilirsiniz. Hesap yalnızca profil gibi özellikler için gereklidir.",
+              "items": [
+                "Doğru bilgi verin ve güncel tutun.",
+                "Şifrenizi gizli tutun. Hesabınızda gerçekleşen işlemlerden siz sorumlusunuz.",
+                "Hesabınıza başkasının eriştiğinden şüphelenirseniz bize haber verin."
+              ]
+            },
+            {
+              "title": "Kabul edilebilir kullanım",
+              "text": "Lütfen Web Piano'yu sorumlu biçimde kullanın. Şunları yapmamayı kabul edersiniz:",
+              "items": [
+                "hizmeti aksatmak, saldırmak, aşırı yüklemek veya plan sınırlarını aşmaya çalışmak;",
+                "hizmeti kazımak ya da kopyalamak için otomatik araçlar kullanmak;",
+                "hizmeti yasaları çiğnemek veya başkalarının haklarını ihlal etmek için kullanmak;",
+                "kullanma hakkınız olmayan içerikleri içe aktarmak veya yüklemek."
+              ]
+            },
+            {
+              "title": "İçeriğiniz",
+              "text": "Kayıtlarınız, içe aktardığınız şarkılar ve ayarlarınız size aittir. Bunlar tarayıcınızda saklanır ve mülkiyet iddia etmeyiz. İçe aktardığınız içeriği kullanma hakkına sahip olduğunuzdan emin olmak sizin sorumluluğunuzdadır.",
+              "items": []
+            },
+            {
+              "title": "Planlar ve ödemeler",
+              "text": "Web Piano bir Ücretsiz plan ve bir Premium plan sunar.",
+              "items": [
+                "Premium, fiyat sayfasında gösterilen fiyatlarla aylık veya yıllık sunulur. Ücretsiz deneme sunulabilir; süresi ve koşulları o sayfada yer alır.",
+                "Fiyatlar değişebilir. Değişiklik, ödemesini yaptığınız dönemi asla etkilemez.",
+                "Çevrimiçi ödemeler henüz etkin değil. Başlamadan önce faturalandırma, iptal ve iade koşulları bu sayfada yayımlanacaktır."
+              ]
+            },
+            {
+              "title": "Fikri mülkiyet",
+              "text": "Web Piano adı, tasarımı, kodu, dersleri ve ses örnekleri bize veya lisans verenlerimize aittir. Yazılı izin olmadan kopyalanamaz, yeniden dağıtılamaz veya satılamaz.",
+              "items": []
+            },
+            {
+              "title": "Erişilebilirlik ve verileriniz",
+              "text": "Hizmet olduğu gibi sunulur. Çalışır durumda tutmaya çalışırız ancak her zaman kesintisiz ve hatasız olacağını taahhüt edemeyiz. Verileriniz tarayıcınızda saklandığından, tarayıcı verilerini silmek veya cihaz değiştirmek bunları kaldırabilir; saklamak istediğiniz kayıtları indirin.",
+              "items": []
+            },
+            {
+              "title": "Sorumluluğun sınırı",
+              "text": "Yasaların izin verdiği ölçüde Web Piano, dolaylı veya arızi zararlardan ya da cihazınızda saklanan verilerin kaybından sorumlu değildir.",
+              "items": []
+            },
+            {
+              "title": "Koşullarda değişiklik",
+              "text": "Bu koşulları zaman zaman güncelleyebiliriz. Sayfanın üstündeki tarih en son sürümü gösterir; hizmeti kullanmaya devam etmeniz güncel koşulları kabul ettiğiniz anlamına gelir.",
+              "items": []
+            }
+          ]
+        }
+      }
+    },
+    "privacy": {
+      "updatedAt": "2026-11-14",
+      "locales": {
+        "fa": {
+          "title": "حریم خصوصی و امنیت",
+          "intro": "وب پیانو طوری طراحی شده که کمترین اطلاعات ممکن را از شما نگه دارد. در این صفحه توضیح می‌دهیم چه چیزی، کجا و چگونه ذخیره و محافظت می‌شود.",
+          "sections": [
+            {
+              "title": "رویکرد ما",
+              "text": "برای نواختن پیانو نیازی به حساب کاربری نیست. فقط چیزهایی را نگه می‌داریم که قابلیت‌های مورد استفاده‌ی شما برای کار کردن لازم دارند و همه را در همین‌جا ساده توضیح داده‌ایم.",
+              "items": []
+            },
+            {
+              "title": "چه چیزهایی ذخیره می‌شود",
+              "text": "بسته به قابلیت‌هایی که استفاده می‌کنید، این اطلاعات ذخیره می‌شود:",
+              "items": [
+                "حساب و پروفایل: شماره‌ی موبایل، نام نمایشی و موارد اختیاری که وارد می‌کنید مثل ایمیل، کشور، نشانی، کد ملی، سال‌های نوازندگی و تصویر پروفایل.",
+                "داده‌های تمرین: زنجیره‌ی تمرین، هدف روزانه، امتیاز، نشان‌ها و بهترین نتیجه‌ها.",
+                "ضبط‌ها و آهنگ‌هایی که می‌سازید یا وارد می‌کنید.",
+                "ترجیحات: زبان، تم، کلیدهای دلخواه، تنظیمات صدا و مترونوم و وضعیت پلن.",
+                "نشانی ایمیلی که برای عضویت در باشگاه وب پیانو وارد می‌کنید."
+              ]
+            },
+            {
+              "title": "کجا ذخیره می‌شود",
+              "text": "در حال حاضر این اطلاعات روی دستگاه خودتان، در حافظه‌ی مرورگر و کوکی‌ها ذخیره می‌شود و به سرورهای ما ارسال نمی‌شود. اگر حساب آنلاین، همگام‌سازی یا پرداخت اضافه کنیم، پیش از جمع‌آوری هر داده‌ی جدید این صفحه را به‌روز می‌کنیم و تغییرات را توضیح می‌دهیم.",
+              "items": []
+            },
+            {
+              "title": "کوکی‌ها",
+              "text": "تعداد کمی کوکی داریم و فقط برای به‌خاطر سپردن انتخاب‌های شما استفاده می‌شوند:",
+              "items": [
+                "یک کوکی نشست که شما را وارد‌شده نگه می‌دارد.",
+                "زبان و تم انتخابی شما.",
+                "کوکی‌های کوچک ترجیحات، مثل تنظیمات مترونوم و نمایش نت.",
+                "از کوکی برای تبلیغات یا دنبال کردن شما در سایت‌های دیگر استفاده نمی‌کنیم."
+              ]
+            },
+            {
+              "title": "دسترسی‌های مرورگر",
+              "text": "بعضی قابلیت‌ها از مرورگر شما اجازه می‌خواهند. می‌توانید هر کدام را در تنظیمات مرورگر تغییر دهید یا پس بگیرید:",
+              "items": [
+                "اعلان‌ها، فقط اگر یادآور تمرین را روشن کنید.",
+                "دسترسی به MIDI، فقط وقتی دستگاه MIDI وصل می‌کنید.",
+                "ضبط صفحه، فقط وقتی ضبط صفحه را شروع می‌کنید. ویدیو روی دستگاه شما می‌ماند."
+              ]
+            },
+            {
+              "title": "اشتراک‌گذاری",
+              "text": "اطلاعات شخصی شما را نمی‌فروشیم و در حال حاضر از هیچ ردیاب تبلیغاتی یا تحلیلی شخص ثالث استفاده نمی‌کنیم. اگر سرویسی مثل درگاه پرداخت اضافه کنیم، فقط اطلاعات لازم برای کار کردن آن را به اشتراک می‌گذاریم و همین‌جا توضیح می‌دهیم.",
+              "items": []
+            },
+            {
+              "title": "امنیت",
+              "text": "برای محافظت از اطلاعات شما اقدام‌های معقول انجام می‌دهیم:",
+              "items": [
+                "رمز عبور هرگز به‌صورت متن ساده ذخیره نمی‌شود؛ به‌صورت هش همراه با salt نگه داشته می‌شود.",
+                "داده‌های شما روی دستگاه خودتان می‌ماند و به سرورهای ما ارسال نمی‌شود.",
+                "پیشنهاد می‌کنیم از سایت با اتصال امن HTTPS استفاده کنید و مرورگرتان را به‌روز نگه دارید.",
+                "روی رایانه‌های مشترک از حساب خود خارج شوید. هر کس به نمایه‌ی بازِ مرورگر شما دسترسی داشته باشد ممکن است داده‌های ذخیره‌شده روی دستگاه را ببیند."
+              ]
+            },
+            {
+              "title": "نگهداری و حذف داده‌ها",
+              "text": "داده‌های شما تا وقتی که خودتان پاکشان نکنید روی دستگاهتان می‌ماند. می‌توانید ضبط‌ها و آهنگ‌های واردشده را داخل برنامه حذف کنید و با پاک کردن داده‌های این سایت در مرورگر، همه‌چیزی که ذخیره کرده‌ایم از بین می‌رود.",
+              "items": []
+            },
+            {
+              "title": "اختیارهای شما",
+              "text": "هر زمان می‌توانید پروفایل خود را از صفحه‌ی پروفایل ببینید و ویرایش کنید. اگر برای داده‌هایتان کمک می‌خواهید، با ما تماس بگیرید.",
+              "items": []
+            },
+            {
+              "title": "کودکان",
+              "text": "وب پیانو برای کودکان زیر ۱۳ سال طراحی نشده است. اگر گمان می‌کنید کودکی اطلاعات شخصی به ما داده، لطفاً با ما تماس بگیرید تا کمک کنیم.",
+              "items": []
+            },
+            {
+              "title": "تغییر در این صفحه",
+              "text": "با رشد محصول ممکن است این صفحه را به‌روز کنیم. تاریخ بالای صفحه زمان آخرین تغییر را نشان می‌دهد.",
+              "items": []
+            }
+          ]
+        },
+        "en": {
+          "title": "Privacy and Security",
+          "intro": "Web Piano is designed to collect as little about you as possible. This page explains what is stored, where it is stored and how we protect it.",
+          "sections": [
+            {
+              "title": "Our approach",
+              "text": "You can play the piano without an account. We only keep what the features you use need in order to work, and we explain it here in plain language.",
+              "items": []
+            },
+            {
+              "title": "What is stored",
+              "text": "Depending on the features you use, the following information is saved:",
+              "items": [
+                "Account and profile: your mobile number, display name and any optional details you enter, such as email, country, address, national ID, years of playing and avatar.",
+                "Practice data: your streak, daily goal, XP, badges and best scores.",
+                "Recordings and imported songs you create or add.",
+                "Preferences: language, theme, key bindings, sound and metronome settings and your plan status.",
+                "The email address you enter if you join the Web Piano Club."
+              ]
+            },
+            {
+              "title": "Where it is stored",
+              "text": "At the moment this information is stored on your own device, in your browser storage and cookies. It is not sent to our servers. If we introduce online accounts, syncing or payments, we will update this page and explain what changes before any new data is collected.",
+              "items": []
+            },
+            {
+              "title": "Cookies",
+              "text": "We use a small number of cookies, only to remember your choices:",
+              "items": [
+                "A session cookie that keeps you signed in.",
+                "Your language and theme.",
+                "Small preference cookies such as metronome settings and the sheet music display.",
+                "We do not use cookies for advertising or for tracking you across other websites."
+              ]
+            },
+            {
+              "title": "Browser permissions",
+              "text": "Some features ask your browser for permission. You can change or withdraw any of them in your browser settings:",
+              "items": [
+                "Notifications, only if you turn on practice reminders.",
+                "MIDI access, only when you connect a MIDI device.",
+                "Screen capture, only when you start a screen recording. The video stays on your device."
+              ]
+            },
+            {
+              "title": "Sharing",
+              "text": "We do not sell your personal information, and we currently use no third-party advertising or analytics trackers. If we add a service such as a payment provider, we will share only what is needed for it to work and describe it here.",
+              "items": []
+            },
+            {
+              "title": "Security",
+              "text": "We take reasonable steps to protect your information:",
+              "items": [
+                "Passwords are never stored in plain text; they are stored as salted hashes.",
+                "Your data stays on your device and is not transmitted to our servers.",
+                "We recommend using the site over a secure HTTPS connection and keeping your browser up to date.",
+                "Sign out on shared computers. Anyone with access to your unlocked browser profile may be able to see locally stored data."
+              ]
+            },
+            {
+              "title": "Keeping and deleting data",
+              "text": "Your data stays on your device until you remove it. You can delete recordings and imported songs inside the app, and clearing this site's data in your browser removes everything we have stored.",
+              "items": []
+            },
+            {
+              "title": "Your choices",
+              "text": "You can view and edit your profile at any time from the profile page. If you would like help with your data, contact us.",
+              "items": []
+            },
+            {
+              "title": "Children",
+              "text": "Web Piano is not directed at children under 13. If you believe a child has given us personal information, please contact us so we can help.",
+              "items": []
+            },
+            {
+              "title": "Changes to this page",
+              "text": "We may update this page as the product grows. The date at the top shows when it was last changed.",
+              "items": []
+            }
+          ]
+        },
+        "ar": {
+          "title": "الخصوصية والأمان",
+          "intro": "صُمّم ويب بيانو ليحتفظ بأقل قدر ممكن من المعلومات عنك. توضّح هذه الصفحة ما الذي يُحفظ وأين يُحفظ وكيف نحميه.",
+          "sections": [
+            {
+              "title": "نهجنا",
+              "text": "يمكنك العزف على البيانو دون حساب. نحتفظ فقط بما تحتاجه الميزات التي تستخدمها لتعمل، ونشرح ذلك هنا بلغة بسيطة.",
+              "items": []
+            },
+            {
+              "title": "ما الذي يُحفظ",
+              "text": "بحسب الميزات التي تستخدمها، تُحفظ المعلومات التالية:",
+              "items": [
+                "الحساب والملف الشخصي: رقم هاتفك المحمول واسمك المعروض وأي تفاصيل اختيارية تدخلها مثل البريد الإلكتروني والبلد والعنوان والرقم الوطني وسنوات العزف والصورة الشخصية.",
+                "بيانات التدريب: سلسلة التدريب والهدف اليومي ونقاط الخبرة والشارات وأفضل النتائج.",
+                "التسجيلات والأغاني التي تنشئها أو تستوردها.",
+                "التفضيلات: اللغة والسمة والمفاتيح المخصصة وإعدادات الصوت والمترونوم وحالة الخطة.",
+                "عنوان البريد الإلكتروني الذي تدخله إذا انضممت إلى نادي ويب بيانو."
+              ]
+            },
+            {
+              "title": "أين تُحفظ",
+              "text": "في الوقت الحالي تُحفظ هذه المعلومات على جهازك أنت، في تخزين المتصفح وملفات تعريف الارتباط، ولا تُرسل إلى خوادمنا. وإذا أضفنا حسابات عبر الإنترنت أو مزامنة أو مدفوعات، فسنحدّث هذه الصفحة ونوضح ما يتغير قبل جمع أي بيانات جديدة.",
+              "items": []
+            },
+            {
+              "title": "ملفات تعريف الارتباط",
+              "text": "نستخدم عددًا قليلًا من ملفات تعريف الارتباط، وفقط لتذكّر اختياراتك:",
+              "items": [
+                "ملف جلسة يُبقيك مسجّلًا للدخول.",
+                "لغتك والسمة التي اخترتها.",
+                "ملفات تفضيلات صغيرة مثل إعدادات المترونوم وعرض النوتة.",
+                "لا نستخدم ملفات تعريف الارتباط للإعلانات أو لتتبعك عبر مواقع أخرى."
+              ]
+            },
+            {
+              "title": "أذونات المتصفح",
+              "text": "تطلب بعض الميزات إذنًا من متصفحك. ويمكنك تغيير أي منها أو سحبه من إعدادات المتصفح:",
+              "items": [
+                "الإشعارات، فقط إذا فعّلت تذكيرات التدريب.",
+                "الوصول إلى MIDI، فقط عند توصيل جهاز MIDI.",
+                "تسجيل الشاشة، فقط عند بدء تسجيل الشاشة. ويبقى الفيديو على جهازك."
+              ]
+            },
+            {
+              "title": "المشاركة",
+              "text": "لا نبيع معلوماتك الشخصية، ولا نستخدم حاليًا أي أدوات تتبع إعلانية أو تحليلية من أطراف ثالثة. وإذا أضفنا خدمة مثل مزوّد دفع، فسنشارك فقط ما يلزم لعملها ونوضح ذلك هنا.",
+              "items": []
+            },
+            {
+              "title": "الأمان",
+              "text": "نتخذ خطوات معقولة لحماية معلوماتك:",
+              "items": [
+                "لا تُحفظ كلمات المرور كنص عادي أبدًا، بل تُحفظ في صورة تجزئة مع salt.",
+                "تبقى بياناتك على جهازك ولا تُرسل إلى خوادمنا.",
+                "ننصح باستخدام الموقع عبر اتصال HTTPS آمن وبإبقاء متصفحك محدّثًا.",
+                "سجّل الخروج على الأجهزة المشتركة. فقد يتمكن أي شخص يصل إلى ملف المتصفح المفتوح لديك من رؤية البيانات المحفوظة محليًا."
+              ]
+            },
+            {
+              "title": "الاحتفاظ بالبيانات وحذفها",
+              "text": "تبقى بياناتك على جهازك حتى تزيلها بنفسك. يمكنك حذف التسجيلات والأغاني المستوردة من داخل التطبيق، ويؤدي مسح بيانات هذا الموقع في المتصفح إلى إزالة كل ما حفظناه.",
+              "items": []
+            },
+            {
+              "title": "خياراتك",
+              "text": "يمكنك عرض ملفك الشخصي وتعديله في أي وقت من صفحة الملف الشخصي. وإذا أردت مساعدة بخصوص بياناتك فتواصل معنا.",
+              "items": []
+            },
+            {
+              "title": "الأطفال",
+              "text": "ويب بيانو غير موجّه إلى الأطفال دون 13 عامًا. وإذا ظننت أن طفلًا قدّم لنا معلومات شخصية فيُرجى التواصل معنا لنساعدك.",
+              "items": []
+            },
+            {
+              "title": "تغييرات هذه الصفحة",
+              "text": "قد نحدّث هذه الصفحة مع نمو المنتج. ويوضح التاريخ أعلى الصفحة وقت آخر تعديل.",
+              "items": []
+            }
+          ]
+        },
+        "tr": {
+          "title": "Gizlilik ve güvenlik",
+          "intro": "Web Piano, sizin hakkınızda mümkün olduğunca az bilgi tutacak şekilde tasarlanmıştır. Bu sayfa nelerin saklandığını, nerede saklandığını ve nasıl korunduğunu açıklar.",
+          "sections": [
+            {
+              "title": "Yaklaşımımız",
+              "text": "Piyanoyu hesap olmadan çalabilirsiniz. Yalnızca kullandığınız özelliklerin çalışması için gerekenleri saklarız ve bunu burada sade bir dille anlatırız.",
+              "items": []
+            },
+            {
+              "title": "Neler saklanır",
+              "text": "Kullandığınız özelliklere bağlı olarak şu bilgiler kaydedilir:",
+              "items": [
+                "Hesap ve profil: cep telefonu numaranız, görünen adınız ve girdiğiniz isteğe bağlı bilgiler; örneğin e-posta, ülke, adres, ulusal kimlik numarası, çalma yılı ve profil fotoğrafı.",
+                "Pratik verileri: seriniz, günlük hedefiniz, XP, rozetler ve en iyi skorlar.",
+                "Oluşturduğunuz veya içe aktardığınız kayıtlar ve şarkılar.",
+                "Tercihler: dil, tema, tuş atamaları, ses ve metronom ayarları ve plan durumunuz.",
+                "Web Piano Kulübü'ne katılırsanız girdiğiniz e-posta adresi."
+              ]
+            },
+            {
+              "title": "Nerede saklanır",
+              "text": "Şu anda bu bilgiler kendi cihazınızda, tarayıcı depolamasında ve çerezlerde saklanır; sunucularımıza gönderilmez. Çevrimiçi hesap, senkronizasyon veya ödeme eklersek, yeni veri toplamadan önce bu sayfayı güncelleyip nelerin değiştiğini açıklarız.",
+              "items": []
+            },
+            {
+              "title": "Çerezler",
+              "text": "Yalnızca seçimlerinizi hatırlamak için az sayıda çerez kullanırız:",
+              "items": [
+                "Oturumunuzu açık tutan bir oturum çerezi.",
+                "Dil ve tema seçiminiz.",
+                "Metronom ayarları ve nota gösterimi gibi küçük tercih çerezleri.",
+                "Çerezleri reklam için ya da sizi diğer sitelerde izlemek için kullanmayız."
+              ]
+            },
+            {
+              "title": "Tarayıcı izinleri",
+              "text": "Bazı özellikler tarayıcınızdan izin ister. Bunların her birini tarayıcı ayarlarından değiştirebilir veya geri alabilirsiniz:",
+              "items": [
+                "Bildirimler, yalnızca pratik hatırlatıcılarını açarsanız.",
+                "MIDI erişimi, yalnızca bir MIDI cihazı bağladığınızda.",
+                "Ekran kaydı, yalnızca ekran kaydını başlattığınızda. Video cihazınızda kalır."
+              ]
+            },
+            {
+              "title": "Paylaşım",
+              "text": "Kişisel bilgilerinizi satmayız ve şu anda üçüncü taraf reklam ya da analiz izleyicileri kullanmıyoruz. Ödeme sağlayıcısı gibi bir hizmet eklersek, yalnızca çalışması için gerekeni paylaşır ve burada açıklarız.",
+              "items": []
+            },
+            {
+              "title": "Güvenlik",
+              "text": "Bilgilerinizi korumak için makul adımlar atarız:",
+              "items": [
+                "Şifreler asla düz metin olarak saklanmaz; salt ile birlikte karma (hash) olarak saklanır.",
+                "Verileriniz cihazınızda kalır ve sunucularımıza iletilmez.",
+                "Siteyi güvenli bir HTTPS bağlantısıyla kullanmanızı ve tarayıcınızı güncel tutmanızı öneririz.",
+                "Ortak bilgisayarlarda oturumu kapatın. Açık tarayıcı profilinize erişen biri yerel olarak saklanan verileri görebilir."
+              ]
+            },
+            {
+              "title": "Verilerin saklanması ve silinmesi",
+              "text": "Verileriniz siz kaldırana kadar cihazınızda kalır. Kayıtları ve içe aktarılan şarkıları uygulama içinden silebilirsiniz; tarayıcıda bu sitenin verilerini temizlemek sakladığımız her şeyi kaldırır.",
+              "items": []
+            },
+            {
+              "title": "Seçimleriniz",
+              "text": "Profilinizi istediğiniz zaman profil sayfasından görüntüleyip düzenleyebilirsiniz. Verilerinizle ilgili yardım isterseniz bize ulaşın.",
+              "items": []
+            },
+            {
+              "title": "Çocuklar",
+              "text": "Web Piano 13 yaşın altındaki çocuklara yönelik değildir. Bir çocuğun bize kişisel bilgi verdiğini düşünüyorsanız yardımcı olabilmemiz için lütfen bize ulaşın.",
+              "items": []
+            },
+            {
+              "title": "Bu sayfadaki değişiklikler",
+              "text": "Ürün büyüdükçe bu sayfayı güncelleyebiliriz. Sayfanın üstündeki tarih son değişikliğin zamanını gösterir.",
+              "items": []
+            }
+          ]
+        }
+      }
+    },
+    "about": {
+      "updatedAt": null,
+      "locales": {
+        "fa": {
+          "title": "درباره‌ی وب پیانو",
+          "subtitle": "پیانویی که در مرورگر شما زندگی می‌کند؛ رایگان برای شروع، سریع برای نواختن و ساخته‌شده برای یادگیری.",
+          "story": {
+            "title": "داستان ما",
+            "p1": "وب پیانو با یک ایده‌ی ساده شروع شد: هر کسی که مرورگر دارد باید بتواند در چند ثانیه پشت پیانو بنشیند، بدون نصب، بدون ثبت‌نام و بدون معطلی.",
+            "p2": "کم‌کم از یک کیبورد مجازی به یک استودیوی کوچک تمرین تبدیل شد، با درس، تمرین گوش، مترونوم، ضبط صدا و کتابخانه‌ی آهنگ؛ همه‌چیز مستقیم داخل مرورگر شما."
+          },
+          "features": {
+            "title": "اینجا چه کارهایی می‌توانید بکنید",
+            "items": {
+              "piano": {
+                "title": "هر طور دوست دارید بنوازید",
+                "text": "با کیبورد کامپیوتر، ماوس، صفحه‌ی لمسی یا کیبورد MIDI، با اندازه‌هایی از ۲۵ تا ۸۸ کلید."
+              },
+              "learn": {
+                "title": "قدم‌به‌قدم یاد بگیرید",
+                "text": "درس‌های گام‌به‌گام را دنبال کنید، گوشتان را با تمرین‌های شنیداری تقویت کنید و همراه با نت بنوازید."
+              },
+              "practice": {
+                "title": "تمرین را به عادت تبدیل کنید",
+                "text": "هدف روزانه بگذارید، زنجیره‌ی تمرینتان را حفظ کنید، امتیاز و نشان بگیرید و نواخته‌هایتان را ضبط کنید تا پیشرفتتان را بشنوید."
+              },
+              "yours": {
+                "title": "آن را مال خودتان کنید",
+                "text": "چهار زبان، چهار تم رنگی، کلیدهای دلخواه و یک اپ قابل نصب که روی گوشی هم راحت کار می‌کند."
+              }
+            }
+          },
+          "values": {
+            "title": "به چه چیزهایی اهمیت می‌دهیم",
+            "items": {
+              "simple": {
+                "title": "سادگی",
+                "text": "صفحه را باز کنید و بنوازید. بقیه‌ی چیزها اختیاری است."
+              },
+              "privacy": {
+                "title": "داده‌هایتان مال خودتان است",
+                "text": "داده‌های تمرین، ضبط‌ها و تنظیمات شما روی دستگاه خودتان ذخیره می‌شود."
+              },
+              "better": {
+                "title": "همیشه در حال بهتر شدن",
+                "text": "به بازخوردها گوش می‌دهیم و مدام صدا، درس و قابلیت جدید اضافه می‌کنیم."
+              }
+            }
+          },
+          "creator": {
+            "title": "ساخته‌ی صالح رضایی",
+            "text": "وب پیانو را صالح رضایی طراحی و توسعه داده است؛ برنامه‌نویسی که موسیقی و وب را دوست دارد. ایده، گزارش اشکال و حرف خوب شما همیشه خوش‌آمد است."
+          },
+          "cta": {
+            "title": "آماده‌ی نواختن هستید؟",
+            "text": "کلیدها منتظر شما هستند."
+          }
+        },
+        "en": {
+          "title": "About Web Piano",
+          "subtitle": "A piano that lives in your browser: free to open, quick to play and built for learning.",
+          "story": {
+            "title": "Our story",
+            "p1": "Web Piano started with a simple idea: anyone with a browser should be able to sit down at a piano in seconds, with no installs, no sign-ups and no waiting.",
+            "p2": "Over time it grew from a virtual keyboard into a small practice studio, with lessons, ear training, a metronome, recordings and a song library, all running right in your browser."
+          },
+          "features": {
+            "title": "What you can do here",
+            "items": {
+              "piano": {
+                "title": "Play any way you like",
+                "text": "Use your computer keyboard, mouse, a touch screen or a MIDI keyboard, with layouts from 25 to 88 keys."
+              },
+              "learn": {
+                "title": "Learn step by step",
+                "text": "Follow guided lessons, train your ear with listening exercises and play along with sheet music."
+              },
+              "practice": {
+                "title": "Build a habit",
+                "text": "Set a daily goal, keep your streak, earn XP and badges, and record yourself to hear how you improve."
+              },
+              "yours": {
+                "title": "Make it yours",
+                "text": "Four languages, four color themes, custom key bindings and an installable app that works well on your phone."
+              }
+            }
+          },
+          "values": {
+            "title": "What we care about",
+            "items": {
+              "simple": {
+                "title": "Simplicity",
+                "text": "Open the page and play. Everything else is optional."
+              },
+              "privacy": {
+                "title": "Your data stays yours",
+                "text": "Your practice data, recordings and settings are stored on your own device."
+              },
+              "better": {
+                "title": "Always improving",
+                "text": "We listen to feedback and keep adding sounds, lessons and features."
+              }
+            }
+          },
+          "creator": {
+            "title": "Made by Saleh Rezaei",
+            "text": "Web Piano is designed and developed by Saleh Rezaei, a developer who loves music and the web. Ideas, bug reports and kind words are always welcome."
+          },
+          "cta": {
+            "title": "Ready to play?",
+            "text": "The keys are waiting for you."
+          }
+        },
+        "ar": {
+          "title": "عن ويب بيانو",
+          "subtitle": "بيانو يعيش في متصفحك: مجاني للبدء، سريع في العزف، ومصمَّم للتعلّم.",
+          "story": {
+            "title": "قصتنا",
+            "p1": "بدأ ويب بيانو بفكرة بسيطة: يجب أن يتمكن أي شخص لديه متصفح من الجلوس أمام بيانو خلال ثوانٍ، دون تثبيت أو تسجيل أو انتظار.",
+            "p2": "ومع الوقت تحوّل من لوحة مفاتيح افتراضية إلى استوديو تدريب صغير فيه دروس وتدريب للأذن ومترونوم وتسجيلات ومكتبة أغانٍ، وكل ذلك يعمل مباشرة في متصفحك."
+          },
+          "features": {
+            "title": "ماذا يمكنك أن تفعل هنا",
+            "items": {
+              "piano": {
+                "title": "اعزف كما تحب",
+                "text": "استخدم لوحة مفاتيح الحاسوب أو الفأرة أو شاشة اللمس أو لوحة مفاتيح MIDI، بأحجام من 25 إلى 88 مفتاحًا."
+              },
+              "learn": {
+                "title": "تعلّم خطوة بخطوة",
+                "text": "تابع دروسًا موجَّهة، ودرّب أذنك بتمارين الاستماع، واعزف مع النوتة الموسيقية."
+              },
+              "practice": {
+                "title": "كوّن عادة",
+                "text": "حدّد هدفًا يوميًا، واحفظ سلسلة تدريبك، واكسب نقاط الخبرة والشارات، وسجّل عزفك لتسمع تقدّمك."
+              },
+              "yours": {
+                "title": "اجعله لك",
+                "text": "أربع لغات وأربعة سمات لونية ومفاتيح مخصصة وتطبيق قابل للتثبيت يعمل بسلاسة على هاتفك."
+              }
+            }
+          },
+          "values": {
+            "title": "ما نهتم به",
+            "items": {
+              "simple": {
+                "title": "البساطة",
+                "text": "افتح الصفحة واعزف. كل ما عدا ذلك اختياري."
+              },
+              "privacy": {
+                "title": "بياناتك ملك لك",
+                "text": "تُحفظ بيانات تدريبك وتسجيلاتك وإعداداتك على جهازك أنت."
+              },
+              "better": {
+                "title": "نتحسّن دائمًا",
+                "text": "نصغي إلى الملاحظات ونواصل إضافة أصوات ودروس وميزات جديدة."
+              }
+            }
+          },
+          "creator": {
+            "title": "من تطوير صالح رضائي",
+            "text": "صمّم ويب بيانو وطوّره صالح رضائي، مطوّر يحب الموسيقى والويب. نرحّب دائمًا بأفكارك وبلاغاتك عن الأخطاء وكلماتك الطيبة."
+          },
+          "cta": {
+            "title": "هل أنت مستعد للعزف؟",
+            "text": "المفاتيح في انتظارك."
+          }
+        },
+        "tr": {
+          "title": "Web Piano hakkında",
+          "subtitle": "Tarayıcınızda yaşayan bir piyano: açması ücretsiz, çalması hızlı ve öğrenmek için tasarlanmış.",
+          "story": {
+            "title": "Hikâyemiz",
+            "p1": "Web Piano basit bir fikirle başladı: tarayıcısı olan herkes saniyeler içinde piyanonun başına geçebilmeli; kurulum, üyelik ya da bekleme olmadan.",
+            "p2": "Zamanla sanal bir klavyeden küçük bir pratik stüdyosuna dönüştü: dersler, kulak eğitimi, metronom, kayıtlar ve bir şarkı kitaplığı; hepsi doğrudan tarayıcınızda çalışıyor."
+          },
+          "features": {
+            "title": "Burada neler yapabilirsiniz",
+            "items": {
+              "piano": {
+                "title": "İstediğiniz gibi çalın",
+                "text": "Bilgisayar klavyesi, fare, dokunmatik ekran ya da MIDI klavye kullanın; 25 ile 88 tuş arasında seçenekler var."
+              },
+              "learn": {
+                "title": "Adım adım öğrenin",
+                "text": "Rehberli derslerle ilerleyin, dinleme egzersizleriyle kulağınızı geliştirin ve nota eşliğinde çalın."
+              },
+              "practice": {
+                "title": "Alışkanlık edinin",
+                "text": "Günlük hedef belirleyin, serinizi koruyun, XP ve rozet kazanın; gelişiminizi duymak için çalışınızı kaydedin."
+              },
+              "yours": {
+                "title": "Kendinize göre ayarlayın",
+                "text": "Dört dil, dört renk teması, özel tuş atamaları ve telefonunuzda rahatça çalışan, kurulabilir bir uygulama."
+              }
+            }
+          },
+          "values": {
+            "title": "Neye önem veriyoruz",
+            "items": {
+              "simple": {
+                "title": "Sadelik",
+                "text": "Sayfayı açın ve çalın. Gerisi isteğe bağlı."
+              },
+              "privacy": {
+                "title": "Verileriniz size ait",
+                "text": "Pratik verileriniz, kayıtlarınız ve ayarlarınız kendi cihazınızda saklanır."
+              },
+              "better": {
+                "title": "Sürekli gelişiyor",
+                "text": "Geri bildirimleri dinliyor, yeni sesler, dersler ve özellikler eklemeye devam ediyoruz."
+              }
+            }
+          },
+          "creator": {
+            "title": "Saleh Rezaei tarafından yapıldı",
+            "text": "Web Piano, müziği ve web'i seven bir geliştirici olan Saleh Rezaei tarafından tasarlandı ve geliştirildi. Fikirlerinizi, hata bildirimlerinizi ve güzel sözlerinizi bekleriz."
+          },
+          "cta": {
+            "title": "Çalmaya hazır mısınız?",
+            "text": "Tuşlar sizi bekliyor."
+          }
+        }
+      }
+    }
+  }
+}

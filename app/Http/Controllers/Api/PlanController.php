@@ -27,7 +27,7 @@ class PlanController extends Controller
     }
 
     /**
-     * تنظیمات عمومی پلن (بدون ورود): روزهای دوره‌ی آزمایشی و سقف ضبط‌ها؛ ادمین از پنل عوضشون می‌کنه.
+     * تنظیمات عمومی پلن (بدون ورود): روزهای دوره‌ی آزمایشی، سقف ضبط‌ها و ویژگی‌های پلن رایگان؛ ادمین از پنل عوضشون می‌کنه.
      * فرانت برای نمایش (صفحه‌ی قیمت‌ها) و قفل ظاهری ضبط‌ها ازش استفاده می‌کنه؛ مرجع واقعی همیشه سروره.
      */
     public function config(): JsonResponse
@@ -38,6 +38,8 @@ class PlanController extends Controller
         return response()->json([
             'trialDays' => $settings['trialDays'],
             'recordings' => ['free' => $settings['recordingsFree'], 'premium' => $settings['recordingsPremium']],
+            // ویژگی‌های بازِ پلن رایگان (تعداد درس، حالت‌های گوش، سازها، ریورب، ترنسپوز)؛ پریمیوم همه‌چیز رو باز داره
+            'free' => $settings['free'],
             // قیمت‌ها (تومان) و اینکه خرید آنلاین فعاله یا نه؛ از «درگاه‌ها ← درگاه بانکی» پنل میاد
             'prices' => ['monthly' => $payment['priceMonthly'], 'yearly' => $payment['priceYearly']],
             'paymentEnabled' => GatewayRules::paymentUsable($payment),

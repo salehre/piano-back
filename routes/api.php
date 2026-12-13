@@ -11,6 +11,8 @@ use App\Http\Controllers\Admin\FaqItemController;
 use App\Http\Controllers\Admin\PaymentController as AdminPaymentController;
 use App\Http\Controllers\Admin\PaymentGatewayController;
 use App\Http\Controllers\Admin\PlanSettingsController;
+use App\Http\Controllers\Admin\SitePageController;
+use App\Http\Controllers\Admin\SiteSettingsController;
 use App\Http\Controllers\Admin\SmsGatewayController;
 use App\Http\Controllers\Admin\SubscriptionController;
 use App\Http\Controllers\Admin\UserController;
@@ -27,6 +29,7 @@ use App\Http\Controllers\Api\PlanController;
 use App\Http\Controllers\Api\PracticeController;
 use App\Http\Controllers\Api\ProgressController;
 use App\Http\Controllers\Api\RecordingController;
+use App\Http\Controllers\Api\SiteController;
 use App\Http\Controllers\Auth\AuthController;
 use App\Http\Controllers\Auth\AvatarController;
 use App\Http\Controllers\Auth\PasswordResetController;
@@ -65,6 +68,10 @@ Route::get('catalog/lessons', [\App\Http\Controllers\Api\CatalogController::clas
 
 // تنظیمات عمومی پلن (روزهای دوره‌ی آزمایشی و سقف ضبط‌ها)؛ ادمین از پنل عوضشون می‌کنه
 Route::get('plan/config', [PlanController::class, 'config'])->middleware('throttle:600,1');
+
+// اطلاعات تماس سایت و متن صفحه‌های قوانین، حریم خصوصی و درباره‌ی ما؛ ادمین از پنل عوضشون می‌کنه
+Route::get('site/config', [SiteController::class, 'config'])->middleware('throttle:600,1');
+Route::get('pages/{page}', [SiteController::class, 'page'])->where('page', 'terms|privacy|about')->middleware('throttle:600,1');
 
 // برگشت کاربر از درگاه بانک (زرین‌پال با GET، آی‌دی‌پی با POST)؛ بدون ورود، اعتبار با تأیید نهایی بانک
 Route::match(['get', 'post'], 'payments/callback/{provider}', [PaymentController::class, 'callback'])->middleware('throttle:60,1');
@@ -151,6 +158,12 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
 
         Route::get('settings/plan', [PlanSettingsController::class, 'show']);
         Route::put('settings/plan', [PlanSettingsController::class, 'update']);
+
+        // اطلاعات تماس و شبکه‌های اجتماعی سایت، و متن صفحه‌های قوانین / حریم خصوصی / درباره‌ی ما
+        Route::get('settings/site', [SiteSettingsController::class, 'show']);
+        Route::put('settings/site', [SiteSettingsController::class, 'update']);
+        Route::get('site-pages/{page}', [SitePageController::class, 'show']);
+        Route::put('site-pages/{page}', [SitePageController::class, 'update']);
 
         // درگاه‌ها: بانکی (زرین‌پال/آی‌دی‌پی) و پیامکی (sms.ir)
         Route::get('gateways/payment', [PaymentGatewayController::class, 'show']);

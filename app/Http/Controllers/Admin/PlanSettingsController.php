@@ -9,7 +9,7 @@ use App\Support\PlanSettings;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
-/** تنظیمات پلن (فقط ادمین): روزهای دوره‌ی آزمایشی و سقف ضبط‌ها */
+/** تنظیمات پلن (فقط ادمین): روزهای دوره‌ی آزمایشی، سقف ضبط‌ها و ویژگی‌های بازِ پلن رایگان */
 class PlanSettingsController extends Controller
 {
     public function show(): JsonResponse
@@ -18,12 +18,14 @@ class PlanSettingsController extends Controller
     }
 
     /**
-     * body: {"trialDays": 7, "recordingsFree": 7, "recordingsPremium": 30}
-     * فقط روی دوره‌های آزمایشی جدید و ذخیره‌های بعدی اثر داره؛ اشتراک‌های فعلی و ضبط‌های قبلی دست نمی‌خورن.
+     * body: {"trialDays": 7, "recordingsFree": 7, "recordingsPremium": 30,
+     *         "free": {"lessons": 3, "earModes": ["interval"], "instruments": ["grand"], "reverb": false, "transpose": false}}
+     * سقف ضبط‌ها فقط روی دوره‌های آزمایشی جدید و ذخیره‌های بعدی اثر داره؛ اشتراک‌های فعلی و ضبط‌های قبلی دست نمی‌خورن.
+     * ویژگی‌های پلن رایگان (free) با اولین بارگذاری بعدی سایت اعمال می‌شه. اگه free نیاد همون مقدار فعلی می‌مونه.
      */
     public function update(Request $request): JsonResponse
     {
-        [$settings, $error] = PlanRules::validateSettings($request->json()->all());
+        [$settings, $error] = PlanRules::validateSettings($request->json()->all(), PlanSettings::get());
         if ($error !== null) {
             return ApiError::response($error, 422);
         }
@@ -33,7 +35,7 @@ class PlanSettingsController extends Controller
         return response()->json($this->payload($settings));
     }
 
-    /** @param  array{trialDays: int, recordingsFree: int, recordingsPremium: int}  $settings */
+    /** @param  array{trialDays: int, recordingsFree: int, recordingsPremium: int, free: array}  $settings */
     private function payload(array $settings): array
     {
         return [
@@ -43,6 +45,9 @@ class PlanSettingsController extends Controller
             'limits' => [
                 'trialDays' => ['min' => PlanRules::TRIAL_DAYS_MIN, 'max' => PlanRules::TRIAL_DAYS_MAX],
                 'recordings' => ['min' => PlanRules::RECORDINGS_MIN, 'max' => PlanRules::RECORDINGS_MAX],
+                'freeLessons' => ['min' => PlanRules::FREE_LESSONS_MIN, 'max' => PlanRules::FREE_LESSONS_MAX],
+                'earModes' => PlanRules::EAR_MODES,
+                'instruments' => PlanRules::INSTRUMENTS,
             ],
         ];
     }

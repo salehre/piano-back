@@ -85,7 +85,7 @@ class PlanRulesTest extends TestCase
         $this->assertSame(PlanRules::defaultSettings(), PlanRules::normalizeSettings(null));
         $this->assertSame(PlanRules::defaultSettings(), PlanRules::normalizeSettings('junk'));
         $this->assertSame(
-            ['trialDays' => 14, 'recordingsFree' => PlanRules::RECORDINGS_FREE, 'recordingsPremium' => 20],
+            ['trialDays' => 14, 'recordingsFree' => PlanRules::RECORDINGS_FREE, 'recordingsPremium' => 20, 'free' => PlanRules::defaultFree()],
             PlanRules::normalizeSettings(['trialDays' => 14, 'recordingsFree' => 999, 'recordingsPremium' => 20]),
         );
         $this->assertSame(PlanRules::TRIAL_DAYS, PlanRules::normalizeSettings(['trialDays' => '14'])['trialDays']);
@@ -94,8 +94,10 @@ class PlanRulesTest extends TestCase
     public function test_validate_settings(): void
     {
         $ok = ['trialDays' => 14, 'recordingsFree' => 5, 'recordingsPremium' => 30];
-        $this->assertSame([$ok, null], PlanRules::validateSettings($ok));
-        $this->assertSame([$ok, null], PlanRules::validateSettings($ok + ['extra' => 1]));
+        // free نیاد = ویژگی‌های پلن رایگان همون پیش‌فرض (یا مقدار فعلی) می‌مونه
+        $expected = $ok + ['free' => PlanRules::defaultFree()];
+        $this->assertSame([$expected, null], PlanRules::validateSettings($ok));
+        $this->assertSame([$expected, null], PlanRules::validateSettings($ok + ['extra' => 1]));
 
         $this->assertSame('admin.errors.settings.trialDays', PlanRules::validateSettings(['trialDays' => 0] + $ok)[1]['key']);
         $this->assertSame('admin.errors.settings.trialDays', PlanRules::validateSettings(['trialDays' => 91] + $ok)[1]['key']);
@@ -104,5 +106,86 @@ class PlanRulesTest extends TestCase
         $this->assertSame('admin.errors.settings.recordings', PlanRules::validateSettings(['recordingsPremium' => 31] + $ok)[1]['key']);
         $this->assertSame('admin.errors.settings.recordings', PlanRules::validateSettings(['trialDays' => 7])[1]['key']);
         $this->assertSame('admin.errors.settings.recordingsOrder', PlanRules::validateSettings(['recordingsFree' => 10, 'recordingsPremium' => 9] + $ok)[1]['key']);
+    }
+
+    private function free(array $over = []): array
+    {
+        return $over + ['lessons' => 5, 'earModes' => ['note', 'interval'], 'instruments' => ['organ', 'grand'], 'reverb' => true, 'transpose' => false];
+    }
+
+    public function test_default_free_features_match_the_old_hardcoded_limits(): void
+    {
+        $this->assertSame(
+            ['lessons' => 3, 'earModes' => ['interval'], 'instruments' => ['grand'], 'reverb' => false, 'transpose' => false],
+            PlanRules::defaultFree(),
+        );
+    }
+
+    public function test_validate_free_features_are_cleaned_and_ordered(): void
+    {
+        [$free, $e] = PlanRules::validateFree($this->free());
+        $this->assertNull($e);
+        // به ترتیب فهرست رسمی (نه ترتیب ورودی)
+        $this->assertSame(['interval', 'note'], $free['earModes']);
+        $this->assertSame(['grand', 'organ'], $free['instruments']);
+        $this->assertSame(5, $free['lessons']);
+        $this->assertTrue($free['reverb']);
+        $this->assertFalse($free['transpose']);
+
+        // هیچ حالت گوشی هم مجازه (تمرین گوش فقط پریمیوم)
+        $this->assertSame([], PlanRules::validateFree($this->free(['earModes' => [], 'lessons' => 0]))[0]['earModes']);
+    }
+
+    public function test_validate_free_features_rejects_bad_input(): void
+    {
+        $cases = [
+            'lessons low' => [['lessons' => -1], 'admin.errors.settings.freeLessons'],
+            'lessons high' => [['lessons' => PlanRules::FREE_LESSONS_MAX + 1], 'admin.errors.settings.freeLessons'],
+            'lessons string' => [['lessons' => '3'], 'admin.errors.settings.freeLessons'],
+            'unknown mode' => [['earModes' => ['interval', 'rhythm']], 'admin.errors.settings.freeEarModes'],
+            'duplicate mode' => [['earModes' => ['interval', 'interval']], 'admin.errors.settings.freeEarModes'],
+            'modes not a list' => [['earModes' => ['a' => 'interval']], 'admin.errors.settings.freeEarModes'],
+            'unknown instrument' => [['instruments' => ['grand', 'banjo']], 'admin.errors.settings.freeInstruments'],
+            'no default instrument' => [['instruments' => ['organ']], 'admin.errors.settings.freeInstruments'],
+            'empty instruments' => [['instruments' => []], 'admin.errors.settings.freeInstruments'],
+            'reverb not bool' => [['reverb' => 1], 'admin.errors.settings.freeInvalid'],
+            'transpose missing' => [['transpose' => null], 'admin.errors.settings.freeInvalid'],
+        ];
+        foreach ($cases as $name => [$over, $key]) {
+            [$free, $e] = PlanRules::validateFree($this->free($over));
+            $this->assertNull($free, $name);
+            $this->assertSame($key, $e['key'], $name);
+        }
+        $this->assertSame('admin.errors.settings.freeInvalid', PlanRules::validateFree('x')[1]['key']);
+    }
+
+    public function test_validate_settings_includes_free_and_keeps_current_when_absent(): void
+    {
+        $base = ['trialDays' => 7, 'recordingsFree' => 7, 'recordingsPremium' => 30];
+
+        [$out, $e] = PlanRules::validateSettings($base + ['free' => $this->free()]);
+        $this->assertNull($e);
+        $this->assertSame(5, $out['free']['lessons']);
+
+        $current = PlanRules::normalizeSettings(['free' => $this->free(['lessons' => 9])]);
+        [$kept] = PlanRules::validateSettings($base, $current);
+        $this->assertSame(9, $kept['free']['lessons']);
+
+        $this->assertSame('admin.errors.settings.freeLessons', PlanRules::validateSettings($base + ['free' => $this->free(['lessons' => 999])])[1]['key']);
+        // خطای بخش‌های قدیمی همچنان اول چک می‌شه
+        $this->assertSame('admin.errors.settings.trialDays', PlanRules::validateSettings(['trialDays' => 0] + $base + ['free' => $this->free()])[1]['key']);
+    }
+
+    public function test_normalize_free_falls_back_per_field(): void
+    {
+        $n = PlanRules::normalizeFree(['lessons' => 12, 'earModes' => ['chord', 'nope'], 'instruments' => ['organ'], 'reverb' => 'yes', 'transpose' => true]);
+        $this->assertSame(12, $n['lessons']);
+        $this->assertSame(['interval'], $n['earModes']); // مقدار خراب: پیش‌فرض
+        $this->assertSame(['grand'], $n['instruments']); // grand نداره: پیش‌فرض
+        $this->assertFalse($n['reverb']);
+        $this->assertTrue($n['transpose']);
+        $this->assertSame(PlanRules::defaultFree(), PlanRules::normalizeFree('junk'));
+        // کشِ قدیمی بدون free
+        $this->assertSame(PlanRules::defaultFree(), PlanRules::normalizeSettings(['trialDays' => 7, 'recordingsFree' => 7, 'recordingsPremium' => 30])['free']);
     }
 }
