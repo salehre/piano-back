@@ -39,6 +39,16 @@ class SiteRulesTest extends TestCase
         $this->assertSame([], SiteRules::present($s)['socials']);
     }
 
+    public function test_null_email_and_phone_count_as_empty(): void
+    {
+        // لاراول '' رو توی بدنه‌ی JSON به null تبدیل می‌کنه؛ پنل با فیلد خالی باید ذخیره بشه
+        [$s, $e] = SiteRules::validate($this->input(['email' => null, 'phone' => null, 'socials' => ['github' => null]]));
+        $this->assertNull($e);
+        $this->assertSame('', $s['email']);
+        $this->assertSame('', $s['phone']);
+        $this->assertSame('', $s['socials']['github']);
+    }
+
     public function test_persian_digits_in_phone_are_converted(): void
     {
         [$s] = SiteRules::validate($this->input(['phone' => '۰۹۱۲ ۳۴۵ ۶۷۸۹']));

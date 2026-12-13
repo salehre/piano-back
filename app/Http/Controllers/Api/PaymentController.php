@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Payment;
 use App\Support\ApiError;
 use App\Support\AuthRules;
+use App\Support\CouponService;
 use App\Support\GatewayRules;
 use App\Support\GatewaySettings;
 use App\Support\Payment\PaymentGateways;
@@ -21,9 +22,10 @@ use Throwable;
 class PaymentController extends Controller
 {
     /**
-     * body: {"period": "monthly" | "yearly", "returnPath": "/pricing"}
+     * body: {"period": "monthly" | "yearly", "returnPath": "/pricing", "coupon": "SPRING" (اختیاری)}
      * پاسخ: {"redirectUrl": "..."}؛ کاربر باید به این آدرس (درگاه بانک) هدایت بشه.
-     * خطاها: 422 (دوره نامعتبر)، 503 plan.paymentUnavailable (درگاه خاموشه)، 502 plan.paymentFailed (بانک نپذیرفت).
+     * اگه کد تخفیف بیاد، همین‌جا دوباره بررسی می‌شه و مبلغ تخفیف‌خورده از بانک خواسته می‌شه؛ مبلغ همیشه سمت سرور حساب می‌شه.
+     * خطاها: 422 (دوره نامعتبر یا plan.coupon.*)، 503 plan.paymentUnavailable (درگاه خاموشه)، 502 plan.paymentFailed (بانک نپذیرفت).
      */
     public function checkout(Request $request): JsonResponse
     {
@@ -44,15 +46,37 @@ class PaymentController extends Controller
         }
 
         $user = $request->user();
-        $payment = new Payment([
-            'user_id' => $user->id,
-            'provider' => $settings['provider'],
-            'period' => $period,
-            'amount' => $period === 'yearly' ? $settings['priceYearly'] : $settings['priceMonthly'],
-            'return_path' => $returnPath,
-        ]);
-        $payment->status = Payment::PENDING;
-        $payment->save();
+        $price = $period === 'yearly' ? $settings['priceYearly'] : $settings['priceMonthly'];
+        $couponCode = AuthRules::asString($request->json('coupon'));
+
+        // بررسی کد و ساخت پرداخت توی یک تراکنش با قفل روی ردیف کد، تا دو خرید همزمان از سقف استفاده رد نشن
+        [$payment, $couponError] = DB::transaction(function () use ($user, $settings, $period, $price, $couponCode, $returnPath) {
+            $applied = null;
+            if ($couponCode !== '') {
+                [$applied, $error] = CouponService::resolve($couponCode, $period, $price, (int) $user->id, true);
+                if ($error !== null) {
+                    return [null, $error];
+                }
+            }
+
+            $payment = new Payment([
+                'user_id' => $user->id,
+                'provider' => $settings['provider'],
+                'period' => $period,
+                'amount' => $applied['final'] ?? $price,
+                'coupon_id' => $applied['coupon']->id ?? null,
+                'coupon_code' => $applied['coupon']->code ?? null,
+                'original_amount' => $applied === null ? null : $price,
+                'return_path' => $returnPath,
+            ]);
+            $payment->status = Payment::PENDING;
+            $payment->save();
+
+            return [$payment, null];
+        });
+        if ($couponError !== null) {
+            return ApiError::response($couponError, 422);
+        }
 
         try {
             $started = $gateway->start($payment, url('/api/payments/callback/'.$settings['provider']), (string) $user->phone);

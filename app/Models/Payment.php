@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 
 // status و فیلدهای نتیجه عمداً توی fillable نیستن؛ فقط جریان پرداخت مقدارشون رو می‌ذاره
-#[Fillable(['user_id', 'provider', 'period', 'amount', 'return_path'])]
+#[Fillable(['user_id', 'provider', 'period', 'amount', 'coupon_id', 'coupon_code', 'original_amount', 'return_path'])]
 class Payment extends Model
 {
     public const PENDING = 'pending';
@@ -18,6 +18,6 @@ class Payment extends Model
     /** @return array<string, string> */
     protected function casts(): array
     {
-        return ['amount' => 'integer', 'paid_at' => 'datetime'];
+        return ['amount' => 'integer', 'original_amount' => 'integer', 'paid_at' => 'datetime'];
     }
 }

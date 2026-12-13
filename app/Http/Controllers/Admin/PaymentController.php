@@ -159,6 +159,8 @@ class PaymentController extends Controller
             'provider' => (string) $p->provider,
             'period' => (string) $p->period,
             'amount' => (int) $p->amount,
+            'originalAmount' => $p->original_amount === null ? null : (int) $p->original_amount,
+            'couponCode' => $p->coupon_code,
             'status' => (string) $p->status,
             'refId' => $p->ref_id,
             'error' => $p->error,

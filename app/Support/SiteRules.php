@@ -62,12 +62,15 @@ final class SiteRules
      */
     public static function validate(array $input): array
     {
-        $email = is_string($input['email'] ?? null) ? AuthRules::jsTrim($input['email']) : null;
+        // لاراول رشته‌ی خالی توی بدنه‌ی JSON رو null می‌کنه (ConvertEmptyStringsToNull)؛ null یعنی همون «خالی»
+        $rawEmail = $input['email'] ?? '';
+        $email = is_string($rawEmail) ? AuthRules::jsTrim($rawEmail) : null;
         if ($email === null || ! self::validEmail($email)) {
             return [null, AuthRules::ref('admin.errors.site.email', ['max' => self::EMAIL_MAX])];
         }
 
-        $phone = is_string($input['phone'] ?? null) ? AuthRules::jsTrim(AuthRules::normalizeDigits($input['phone'])) : null;
+        $rawPhone = $input['phone'] ?? '';
+        $phone = is_string($rawPhone) ? AuthRules::jsTrim(AuthRules::normalizeDigits($rawPhone)) : null;
         if ($phone === null || ! self::validPhone($phone)) {
             return [null, AuthRules::ref('admin.errors.site.phone')];
         }

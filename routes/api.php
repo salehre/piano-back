@@ -6,6 +6,7 @@ use App\Http\Controllers\Admin\CatalogSongController;
 use App\Http\Controllers\Admin\ClubCampaignController;
 use App\Http\Controllers\Admin\ClubMemberController;
 use App\Http\Controllers\Admin\ContactMessageController;
+use App\Http\Controllers\Admin\CouponController as AdminCouponController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FaqItemController;
 use App\Http\Controllers\Admin\PaymentController as AdminPaymentController;
@@ -20,6 +21,7 @@ use App\Http\Controllers\Admin\UserSubscriptionController;
 use App\Http\Controllers\Api\BlogController;
 use App\Http\Controllers\Api\ClubController;
 use App\Http\Controllers\Api\ContactController;
+use App\Http\Controllers\Api\CouponController;
 use App\Http\Controllers\Api\FaqController;
 use App\Http\Controllers\Api\FavoriteController;
 use App\Http\Controllers\Api\LearningController;
@@ -99,6 +101,7 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
     // پلن (رایگان / پریمیوم) و دوره‌ی آزمایشی
     Route::get('plan', [PlanController::class, 'show']);
     Route::post('plan/trial', [PlanController::class, 'startTrial']);
+    Route::post('plan/coupon', [CouponController::class, 'check'])->middleware('throttle:20,1');
     Route::post('plan/checkout', [PaymentController::class, 'checkout'])->middleware('throttle:10,1');
 
     // مسیر یادگیری و تمرین گوش
@@ -171,6 +174,13 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::get('payments', [AdminPaymentController::class, 'index']);
         Route::post('payments/{id}/confirm', [AdminPaymentController::class, 'confirm'])->whereNumber('id')->middleware('throttle:30,1');
         Route::post('payments/{id}/reject', [AdminPaymentController::class, 'reject'])->whereNumber('id')->middleware('throttle:30,1');
+
+        // کدهای تخفیف خرید اشتراک
+        Route::get('coupons', [AdminCouponController::class, 'index']);
+        Route::post('coupons', [AdminCouponController::class, 'store']);
+        Route::get('coupons/{id}', [AdminCouponController::class, 'show'])->whereNumber('id');
+        Route::put('coupons/{id}', [AdminCouponController::class, 'update'])->whereNumber('id');
+        Route::delete('coupons/{id}', [AdminCouponController::class, 'destroy'])->whereNumber('id');
         Route::get('gateways/sms', [SmsGatewayController::class, 'show']);
         Route::put('gateways/sms', [SmsGatewayController::class, 'update']);
         Route::post('gateways/sms/credit', [SmsGatewayController::class, 'credit'])->middleware('throttle:10,1');
