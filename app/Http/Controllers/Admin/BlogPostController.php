@@ -4,9 +4,11 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\BlogPost;
+use App\Models\BlogTerm;
 use App\Support\ApiError;
 use App\Support\AuthRules;
 use App\Support\BlogRules;
+use App\Support\BlogTermRules;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -29,7 +31,7 @@ class BlogPostController extends Controller
     /** فهرست مقاله‌ها. query: q (عنوان/اسلاگ)، status (draft|scheduled|published)، page، perPage */
     public function index(Request $request): JsonResponse
     {
-        $query = BlogPost::query()->with('translations:id,blog_post_id,locale,title');
+        $query = BlogPost::query()->with(['translations:id,blog_post_id,locale,title', 'tags']);
 
         $q = mb_substr(AuthRules::jsTrim(AuthRules::asString($request->query('q'))), 0, self::SEARCH_MAX);
         if ($q !== '') {
@@ -67,7 +69,7 @@ class BlogPostController extends Controller
 
     public function show(int $id): JsonResponse
     {
-        $post = BlogPost::with('translations')->find($id);
+        $post = BlogPost::with(['translations', 'tags'])->find($id);
         if ($post === null) {
             return ApiError::response(AuthRules::ref('admin.errors.blog.notFound'), 404);
         }
@@ -77,7 +79,8 @@ class BlogPostController extends Controller
 
     /**
      * ساخت مقاله. body:
-     * {slug, tag, readMinutes, status: draft|published, publishedAt: 'YYYY-MM-DD'|null,
+     * {slug, tag (اسلاگ دسته‌بندی)، tags: [اسلاگ برچسب‌ها، حداکثر ۸]، commentsEnabled (پیش‌فرض true)، readMinutes,
+     *  status: draft|published, publishedAt: 'YYYY-MM-DD'|null,
      *  translations: {fa: {title, excerpt, content: [blocks]}, en: {...}, ...}}
      */
     public function store(Request $request): JsonResponse
@@ -93,9 +96,11 @@ class BlogPostController extends Controller
                     'slug' => $data['slug'],
                     'tag' => $data['tag'],
                     'read_minutes' => $data['read_minutes'],
+                    'comments_enabled' => $data['comments_enabled'],
                     'published_at' => $data['published_at'],
                 ]);
                 $this->syncTranslations($post, $data['translations']);
+                $post->tags()->sync($data['tag_ids']);
 
                 return $post;
             });
@@ -103,7 +108,7 @@ class BlogPostController extends Controller
             return ApiError::response(AuthRules::ref('admin.errors.blog.slugTaken'), 422);
         }
 
-        return response()->json(['post' => $this->detail($post->load('translations'))], 201);
+        return response()->json(['post' => $this->detail($post->load(['translations', 'tags']))], 201);
     }
 
     public function update(Request $request, int $id): JsonResponse
@@ -124,15 +129,17 @@ class BlogPostController extends Controller
                     'slug' => $data['slug'],
                     'tag' => $data['tag'],
                     'read_minutes' => $data['read_minutes'],
+                    'comments_enabled' => $data['comments_enabled'],
                     'published_at' => $data['published_at'],
                 ]);
                 $this->syncTranslations($post, $data['translations']);
+                $post->tags()->sync($data['tag_ids']);
             });
         } catch (UniqueConstraintViolationException) {
             return ApiError::response(AuthRules::ref('admin.errors.blog.slugTaken'), 422);
         }
 
-        return response()->json(['post' => $this->detail($post->load('translations'))]);
+        return response()->json(['post' => $this->detail($post->load(['translations', 'tags']))]);
     }
 
     public function destroy(int $id): JsonResponse|Response
@@ -181,7 +188,7 @@ class BlogPostController extends Controller
         $post->save();
         $this->deleteUpload($old);
 
-        return response()->json(['post' => $this->detail($post->load('translations'))]);
+        return response()->json(['post' => $this->detail($post->load(['translations', 'tags']))]);
     }
 
     public function removeImage(int $id): JsonResponse
@@ -196,7 +203,7 @@ class BlogPostController extends Controller
         $post->save();
         $this->deleteUpload($old);
 
-        return response()->json(['post' => $this->detail($post->load('translations'))]);
+        return response()->json(['post' => $this->detail($post->load(['translations', 'tags']))]);
     }
 
     /**
@@ -219,9 +226,24 @@ class BlogPostController extends Controller
             return $fail('admin.errors.blog.slugTaken');
         }
 
+        // tag = اسلاگ یکی از دسته‌بندی‌هایی که ادمین توی پنل ساخته
         $tag = $str($input['tag'] ?? null);
-        if (! in_array($tag, BlogRules::TAGS, true)) {
+        if ($tag === '' || ! BlogTerm::where('kind', BlogTermRules::CATEGORY)->where('slug', $tag)->exists()) {
             return $fail('admin.errors.blog.tagInvalid');
+        }
+
+        // برچسب‌ها: اسلاگ‌های بدون تکرار که همه باید وجود داشته باشن
+        $tagSlugs = BlogTermRules::normalizeSlugs($input['tags'] ?? null);
+        $tagIds = $tagSlugs === null || $tagSlugs === []
+            ? []
+            : BlogTerm::where('kind', BlogTermRules::TAG)->whereIn('slug', $tagSlugs)->pluck('id')->all();
+        if ($tagSlugs === null || count($tagIds) !== count($tagSlugs)) {
+            return $fail('admin.errors.blog.tagsInvalid', ['max' => BlogTermRules::TAGS_PER_POST_MAX]);
+        }
+
+        $commentsEnabled = $input['commentsEnabled'] ?? true;
+        if (! is_bool($commentsEnabled)) {
+            return $fail('admin.errors.invalid');
         }
 
         $minutes = $input['readMinutes'] ?? null;
@@ -273,6 +295,8 @@ class BlogPostController extends Controller
         return [[
             'slug' => $slug,
             'tag' => $tag,
+            'tag_ids' => array_map('intval', $tagIds),
+            'comments_enabled' => $commentsEnabled,
             'read_minutes' => $minutes,
             'published_at' => $publishedAt,
             'translations' => $translations,
@@ -314,6 +338,8 @@ class BlogPostController extends Controller
             'id' => (int) $post->id,
             'slug' => (string) $post->slug,
             'tag' => (string) $post->tag,
+            'tags' => $post->relationLoaded('tags') ? $post->tags->pluck('slug')->values()->all() : [],
+            'commentsEnabled' => (bool) $post->comments_enabled,
             'image' => $post->image,
             'readMinutes' => (int) $post->read_minutes,
             'publishedAt' => $post->published_at?->toDateString(),

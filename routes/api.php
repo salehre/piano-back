@@ -1,6 +1,8 @@
 <?php
 
 use App\Http\Controllers\Admin\BlogPostController;
+use App\Http\Controllers\Admin\BlogTermController;
+use App\Http\Controllers\Admin\BlogCommentController;
 use App\Http\Controllers\Admin\CatalogLessonController;
 use App\Http\Controllers\Admin\CatalogSongController;
 use App\Http\Controllers\Admin\ClubCampaignController;
@@ -9,6 +11,7 @@ use App\Http\Controllers\Admin\ContactMessageController;
 use App\Http\Controllers\Admin\CouponController as AdminCouponController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FaqItemController;
+use App\Http\Controllers\Admin\MessageTemplateController;
 use App\Http\Controllers\Admin\PaymentController as AdminPaymentController;
 use App\Http\Controllers\Admin\PaymentGatewayController;
 use App\Http\Controllers\Admin\PlanSettingsController;
@@ -19,6 +22,7 @@ use App\Http\Controllers\Admin\SubscriptionController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\UserSubscriptionController;
 use App\Http\Controllers\Api\BlogController;
+use App\Http\Controllers\Api\BlogCommentController as PublicBlogCommentController;
 use App\Http\Controllers\Api\ClubController;
 use App\Http\Controllers\Api\ContactController;
 use App\Http\Controllers\Api\CouponController;
@@ -101,6 +105,9 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
     // پلن (رایگان / پریمیوم) و دوره‌ی آزمایشی
     Route::get('plan', [PlanController::class, 'show']);
     Route::post('plan/trial', [PlanController::class, 'startTrial']);
+    // نظر روی مقاله‌ی بلاگ (کاربر واردشده)؛ نظر عادی می‌ره توی صف تأیید ادمین
+    Route::post('blog/{slug}/comments', [PublicBlogCommentController::class, 'store'])->middleware('throttle:5,1');
+
     Route::post('plan/coupon', [CouponController::class, 'check'])->middleware('throttle:20,1');
     Route::post('plan/checkout', [PaymentController::class, 'checkout'])->middleware('throttle:10,1');
 
@@ -125,8 +132,10 @@ Route::middleware(['auth:sanctum', 'throttle:user-data'])->group(function () {
 // بلاگ عمومی (بدون ورود). ترتیب مهمه: مسیرهای ثابت قبل از {slug}
 Route::prefix('blog')->middleware('throttle:600,1')->group(function () {
     Route::get('/', [BlogController::class, 'index']);
+    Route::get('terms', [BlogController::class, 'terms']);
     Route::get('sitemap', [BlogController::class, 'sitemap']);
     Route::get('images/{file}', [BlogController::class, 'image']);
+    Route::get('{slug}/comments', [PublicBlogCommentController::class, 'index']);
     Route::get('{slug}', [BlogController::class, 'show']);
 });
 
@@ -163,6 +172,11 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::put('settings/plan', [PlanSettingsController::class, 'update']);
 
         // اطلاعات تماس و شبکه‌های اجتماعی سایت، و متن صفحه‌های قوانین / حریم خصوصی / درباره‌ی ما
+        // متن ایمیل‌ها و صفحه‌های باشگاه (تأیید عضویت، پایین ایمیل کمپین، پیام‌های لینک تأیید/لغو)
+        Route::get('messages', [MessageTemplateController::class, 'show']);
+        Route::put('messages', [MessageTemplateController::class, 'update']);
+        Route::post('messages/test', [MessageTemplateController::class, 'test'])->middleware('throttle:10,1');
+
         Route::get('settings/site', [SiteSettingsController::class, 'show']);
         Route::put('settings/site', [SiteSettingsController::class, 'update']);
         Route::get('site-pages/{page}', [SitePageController::class, 'show']);
@@ -204,6 +218,15 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::delete('blog-posts/{id}', [BlogPostController::class, 'destroy'])->whereNumber('id');
         Route::post('blog-posts/{id}/image', [BlogPostController::class, 'uploadImage'])->whereNumber('id');
         Route::delete('blog-posts/{id}/image', [BlogPostController::class, 'removeImage'])->whereNumber('id');
+
+        // دسته‌بندی و برچسب بلاگ (kind = category | tag) و صف تأیید نظرها
+        Route::get('blog-terms/{kind}', [BlogTermController::class, 'index'])->whereIn('kind', ['category', 'tag']);
+        Route::post('blog-terms/{kind}', [BlogTermController::class, 'store'])->whereIn('kind', ['category', 'tag']);
+        Route::put('blog-terms/{kind}/{id}', [BlogTermController::class, 'update'])->whereIn('kind', ['category', 'tag'])->whereNumber('id');
+        Route::delete('blog-terms/{kind}/{id}', [BlogTermController::class, 'destroy'])->whereIn('kind', ['category', 'tag'])->whereNumber('id');
+        Route::get('blog-comments', [BlogCommentController::class, 'index']);
+        Route::patch('blog-comments/{id}', [BlogCommentController::class, 'update'])->whereNumber('id');
+        Route::delete('blog-comments/{id}', [BlogCommentController::class, 'destroy'])->whereNumber('id');
 
         // سؤال‌های متداول (تغییر ترتیب: PUT faq-items/order)
         Route::put('faq-items/order', [FaqItemController::class, 'reorder']);
