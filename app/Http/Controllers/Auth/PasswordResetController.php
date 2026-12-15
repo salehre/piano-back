@@ -95,6 +95,9 @@ class PasswordResetController extends Controller
         if ($user === null) {
             return ApiError::response(AuthRules::ref('auth.errors.codeExpired'), 422);
         }
+        if ($user->blocked_at !== null) {
+            return ApiError::response(AuthRules::ref('auth.errors.blocked'), 403);
+        }
 
         DB::transaction(function () use ($user, $password) {
             $user->forceFill(['password' => $password, 'phone_verified_at' => now()])->save();

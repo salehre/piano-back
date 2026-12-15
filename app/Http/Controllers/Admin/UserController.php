@@ -30,13 +30,13 @@ class UserController extends Controller
 
     /**
      * فهرست کاربران با جستجو، فیلتر و صفحه‌بندی سمت سرور.
-     * query: q (نام/شماره/ایمیل)، status، plan (premium|free)، sort (createdAt|name|phone)، dir (asc|desc)، page، perPage
+     * query: q (نام/شماره/ایمیل)، status، blocked (1 = فقط مسدودشده‌ها)، plan (premium|free)، sort (createdAt|name|phone)، dir (asc|desc)، page، perPage
      */
     public function index(Request $request): JsonResponse
     {
         $now = DateTimeImmutable::createFromInterface(now());
 
-        $query = User::query()->select(['id', 'phone', 'phone_verified_at', 'display_name', 'email', 'status', 'avatar_path', 'created_at']);
+        $query = User::query()->select(['id', 'phone', 'phone_verified_at', 'display_name', 'email', 'status', 'avatar_path', 'blocked_at', 'created_at']);
 
         $q = AuthRules::jsTrim(AuthRules::asString($request->query('q')));
         $q = mb_substr($q, 0, self::SEARCH_MAX);
@@ -53,6 +53,11 @@ class UserController extends Controller
         $status = AuthRules::asString($request->query('status'));
         if (UserStatus::isValid($status)) {
             $query->where('status', $status);
+        }
+
+        // فقط حساب‌های مسدودشده: ?blocked=1
+        if (AuthRules::asString($request->query('blocked')) === '1') {
+            $query->whereNotNull('blocked_at');
         }
 
         $plan = AuthRules::asString($request->query('plan'));

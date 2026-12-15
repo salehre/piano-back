@@ -18,6 +18,9 @@ return Application::configure(basePath: dirname(__DIR__))
 
         // دسترسی بر اساس نقش: ->middleware('status:admin,support')
         $middleware->alias(['status' => \App\Http\Middleware\EnsureUserStatus::class]);
+
+        // کاربر مسدودشده (از پنل ادمین) به هیچ مسیر API دسترسی نداره
+        $middleware->api(append: [\App\Http\Middleware\EnsureNotBlocked::class]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

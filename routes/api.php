@@ -20,6 +20,7 @@ use App\Http\Controllers\Admin\SiteSettingsController;
 use App\Http\Controllers\Admin\SmsGatewayController;
 use App\Http\Controllers\Admin\SubscriptionController;
 use App\Http\Controllers\Admin\UserController;
+use App\Http\Controllers\Admin\UserModerationController;
 use App\Http\Controllers\Admin\UserSubscriptionController;
 use App\Http\Controllers\Api\BlogController;
 use App\Http\Controllers\Api\BlogCommentController as PublicBlogCommentController;
@@ -147,6 +148,7 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
     Route::get('users', [UserController::class, 'index']);
     Route::get('users/{id}', [UserController::class, 'show'])->whereNumber('id');
     Route::get('users/{id}/avatar', [UserController::class, 'avatar'])->whereNumber('id');
+    Route::get('users/{id}/activity', [UserModerationController::class, 'activity'])->whereNumber('id');
     Route::get('contact-messages', [ContactMessageController::class, 'index']);
     Route::post('contact-messages/mark-all-read', [ContactMessageController::class, 'markAllRead']);
     Route::get('contact-messages/{id}', [ContactMessageController::class, 'show'])->whereNumber('id');
@@ -159,6 +161,15 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::patch('users/{id}', [UserController::class, 'update'])->whereNumber('id');
         Route::delete('users/{id}', [UserController::class, 'destroy'])->whereNumber('id');
         Route::delete('users/{id}/avatar', [UserController::class, 'removeAvatar'])->whereNumber('id');
+
+        // مدیریت کاربر: مسدود/آزاد کردن، خروج از همه‌ی دستگاه‌ها، پاک کردن پیشرفت، ضبط‌ها
+        Route::post('users/{id}/block', [UserModerationController::class, 'block'])->whereNumber('id');
+        Route::post('users/{id}/unblock', [UserModerationController::class, 'unblock'])->whereNumber('id');
+        Route::post('users/{id}/logout', [UserModerationController::class, 'logoutEverywhere'])->whereNumber('id');
+        Route::post('users/{id}/reset-progress', [UserModerationController::class, 'resetProgress'])->whereNumber('id');
+        Route::get('users/{id}/recordings', [UserModerationController::class, 'recordings'])->whereNumber('id');
+        Route::get('users/{id}/recordings/{recId}/audio', [UserModerationController::class, 'recordingAudio'])->whereNumber('id')->where('recId', '[A-Za-z0-9-]{1,64}');
+        Route::delete('users/{id}/recordings/{recId}', [UserModerationController::class, 'destroyRecording'])->whereNumber('id')->where('recId', '[A-Za-z0-9-]{1,64}');
         Route::put('users/{id}/subscription', [UserSubscriptionController::class, 'grant'])->whereNumber('id');
         Route::delete('users/{id}/subscription', [UserSubscriptionController::class, 'revoke'])->whereNumber('id');
 

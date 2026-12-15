@@ -38,6 +38,7 @@ final class AdminUserView
             'email' => (string) $user->email,
             'status' => (string) $user->status,
             'phoneVerified' => $user->phone_verified_at !== null,
+            'blocked' => $user->blocked_at !== null,
             'createdAt' => $user->created_at?->toIso8601ZuluString(),
             'subscription' => self::subscription($sub, $now),
             // عکس پروفایل (خود فایل از /users/{id}/avatar گرفته می‌شه)؛ نسخه برای کش مرورگر
@@ -53,6 +54,9 @@ final class AdminUserView
             'country' => (string) $user->country,
             'yearsPlaying' => $user->years_playing,
             'recordings' => $recordings,
+            // مسدود بودن حساب؛ دلیل فقط برای ادمین‌ها (به خود کاربر نشون داده نمی‌شه)
+            'blockedAt' => $user->blocked_at?->toIso8601ZuluString(),
+            'blockedReason' => $sensitive ? $user->blocked_reason : null,
             // همه‌ی چیزهایی که کاربر توی پروفایل سایت می‌ذاره
             'nationalId' => $sensitive ? (string) $user->national_id : '',
             'address' => $sensitive ? (string) $user->address : '',

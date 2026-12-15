@@ -100,6 +100,11 @@ class AuthController extends Controller
             return ApiError::response(AuthRules::ref('auth.errors.incorrectPassword'), 401);
         }
 
+        // رمز درسته ولی حساب از پنل مسدود شده: وارد نمی‌شه
+        if ($user->blocked_at !== null) {
+            return ApiError::response(AuthRules::ref('auth.errors.blocked'), 403);
+        }
+
         Auth::guard('web')->login($user);
         $request->session()->regenerate();
 

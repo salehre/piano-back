@@ -30,6 +30,7 @@ class User extends Authenticatable
             // کد ملی اطلاعات حساسه؛ رمزنگاری‌شده ذخیره می‌شه (با APP_KEY)
             'national_id' => 'encrypted',
             'years_playing' => 'integer',
+            'blocked_at' => 'datetime',
         ];
     }
 
