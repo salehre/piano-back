@@ -3,8 +3,12 @@
 namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
+use App\Support\AnnouncementRules;
+use App\Support\AnnouncementSettings;
 use App\Support\AuthRules;
 use App\Support\BlogRules;
+use App\Support\MaintenanceRules;
+use App\Support\MaintenanceSettings;
 use App\Support\SitePageRules;
 use App\Support\SitePages;
 use App\Support\SiteRules;
@@ -19,6 +23,27 @@ class SiteController extends Controller
     public function config(): JsonResponse
     {
         return response()->json(SiteRules::present(SiteSettings::get()))->header('Cache-Control', 'public, max-age=60');
+    }
+
+    /** بنر اعلان سراسری که الان فعاله (به زبان خواسته‌شده)؛ announcement = null یعنی بنری نیست */
+    public function announcement(Request $request): JsonResponse
+    {
+        $banner = AnnouncementRules::present(AnnouncementSettings::get(), $this->locale($request), today()->toDateString());
+
+        return response()->json(['announcement' => $banner])->header('Cache-Control', 'public, max-age=60');
+    }
+
+    /** وضعیت حالت تعمیر: {enabled, message}. حتی وقتی سایت در تعمیره باز می‌مونه (MaintenanceRules::ALWAYS_OPEN) */
+    public function maintenance(Request $request): JsonResponse
+    {
+        return response()->json(MaintenanceRules::present(MaintenanceSettings::get(), $this->locale($request)))->header('Cache-Control', 'no-store');
+    }
+
+    private function locale(Request $request): string
+    {
+        $locale = AuthRules::asString($request->query('locale'));
+
+        return in_array($locale, BlogRules::LOCALES, true) ? $locale : 'en';
     }
 
     /**

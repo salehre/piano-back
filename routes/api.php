@@ -3,6 +3,8 @@
 use App\Http\Controllers\Admin\BlogPostController;
 use App\Http\Controllers\Admin\BlogTermController;
 use App\Http\Controllers\Admin\BlogCommentController;
+use App\Http\Controllers\Admin\AnnouncementController;
+use App\Http\Controllers\Admin\AdminLogController;
 use App\Http\Controllers\Admin\CatalogLessonController;
 use App\Http\Controllers\Admin\CatalogSongController;
 use App\Http\Controllers\Admin\ClubCampaignController;
@@ -12,6 +14,7 @@ use App\Http\Controllers\Admin\CouponController as AdminCouponController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FaqItemController;
 use App\Http\Controllers\Admin\MessageTemplateController;
+use App\Http\Controllers\Admin\MaintenanceController;
 use App\Http\Controllers\Admin\PaymentController as AdminPaymentController;
 use App\Http\Controllers\Admin\PaymentGatewayController;
 use App\Http\Controllers\Admin\PlanSettingsController;
@@ -78,6 +81,8 @@ Route::get('plan/config', [PlanController::class, 'config'])->middleware('thrott
 
 // اطلاعات تماس سایت و متن صفحه‌های قوانین، حریم خصوصی و درباره‌ی ما؛ ادمین از پنل عوضشون می‌کنه
 Route::get('site/config', [SiteController::class, 'config'])->middleware('throttle:600,1');
+Route::get('site/announcement', [SiteController::class, 'announcement'])->middleware('throttle:600,1');
+Route::get('site/maintenance', [SiteController::class, 'maintenance'])->middleware('throttle:600,1');
 Route::get('pages/{page}', [SiteController::class, 'page'])->where('page', 'terms|privacy|about')->middleware('throttle:600,1');
 
 // برگشت کاربر از درگاه بانک (زرین‌پال با GET، آی‌دی‌پی با POST)؛ بدون ورود، اعتبار با تأیید نهایی بانک
@@ -143,7 +148,7 @@ Route::prefix('blog')->middleware('throttle:600,1')->group(function () {
 // پنل ادمین (/api/admin/*): فقط کاربر وارد‌شده با نقش admin یا support (ستون users.status).
 // مسیری که فقط ادمین باید ببینه (نه پشتیبان) داخل بلوک Route::middleware('status:admin') پایین هست.
 // دقت: بلوک status:admin باید داخل همین گروه باشه، وگرنه پیشوند admin و auth:sanctum رو از دست می‌ده.
-Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'throttle:user-data'])->group(function () {
+Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'throttle:user-data', \App\Http\Middleware\LogAdminActions::class])->group(function () {
     Route::get('stats', [DashboardController::class, 'stats']);
     Route::get('users', [UserController::class, 'index']);
     Route::get('users/{id}', [UserController::class, 'show'])->whereNumber('id');
@@ -187,6 +192,13 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::get('messages', [MessageTemplateController::class, 'show']);
         Route::put('messages', [MessageTemplateController::class, 'update']);
         Route::post('messages/test', [MessageTemplateController::class, 'test'])->middleware('throttle:10,1');
+
+        // بنر اعلان سراسری، حالت تعمیر و لاگ فعالیت ادمین‌ها
+        Route::get('settings/announcement', [AnnouncementController::class, 'show']);
+        Route::put('settings/announcement', [AnnouncementController::class, 'update']);
+        Route::get('settings/maintenance', [MaintenanceController::class, 'show']);
+        Route::put('settings/maintenance', [MaintenanceController::class, 'update']);
+        Route::get('logs', [AdminLogController::class, 'index']);
 
         Route::get('settings/site', [SiteSettingsController::class, 'show']);
         Route::put('settings/site', [SiteSettingsController::class, 'update']);
