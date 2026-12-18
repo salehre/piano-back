@@ -20,6 +20,8 @@ use App\Http\Controllers\Admin\PaymentGatewayController;
 use App\Http\Controllers\Admin\PlanSettingsController;
 use App\Http\Controllers\Admin\SitePageController;
 use App\Http\Controllers\Admin\SiteSettingsController;
+use App\Http\Controllers\Admin\StaffController;
+use App\Http\Controllers\Admin\SystemController;
 use App\Http\Controllers\Admin\SmsGatewayController;
 use App\Http\Controllers\Admin\SubscriptionController;
 use App\Http\Controllers\Admin\UserController;
@@ -199,6 +201,18 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::get('settings/maintenance', [MaintenanceController::class, 'show']);
         Route::put('settings/maintenance', [MaintenanceController::class, 'update']);
         Route::get('logs', [AdminLogController::class, 'index']);
+
+        // کارکنان (ادمین/پشتیبان) و ابزارهای سیستمی (وضعیت سرور، کش، کارهای ناموفق صف)
+        Route::get('staff', [StaffController::class, 'index']);
+        Route::post('staff', [StaffController::class, 'store'])->middleware('throttle:20,1');
+        Route::delete('staff/{id}', [StaffController::class, 'destroy'])->whereNumber('id');
+        Route::get('system', [SystemController::class, 'info']);
+        Route::post('system/clear-cache', [SystemController::class, 'clearCache'])->middleware('throttle:10,1');
+        Route::get('system/failed-jobs', [SystemController::class, 'failedJobs']);
+        Route::post('system/failed-jobs/retry-all', [SystemController::class, 'retryAll'])->middleware('throttle:10,1');
+        Route::post('system/failed-jobs/{uuid}/retry', [SystemController::class, 'retry'])->where('uuid', '[0-9a-fA-F-]{36}')->middleware('throttle:20,1');
+        Route::delete('system/failed-jobs/{uuid}', [SystemController::class, 'forget'])->where('uuid', '[0-9a-fA-F-]{36}');
+        Route::delete('system/failed-jobs', [SystemController::class, 'flush']);
 
         Route::get('settings/site', [SiteSettingsController::class, 'show']);
         Route::put('settings/site', [SiteSettingsController::class, 'update']);

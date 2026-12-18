@@ -7,7 +7,6 @@ use App\Models\Recording;
 use App\Models\User;
 use App\Support\UserStatus;
 use Illuminate\Foundation\Testing\RefreshDatabase;
-use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Storage;
 use Tests\Concerns\ActsAsSpa;
 use Tests\TestCase;
@@ -32,9 +31,14 @@ class OperationsTest extends TestCase
         return $user;
     }
 
+    /**
+     * مهمان می‌شه: گاردهای کش‌شده و نشست رو خالی می‌کنه (مثل actAs). فقط logout() گارد کافی نیست، چون هش رمز کاربر قبلی
+     * توی نشستِ تست می‌مونه و middleware AuthenticateSession درخواست بعدی رو 401 می‌کنه.
+     */
     private function logout(): void
     {
-        Auth::guard('web')->logout();
+        $this->app['auth']->forgetGuards();
+        $this->app['session']->driver()->flush();
     }
 
     public function test_only_admins_reach_the_operations_endpoints(): void
