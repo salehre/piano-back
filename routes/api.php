@@ -13,6 +13,7 @@ use App\Http\Controllers\Admin\ContactMessageController;
 use App\Http\Controllers\Admin\CouponController as AdminCouponController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FaqItemController;
+use App\Http\Controllers\Admin\GameplayController;
 use App\Http\Controllers\Admin\MessageTemplateController;
 use App\Http\Controllers\Admin\MaintenanceController;
 use App\Http\Controllers\Admin\PaymentController as AdminPaymentController;
@@ -33,6 +34,7 @@ use App\Http\Controllers\Api\ClubController;
 use App\Http\Controllers\Api\ContactController;
 use App\Http\Controllers\Api\CouponController;
 use App\Http\Controllers\Api\FaqController;
+use App\Http\Controllers\Api\GameplayController as PublicGameplayController;
 use App\Http\Controllers\Api\FavoriteController;
 use App\Http\Controllers\Api\LearningController;
 use App\Http\Controllers\Api\LibraryController;
@@ -84,6 +86,8 @@ Route::get('plan/config', [PlanController::class, 'config'])->middleware('thrott
 // اطلاعات تماس سایت و متن صفحه‌های قوانین، حریم خصوصی و درباره‌ی ما؛ ادمین از پنل عوضشون می‌کنه
 Route::get('site/config', [SiteController::class, 'config'])->middleware('throttle:600,1');
 Route::get('site/announcement', [SiteController::class, 'announcement'])->middleware('throttle:600,1');
+// اعداد تمرین و بازی‌وارسازی (از پنل ادمین)؛ سایت موقع بارگذاری می‌خونه
+Route::get('learning/config', [PublicGameplayController::class, 'config'])->middleware('throttle:600,1');
 Route::get('site/maintenance', [SiteController::class, 'maintenance'])->middleware('throttle:600,1');
 Route::get('pages/{page}', [SiteController::class, 'page'])->where('page', 'terms|privacy|about')->middleware('throttle:600,1');
 
@@ -200,6 +204,8 @@ Route::prefix('admin')->middleware(['auth:sanctum', 'status:admin,support', 'thr
         Route::put('settings/announcement', [AnnouncementController::class, 'update']);
         Route::get('settings/maintenance', [MaintenanceController::class, 'show']);
         Route::put('settings/maintenance', [MaintenanceController::class, 'update']);
+        Route::get('settings/gameplay', [GameplayController::class, 'show']);
+        Route::put('settings/gameplay', [GameplayController::class, 'update']);
         Route::get('logs', [AdminLogController::class, 'index']);
 
         // کارکنان (ادمین/پشتیبان) و ابزارهای سیستمی (وضعیت سرور، کش، کارهای ناموفق صف)
