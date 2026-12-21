@@ -37,7 +37,7 @@ final class GameplayRules
         'practice.firstNoteMs' => ['int', 200, 10000, 1500],
         'practice.lessonCreditMin' => ['int', 0, 30, 2],
         'practice.earRoundCreditSec' => ['int', 0, 600, 90],
-        'xp.perMinute' => ['float', 0, 10, 5],
+        'xp.perMinute' => ['float', 0, 10, 5.0], // پیش‌فرض فیلد اعشاری همیشه float؛ وگرنه defaults() و validate() دو نوع متفاوت برمی‌گردونن
         'xp.lesson' => ['int', 0, 200, 30],
         'xp.starsBase' => ['int', 0, 100, 10],
         'xp.starsEach' => ['int', 0, 100, 10],

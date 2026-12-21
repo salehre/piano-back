@@ -17,7 +17,7 @@ class GameplayRulesTest extends TestCase
         $this->assertSame(['three' => 0.9, 'two' => 0.7, 'one' => 0.5], $d['stars']);
         $this->assertSame(10, $d['earRoundSize']);
         $this->assertSame(['activeDaySeconds' => 60, 'idleGapMs' => 8000, 'firstNoteMs' => 1500, 'lessonCreditMin' => 2, 'earRoundCreditSec' => 90], $d['practice']);
-        $this->assertSame(['perMinute' => 5, 'lesson' => 30, 'starsBase' => 10, 'starsEach' => 10, 'earBase' => 10, 'earPerCorrect' => 2, 'levelBase' => 50], $d['xp']);
+        $this->assertSame(['perMinute' => 5.0, 'lesson' => 30, 'starsBase' => 10, 'starsEach' => 10, 'earBase' => 10, 'earPerCorrect' => 2, 'levelBase' => 50], $d['xp']);
     }
 
     public function test_every_default_is_inside_its_own_bounds_and_the_defaults_validate(): void
