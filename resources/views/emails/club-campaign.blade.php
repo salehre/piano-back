@@ -10,8 +10,8 @@
         <div dir="auto" style="white-space:normal;">{!! $bodyHtml !!}</div>
         <hr style="border:none;border-top:1px solid #e7e5e4;margin:24px 0 12px;">
         <p style="font-size:12px;color:#a8a29e;margin:0;">
-            باشگاه وب پیانو · Web Piano Club<br>
-            لغو عضویت / Unsubscribe: <a href="{{ $unsubscribeUrl }}" style="color:#a8a29e;">{{ $unsubscribeUrl }}</a>
+            {{ $t['brand'] }}<br>
+            {{ $t['unsubscribeLabel'] }}: <a href="{{ $unsubscribeUrl }}" style="color:#a8a29e;">{{ $unsubscribeUrl }}</a>
         </p>
     </div>
 </body>

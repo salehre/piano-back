@@ -3,6 +3,7 @@
 namespace App\Mail;
 
 use App\Support\CampaignText;
+use App\Support\MessageTemplates;
 use Illuminate\Mail\Mailable;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
@@ -24,7 +25,7 @@ class ClubCampaignMail extends Mailable
 
     public function content(): Content
     {
-        return new Content(view: 'emails.club-campaign', with: ['bodyHtml' => CampaignText::toHtml($this->campaignBody)]);
+        return new Content(view: 'emails.club-campaign', with: ['bodyHtml' => CampaignText::toHtml($this->campaignBody), 't' => MessageTemplates::get()['clubCampaign']]);
     }
 
     /** کلاینت‌های ایمیل با این هدر دکمه‌ی «لغو اشتراک» خودشون رو نشون می‌دن (و کمتر spam می‌شه) */

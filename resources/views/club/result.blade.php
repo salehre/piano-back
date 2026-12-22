@@ -1,19 +1,7 @@
 @php
-    $messages = [
-        'confirmed' => [
-            'fa' => 'عضویت شما تأیید شد. به باشگاه وب پیانو خوش آمدید!',
-            'en' => 'Your sign-up is confirmed. Welcome to the Web Piano Club!',
-        ],
-        'unsubscribed' => [
-            'fa' => 'عضویت شما لغو شد و ایمیل شما از لیست حذف شد.',
-            'en' => 'You have been unsubscribed and your email was removed from the list.',
-        ],
-        'invalid' => [
-            'fa' => 'این لینک معتبر نیست یا قبلاً استفاده شده است.',
-            'en' => 'This link is invalid or has already been used.',
-        ],
-    ];
-    $m = $messages[$state] ?? $messages['invalid'];
+    // متن‌ها از پنل ادمین میان (ClubController همراه ویو می‌فرسته)؛ حالت ناشناخته مثل invalid نشون داده می‌شه
+    $key = in_array($state, ['confirmed', 'unsubscribed'], true) ? $state : 'invalid';
+    $m = ['fa' => $texts[$key.'Fa'], 'en' => $texts[$key.'En']];
 @endphp
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">

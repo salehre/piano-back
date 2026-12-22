@@ -8,6 +8,7 @@ use App\Models\ClubMember;
 use App\Support\ApiError;
 use App\Support\AuthRules;
 use App\Support\ClubLinks;
+use App\Support\MessageTemplates;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -56,14 +57,14 @@ class ClubController extends Controller
     {
         $member = ClubMember::find($id);
         if ($member === null || ! ClubLinks::isValid(ClubLinks::CONFIRM, $member->id, $member->email, (string) config('app.key'), $signature)) {
-            return response()->view('club.result', ['state' => 'invalid'], 400);
+            return $this->result('invalid', 400);
         }
 
         if ($member->confirmed_at === null) {
             $member->forceFill(['confirmed_at' => now()])->save();
         }
 
-        return response()->view('club.result', ['state' => 'confirmed']);
+        return $this->result('confirmed');
     }
 
     /** لغو عضویت: ایمیل از لیست حذف می‌شه */
@@ -71,12 +72,18 @@ class ClubController extends Controller
     {
         $member = ClubMember::find($id);
         if ($member === null || ! ClubLinks::isValid(ClubLinks::UNSUBSCRIBE, $member->id, $member->email, (string) config('app.key'), $signature)) {
-            return response()->view('club.result', ['state' => 'invalid'], 400);
+            return $this->result('invalid', 400);
         }
 
         $member->delete();
 
-        return response()->view('club.result', ['state' => 'unsubscribed']);
+        return $this->result('unsubscribed');
+    }
+
+    /** صفحه‌ی نتیجه‌ی لینک‌های ایمیل؛ متن‌هاش از پنل ادمین میاد */
+    private function result(string $state, int $status = 200): Response
+    {
+        return response()->view('club.result', ['state' => $state, 'texts' => MessageTemplates::get()['clubResult']], $status);
     }
 
     private function sendConfirmation(ClubMember $member): void
